@@ -70,7 +70,7 @@
   const plat = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const sections = () => titres.map(t => {
     let texte = '';
-    for (let n = t.nextElementSibling; n && !titres.includes(n); n = n.nextElementSibling) texte += ' ' + n.textContent;
+    for (let n = t.nextElementSibling; n && !titres.includes(n); n = n.nextElementSibling) if (!n.matches('.dessin')) texte += ' ' + n.textContent;
     texte = texte.replace(/\s+/g, ' ');
     return { id: t.id, titre: t.textContent, texte, cle: plat(texte), cleTitre: plat(t.textContent) };
   });

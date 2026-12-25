@@ -8,7 +8,7 @@ Vous êtes étudiant ? Lisez surtout la partie 2 : ce sont de vrais défauts, tr
 
 | Référentiel | Conforme | Sans objet | Non validé |
 |---|---|---|---|
-| RGAA 4.1.2, 106 critères | 58 | 48 | 0 |
+| RGAA 4.1.2, 106 critères | 59 | 47 | 0 |
 | RGESN 2024, 78 critères | 36 | 35 | 7 |
 
 Pour le RGAA, tous les critères applicables sont respectés dans cette auto-évaluation. Pour le RGESN, tout ce qui dépend de la page est validé. Les sept critères non validés concernent les centres de données de l'hébergeur, GitHub Pages, qui ne publie pas les preuves demandées.
@@ -91,7 +91,7 @@ Le support est publié avec GitHub Pages, à l'adresse https://tonyeight.github.
 | 8.6 Lieu des serveurs | réseau mondial, sans pays garanti | un pays où l'électricité émet moins de 100 g de CO2 par kWh |
 | 8.7 Chaleur des serveurs | rien de trouvé | une récupération de chaleur, ou un PUE inférieur à 1,3 |
 
-**Pourquoi garder GitHub Pages malgré tout ?** C'est gratuit, le code y est déjà, et chaque binôme peut y publier sa page. Le poids du support est d'environ 130 Ko compressés à la première visite. Un hébergeur qui publie ces sept réponses serait un meilleur choix écologique : c'est un compromis, et on l'assume par écrit.
+**Pourquoi garder GitHub Pages malgré tout ?** C'est gratuit, le code y est déjà, et chaque binôme peut y publier sa page. Le poids du support est d'environ 160 Ko compressés à la première visite. Un hébergeur qui publie ces sept réponses serait un meilleur choix écologique : c'est un compromis, et on l'assume par écrit.
 
 **Et vos données ?** Le support ne collecte rien et ne dépose aucun traceur. GitHub enregistre l'adresse IP des visiteurs pour sa sécurité. Pour l'éviter, téléchargez le dépôt et lisez le support sans connexion.
 
@@ -103,7 +103,7 @@ Le support est publié avec GitHub Pages, à l'adresse https://tonyeight.github.
 | Critère | Question | État | Constat |
 |---|---|---|---|
 | 1.1 | Chaque image porteuse d'information a-t-elle une alternative textuelle ? | Conforme | Les 3 schémas SVG du support ont un titre et une description lus par Orca, le logo a pour alternative EFREI |
-| 1.2 | Chaque image de décoration est-elle correctement ignorée par les technologies d'assistance ? | Sans objet | Aucune image décorative |
+| 1.2 | Chaque image de décoration est-elle correctement ignorée par les technologies d'assistance ? | Conforme | Les 11 dessins d'ouverture sont décoratifs et ignorés par les lecteurs d'écran (aria-hidden) |
 | 1.3 | Pour chaque image porteuse d'information ayant une alternative textuelle, cette alternative est-elle pertinente (hors cas particuliers) ? | Conforme | Les descriptions disent ce que montre le schéma, relues une par une |
 | 1.4 | Pour chaque image utilisée comme CAPTCHA ou comme image-test, ayant une alternative textuelle, cette alternative permet-elle d'identifier la nature et la fonction de l'image ? | Sans objet | Pas de CAPTCHA |
 | 1.5 | Pour chaque image utilisée comme CAPTCHA, une solution d'accès alternatif au contenu ou à la fonction du CAPTCHA est-elle présente ? | Sans objet | Pas de CAPTCHA |
@@ -279,7 +279,7 @@ Le support est publié avec GitHub Pages, à l'adresse https://tonyeight.github.
 | 1.2 | Le service numérique a-t-il défini ses cibles utilisatrices, les besoins métiers et les attentes réelles des utilisateurs-cibles ? | Conforme | Public et besoins décrits dans le plan de cours |
 | 1.3 | Le service numérique a-t-il au moins un référent identifié en écoconception numérique ? | Conforme | Ludovic Legendart, intervenant du cours : suit le budget de poids et relance ce contrôle avant chaque session |
 | 1.4 | Le service numérique réalise-t-il régulièrement des revues pour s'assurer du respect de sa démarche d'écoconception ? | Conforme | Contrôle prévu avant chaque session |
-| 1.5 | Le service numérique s'est-il fixé des objectifs en matière de réduction ou de limitation de ses propres impacts environnementaux ? | Conforme | Budget : 400 Ko et 5 fichiers pour la page du cours |
+| 1.5 | Le service numérique s'est-il fixé des objectifs en matière de réduction ou de limitation de ses propres impacts environnementaux ? | Conforme | Budget : 450 Ko et 6 fichiers pour la page du cours |
 | 1.6 | Le service numérique collecte-t-il la donnée de façon responsable et raisonnée ? | Conforme | Le support ne collecte rien. GitHub enregistre l'adresse IP des visiteurs pour sa sécurité |
 | 1.7 | Le service numérique a-t-il recours à un niveau de chiffrement adapté à ses besoins ? | Conforme | HTTPS actif, certificat géré par GitHub |
 | 1.8 | Le service numérique a-t-il mis en place des efforts d'open source ? | Conforme | Code source public |
@@ -324,7 +324,7 @@ Le support est publié avec GitHub Pages, à l'adresse https://tonyeight.github.
 | 4.5 | Le service numérique utilise-t-il majoritairement des composants fonctionnels natifs du système d'exploitation, du navigateur ou du langage utilisé ? | Conforme | details, dialog, input : composants du navigateur |
 | 4.6 | Le service numérique utilise-t-il uniquement du contenu vidéo, audio et animé porteur d'informations ? | Sans objet | Ni vidéo, ni audio |
 | 4.7 | Le service numérique opte-t-il pour les choix les plus sobres entre le texte, l'image, l'audio ou la vidéo, selon les besoins utilisateurs ? | Conforme | Du texte, trois schémas |
-| 4.8 | Le service numérique limite-t-il le nombre des polices de caractères téléchargées ? | Conforme | Une seule police, 26 Ko, réduite aux caractères du français et hébergée avec la page |
+| 4.8 | Le service numérique limite-t-il le nombre des polices de caractères téléchargées ? | Conforme | Deux polices, 44 Ko en tout, réduites aux caractères du français et hébergées avec la page |
 | 4.9 | Le service numérique limite-t-il les requêtes serveur lors de la saisie utilisateur ? | Conforme | La recherche se fait dans la page, sans requête |
 | 4.10 | Le service numérique informe-t-il l'utilisateur du format de saisie attendu, en évitant les requêtes serveur inutiles pour la soumission d'un formulaire ? | Sans objet | Aucun formulaire envoyé |
 | 4.11 | Le service numérique informe-t-il l'utilisateur, avant le transfert, des poids et formats de fichier attendus ? | Sans objet | Aucun dépôt de fichier |
@@ -337,7 +337,7 @@ Le support est publié avec GitHub Pages, à l'adresse https://tonyeight.github.
 
 | Critère | Question | État | Constat |
 |---|---|---|---|
-| 5.1 | Le service numérique utilise-t-il un format de fichier adapté au contenu et au contexte de visualisation de chaque image ? | Conforme | SVG uniquement : 3 schémas dans la page et le logo |
+| 5.1 | Le service numérique utilise-t-il un format de fichier adapté au contenu et au contexte de visualisation de chaque image ? | Conforme | SVG uniquement : le logo, 11 dessins et 3 schémas |
 | 5.2 | Le service numérique propose-t-il des images dont le niveau de compression est adapté au contenu et au contexte de visualisation ? | Sans objet | Aucune photo |
 | 5.3 | Le service numérique utilise-t-il, pour chaque vidéo, une définition adaptée au contenu et au contexte de visualisation ? | Sans objet | Ni vidéo, ni audio |
 | 5.4 | Le service numérique propose-t-il des vidéos dont le mode de compression est efficace et adapté au contenu et au contexte de visualisation ? | Sans objet | Ni vidéo, ni audio |
@@ -350,7 +350,7 @@ Le support est publié avec GitHub Pages, à l'adresse https://tonyeight.github.
 
 | Critère | Question | État | Constat |
 |---|---|---|---|
-| 6.1 | Le service numérique s'astreint-il à un poids maximum et une limite de requête par écran ? | Conforme | 5 fichiers, 365 Ko, environ 130 Ko une fois compressés |
+| 6.1 | Le service numérique s'astreint-il à un poids maximum et une limite de requête par écran ? | Conforme | 6 fichiers, 420 Ko, environ 160 Ko une fois compressés |
 | 6.2 | Le service numérique utilise-t-il des mécanismes de mise en cache pour la totalité des contenus transférés dont il a le contrôle ? | Conforme | Dix minutes de cache, puis vérification : 0 octet si rien n'a changé |
 | 6.3 | Le service numérique a-t-il mis en place des techniques de compression pour les ressources transférées dont il a le contrôle ? | Conforme | gzip mesuré sur le site en ligne |
 | 6.4 | Le service numérique affiche-t-il majoritairement des images dont les dimensions d'origine correspondent aux dimensions du contexte d'affichage ? | Sans objet | Aucune photo |

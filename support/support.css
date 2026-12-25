@@ -2,16 +2,23 @@
    Feuille de style du support.
    Elle applique ce que le cours enseigne : tokens, mobile-first,
    flex et grid, focus visible, mode sombre, mouvement réduit.
-   L'identité est celle de l'EFREI : bleu marine, bleu, bleu ciel, or.
-   Le logo et la police sont dans ce dossier, rien ne vient d'ailleurs.
+   L'univers s'appelle "Clic droit" : l'endroit en couleurs, l'envers
+   en bleu marine EFREI, et un trait or entre les deux.
+   Le logo et les polices sont dans ce dossier, rien ne vient d'ailleurs.
    ============================================================ */
 
-/* 0. POLICE : un seul fichier de 26 Ko pour toutes les graisses, réduit aux caractères du français */
+/* 0. POLICES : 44 Ko en deux fichiers, réduits aux caractères du français */
 @font-face {
   font-family: "Inter";
   src: url("fonts/inter.woff2") format("woff2");
   font-weight: 400 750;
   font-display: swap; /* le texte s'affiche tout de suite, la police arrive ensuite */
+}
+@font-face {
+  font-family: "Bricolage";
+  src: url("fonts/bricolage.woff2") format("woff2");
+  font-weight: 800;
+  font-display: swap;
 }
 
 /* 1. TOKENS ------------------------------------------------- */
@@ -21,6 +28,14 @@
   --or: #c5a45a;
   --sur-marine: #ffffff;
 
+  /* L'endroit : une couleur par ouverture de chapitre, toujours avec du texte marine */
+  --ciel: #a9d1ff;
+  --citron: #ffd84a;
+  --menthe: #7fe0b8;
+  --tomate: #ff6b4a;
+  --lilas: #cdbcff;
+  --encre: #001e42;
+
   --fond: #ffffff;
   --surface: #f4f7fb;
   --texte: #1a1d21;
@@ -29,9 +44,10 @@
   --trait: #d3dce8;
   --accent: #0056b3;
   --accent-fond: #e8f0fe;
-  --surligneur: #c5a45a;
+  --surligneur: #ffd84a;
   --sur-surligneur: #001e42;
-  --jouer-fond: #fbf5e6;
+  --jouer-fond: #fffbe8;
+  --cadre-jouer: #002b5c;
   --ia-fond: #e8f0fe;
   --ia: #0056b3;
   --attention: #8a4600;
@@ -49,6 +65,7 @@
   --code-commentaire: #a3adbd;
 
   --police: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  --police-titre: "Bricolage", var(--police);
   --police-code: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
 
   --e1: 4px;
@@ -74,7 +91,8 @@
     --accent: #6cb0ff;
     --accent-fond: #13233a;
     --marine: #001e42;
-    --jouer-fond: #241f11;
+    --jouer-fond: #211d10;
+  --cadre-jouer: #785d17;
     --ia-fond: #13233a;
     --ia: #6cb0ff;
     --attention: #ffc46b;
@@ -95,7 +113,8 @@
   --accent: #6cb0ff;
   --accent-fond: #13233a;
   --marine: #001e42;
-  --jouer-fond: #241f11;
+  --jouer-fond: #211d10;
+  --cadre-jouer: #785d17;
   --ia-fond: #13233a;
   --ia: #6cb0ff;
   --attention: #ffc46b;
@@ -210,20 +229,50 @@ code { font-variant-ligatures: none; }
 .js .sommaire ul ul { display: none; }
 .js .sommaire .est-actif > ul { display: block; }
 
-main { --marge: var(--e3); padding: 0 var(--marge) var(--e6); }
+main { --marge: var(--e3); padding: 0 var(--marge) var(--e6); container-type: inline-size; }
 main > * { max-width: var(--mesure); margin-inline: auto; }
 /* L'ouverture va d'un bord à l'autre, son texte reste aligné sur la colonne de lecture */
 main > .ouverture {
   max-width: none;
   margin: 0 calc(-1 * var(--marge)) var(--e5);
   padding: var(--e5) calc(var(--marge) + max(0px, (100% - var(--mesure)) / 2));
-  color: var(--sur-marine);
-  background: var(--marine);
+  padding-bottom: 0;
+  color: var(--encre);
+  background: linear-gradient(rgb(255 255 255 / 0.35) 3px, transparent 3px) 0 0 / 68px 64px, linear-gradient(90deg, rgb(255 255 255 / 0.35) 3px, transparent 3px) 0 0 / 68px 64px, var(--ciel);
 }
-.ouverture h1 { margin-top: 0; color: inherit; }
-.ouverture h1::after { content: ""; display: block; width: 72px; height: 4px; margin-top: var(--e3); background: var(--or); }
-.ouverture .chapo { margin: 0; color: inherit; }
-.ouverture__logo { display: block; width: 150px; height: auto; margin-bottom: var(--e4); }
+.ouverture h1 { margin: 0 0 var(--e4); font-size: 5rem; line-height: 0.88; color: inherit; }
+.ouverture h1 span { display: block; width: fit-content; margin-top: var(--e4); padding: 10px 14px; font: 700 1.125rem/1.3 var(--police); letter-spacing: 0; color: var(--sur-marine); background: var(--marine); }
+.ouverture .chapo { margin: 0 0 var(--e4); font-size: 1.125rem; color: inherit; }
+.ouverture__logo { display: block; box-sizing: content-box; width: 130px; height: auto; margin-bottom: var(--e4); padding: 10px 14px; background: var(--marine); }
+
+/* Une ouverture de chapitre : le titre sur sa couleur, puis le dessin. Côte à côte quand la colonne est assez large */
+main > .chapitre {
+  max-width: none;
+  margin: var(--e6) calc(-1 * var(--marge)) 0;
+  padding: var(--e4) var(--marge);
+  color: var(--encre);
+  border: 0;
+}
+main > .dessin { display: block; width: calc(100% + 2 * var(--marge)); max-width: none; height: min(54cqi, 260px); margin: 0 calc(-1 * var(--marge)) var(--e4); }
+.fond-ciel, .fond-ciel + .dessin { background: var(--ciel); }
+.fond-citron, .fond-citron + .dessin { background: var(--citron); }
+.fond-menthe, .fond-menthe + .dessin { background: var(--menthe); }
+.fond-tomate, .fond-tomate + .dessin { background: var(--tomate); }
+.fond-lilas, .fond-lilas + .dessin { background: var(--lilas); }
+.dessin--accueil { display: block; height: min(100cqi, 420px); max-width: none; width: calc(100% + 2 * (var(--marge) + max(0px, (100cqi - var(--mesure)) / 2))); margin-inline: calc(-1 * (var(--marge) + max(0px, (100cqi - var(--mesure)) / 2))); }
+@container (min-width: 700px) {
+  main > .chapitre { display: grid; align-items: center; min-height: 240px; padding-right: 460px; }
+  main > .chapitre + .dessin { width: 448px; height: 240px; margin: -240px calc(-1 * var(--marge)) var(--e5) auto; }
+  main > .ouverture { position: relative; min-height: 480px; padding: var(--e5) 420px var(--e4) var(--marge); }
+  .dessin--accueil { position: absolute; inset: 0 0 0 auto; width: 480px; height: 480px; margin: 0; }
+}
+@container (min-width: 880px) {
+  main > .chapitre { min-height: 300px; padding-right: 590px; }
+  main > .chapitre + .dessin { width: 560px; height: 300px; margin-top: -300px; }
+  main > .ouverture { min-height: 560px; padding-right: 560px; }
+  .dessin--accueil { width: 560px; height: 560px; }
+  .ouverture h1 { font-size: 6.5rem; }
+}
 .pied { padding: var(--e4) var(--e3); font-size: 0.9375rem; color: var(--sur-marine); background: var(--marine); border-top: 3px solid var(--or); }
 .pied a { color: inherit; }
 .pied :focus-visible { outline-color: var(--or); }
@@ -231,16 +280,16 @@ main > .ouverture {
 
 /* 4. TEXTE -------------------------------------------------- */
 h1, h2, h3, h4, h5 { line-height: 1.2; text-wrap: balance; color: var(--titre); }
-h1 { font-size: 2.25rem; letter-spacing: -0.02em; margin-block: var(--e4) var(--e3); }
+h1, h2, h3 { font-family: var(--police-titre); font-weight: 800; letter-spacing: -0.015em; }
+h1 { font-size: 2.25rem; margin-block: var(--e4) var(--e3); }
 h2 {
-  font-size: 1.875rem;
-  letter-spacing: -0.015em;
+  font-size: 2.25rem;
+  line-height: 1;
   margin-block: var(--e6) var(--e3);
   padding-bottom: 12px;
   border-bottom: 2px solid var(--trait);
-  background: linear-gradient(var(--or), var(--or)) 0 100% / 72px 4px no-repeat;
 }
-h3 { font-size: 1.375rem; margin-block: var(--e5) var(--e2); }
+h3 { font-size: 1.5rem; margin-block: var(--e5) var(--e2); }
 h4 { font-size: 1.125rem; margin-block: var(--e4) var(--e2); }
 h5 { font-size: 1.0625rem; color: var(--texte-doux); margin-block: var(--e3) var(--e2); }
 p, ul, ol, dl, pre, figure, details { margin-block: 0 var(--e3); }
@@ -249,7 +298,6 @@ li + li { margin-top: var(--e1); }
 .fraicheur, .fin { font-size: 0.9375rem; color: var(--texte-doux); }
 .fraicheur { border-left: 3px solid var(--trait); padding-left: var(--e3); }
 .formule { font-size: 1.125rem; }
-.ouverture + h2 { margin-top: 0; }
 blockquote, .prompt { margin: 0 auto var(--e3); padding: var(--e2) var(--e4); border-left: 4px solid var(--accent); font-size: 1.125rem; }
 blockquote > :last-child, .prompt > :last-child { margin-bottom: 0; }
 
@@ -276,12 +324,15 @@ blockquote > :last-child, .prompt > :last-child { margin-bottom: 0; }
 .equipe__qui strong { display: block; color: var(--texte); }
 .equipe__lien { font-size: 0.875rem; color: var(--accent); }
 
-/* À vous de jouer : l'or du cours */
-h3[id^="a-vous-"] { margin-top: var(--e5); }
-h3[id^="a-vous-"], h3[id^="verif-"], h3[id^="ia-"] { font-size: 1.25rem; }
-h3[id^="a-vous-"] { width: 100%; }
-.jouer { padding: var(--e3) var(--e4); background: var(--jouer-fond); border-left: 4px solid var(--or); border-radius: 0 var(--rayon) var(--rayon) 0; }
-.ia { padding: var(--e3) var(--e4); background: var(--ia-fond); border-left: 4px solid var(--ia); border-radius: 0 var(--rayon) var(--rayon) 0; }
+/* À vous de jouer et coup de pouce IA : un élément inspecté, son étiquette et son contour */
+h3[id^="verif-"] { font-size: 1.25rem; }
+h3:is([id^="a-vous-"], [id^="ia-"]) { margin-bottom: 0; }
+h3:is([id^="a-vous-"], [id^="ia-"]) span { display: inline-block; padding: var(--e2) 14px; font: 700 1rem/1.3 var(--police); letter-spacing: 0; color: var(--sur-marine); background: var(--etiquette); }
+h3[id^="a-vous-"] { --etiquette: var(--cadre-jouer); }
+h3[id^="ia-"] { --etiquette: #0056b3; }
+.jouer, .ia { padding: var(--e4); margin-bottom: var(--e3); }
+.jouer { background: var(--jouer-fond); border: 2px dashed var(--cadre-jouer); }
+.ia { background: var(--ia-fond); border: 2px dashed var(--ia); }
 .prompt { font-size: 1.0625rem; background: var(--fond); border-left-color: var(--ia); padding: var(--e3); }
 .jouer ol, .jouer ul, .ia ol { padding-left: 1.25em; }
 
@@ -331,6 +382,10 @@ pre code { font-size: 1em; }
 .gestes li::marker { font-weight: 800; color: var(--accent); }
 
 /* 6. SCHÉMAS ET DÉMONSTRATIONS ------------------------------ */
+/* Les dessins d'ouverture, faits par outils/dessins.py dans le dépôt de l'intervenant */
+.dessin .t { font-family: var(--police-titre); font-weight: 800; }
+.dessin .i { font-family: var(--police); font-weight: 600; }
+.dessin .c { font-family: var(--police-code); font-weight: 700; }
 .schema svg { display: block; width: 100%; height: auto; }
 .schema text { font: 16px var(--police); fill: var(--texte); }
 .schema .s-titre { font-weight: 700; font-size: 18px; }
@@ -390,8 +445,7 @@ figcaption { font-size: 0.9375rem; color: var(--texte-doux); margin-top: var(--e
   .ouverture__logo { display: none; }
   .barre__identite { display: flex; align-items: center; gap: var(--e3); }
   .barre__outils { flex: none; }
-  h1 { font-size: 3rem; }
-  h2 { font-size: 2.25rem; }
+  h2 { font-size: 2.625rem; }
 }
 @media (min-width: 800px) {
   .barre__titre span { display: block; }
@@ -427,8 +481,12 @@ figcaption { font-size: 0.9375rem; color: var(--texte-doux); margin-top: var(--e
     --fond: #fff; --texte: #111;
     --code-fond: #f4f7fb; --code-texte: #111; --code-balise: #1b6b2a; --code-attribut: #0056b3; --code-valeur: #8a4600; --code-commentaire: #55606e;
   }
-  .ouverture, thead th, .equipe__initiales { print-color-adjust: exact; }
-  main > .ouverture { margin: 0 0 var(--e5); padding: var(--e5); }
+  .ouverture, .chapitre, .dessin, h3 span, thead th, .equipe__initiales { print-color-adjust: exact; }
+  main { --marge: 0px; container-type: normal; }
+  main > .ouverture { padding: var(--e5) var(--e4) 0; }
+  main > .chapitre { margin-top: 0; padding: var(--e4); break-after: avoid; }
+  main > .dessin { width: 100%; height: 88mm; margin: 0 0 var(--e4); }
+  .dessin--accueil { width: calc(100% + 2 * var(--e4)); height: 110mm; margin-inline: calc(-1 * var(--e4)); }
   .ouverture__logo { display: block; }
   @page { size: A4; margin: 18mm 16mm; }
   body { display: block; font-size: 10.5pt; }

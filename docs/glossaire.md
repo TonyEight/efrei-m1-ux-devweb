@@ -1,4 +1,4 @@
-# Glossaire - Développement web pour designers UX
+# Glossaire - Clic droit, développement web pour designers UX
 
 Les mots que vous entendrez pendant le module, avec l'équivalent Figma quand il existe. À relire avant chaque quiz. Le support de cours détaille chacun d'eux ; ce glossaire sert de pense-bête.
 
