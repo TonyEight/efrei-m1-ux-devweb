@@ -34,7 +34,8 @@ Le support applique ce qu'il enseigne. Avant de publier une modification :
 
 - **Structure** : un seul h1, des titres dans l'ordre. Les titres h2 et h3 sont posés directement dans `main`, sans conteneur autour : la version intervenant s'appuie dessus pour retrouver les sections.
 - **Ancres** : l'identifiant d'un titre ne change pas, même si le titre change. Des liens et la version intervenant en dépendent.
-- **Sobriété** : aucune police, aucun script, aucune image venus d'un autre site. Les schémas sont en SVG dans la page. Budget : moins de 400 Ko, 3 fichiers.
+- **Sobriété** : aucune police, aucun script, aucune image venus d'un autre site. Les schémas sont en SVG dans la page. Budget : moins de 400 Ko, 5 fichiers.
+- **Identité** : la charte EFREI (bleu marine, bleu, bleu ciel, or), le logo et la police Inter, hébergés dans `support/`. Couleurs en variables dans `support.css`, reprises par le cockpit et la projection.
 - **Accessibilité** : contrastes vérifiés dans les deux thèmes, tableaux avec légende, page utilisable au clavier et à 320 px de large, lisible sans JavaScript.
 - **Écriture** : phrases courtes, un exemple avant chaque règle, pas de mot anglais sans explication à sa première apparition.
 - **Dates** : toute information qui se périme (loi, outils) porte la date à laquelle elle a été vérifiée.

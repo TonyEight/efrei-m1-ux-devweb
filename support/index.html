@@ -6,19 +6,24 @@
 <title>Développement web pour designers UX - support de cours 2026/2027</title>
 <meta name="description" content="Support de cours EFREI M1 UX Design : comprendre le web, lire et écrire du HTML et du CSS, concevoir accessible et sobre, travailler avec l'IA sans lui laisser les commandes.">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2016%2016'%3E%3Crect%20width='16'%20height='16'%20rx='3'%20fill='%23a3004f'/%3E%3Cpath%20d='M6%204%202.5%208%206%2012M10%204l3.500%204L10%2012'%20stroke='white'%20stroke-width='1.6'%20fill='none'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2016%2016'%3E%3Crect%20width='16'%20height='16'%20rx='3'%20fill='%23002b5c'/%3E%3Cpath%20d='M6%204%202.5%208%206%2012M10%204l3.500%204L10%2012'%20stroke='white'%20stroke-width='1.6'%20fill='none'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#002b5c">
 <link rel="stylesheet" href="support.css">
 <script src="support.js" defer></script>
 </head>
 <body>
 <a class="evitement" href="#contenu">Aller au contenu</a>
 <header class="barre">
-<p class="barre__titre"><a href="#haut">Développement web <span>EFREI, M1 UX Design</span></a></p>
+<div class="barre__identite">
+<img class="barre__logo" src="efrei-blanc.svg" alt="EFREI" width="106" height="38">
+<p class="barre__titre"><a href="#haut">Développement web <span>M1 UX Design, 2026/2027</span></a></p>
+</div>
 <div class="barre__outils" id="outils">
-<a class="barre__pdf" href="efrei-m1-ux-developpement-web-2026-2027.pdf">Version PDF <span>(1,6 Mo)</span></a>
+<a class="barre__pdf" href="efrei-m1-ux-developpement-web-2026-2027.pdf">Version PDF <span>(2,1 Mo)</span></a>
 </div>
 </header>
-<nav class="sommaire" id="sommaire" aria-label="Sommaire">
+<nav class="sommaire" id="sommaire" aria-labelledby="titre-sommaire">
+<p class="sommaire__titre" id="titre-sommaire">Sommaire</p>
 <ul>
 <li><a href="#mode-demploi">Mode d'emploi</a>
 </li>
@@ -124,8 +129,11 @@
 </ul>
 </nav>
 <main id="contenu" tabindex="-1">
+<div class="ouverture">
+<img class="ouverture__logo" src="efrei-blanc.svg" alt="EFREI" width="150" height="54">
 <h1 id="haut">Développement web pour designers UX</h1>
 <p class="chapo">Support de cours 2026/2027 - EFREI, M1 UX Design. Deux journées pour comprendre comment une page web fonctionne, en construire une vraie, et savoir juger le code que d'autres, humains ou IA, produisent pour vous.</p>
+</div>
 <h2 id="mode-demploi">Mode d'emploi</h2>
 <p>Ce cours s'adresse à des designers. Aucune connaissance en code n'est attendue. Vous n'avez rien à apprendre par coeur : vous apprenez à <strong>lire</strong>, à <strong>reconnaître</strong> et à <strong>demander</strong>. Le support reste ouvert pendant les ateliers, et il se lit aussi bien sans avoir été en cours.</p>
 <h3 id="ce-que-vous-allez-construire" class="hors-sommaire">Ce que vous allez construire</h3>
@@ -152,10 +160,11 @@
 <li><strong>Le coup de pouce IA</strong> : une demande prête à copier dans l'assistant de votre choix, et surtout ce qu'il faut vérifier dans sa réponse.</li>
 </ul>
 <h3 id="lequipe" class="hors-sommaire">L'équipe</h3>
-<ul>
-<li><a href="https://www.linkedin.com/in/llegendart-expert-passionné/">Ludovic Legendart</a>, intervenant, CTO et consultant, GREEN Conseil</li>
-<li><a href="https://www.linkedin.com/in/fabio-rocco/">Fabio Rocco</a>, intervenant, consultant digital</li>
-<li>Avec la participation de <a href="https://www.linkedin.com/in/bastien-simon-b32b85173/">Bastien Simon</a> et <a href="https://www.linkedin.com/in/elise-montaut/">Élise Montaut</a>, consultants UX</li>
+<ul class="equipe">
+<li><a href="https://www.linkedin.com/in/llegendart-expert-passionné/"><span class="equipe__initiales" aria-hidden="true">LL</span><span class="equipe__qui"><strong>Ludovic Legendart</strong> intervenant, CTO et consultant, GREEN Conseil</span><span class="equipe__lien">LinkedIn</span></a></li>
+<li><a href="https://www.linkedin.com/in/fabio-rocco/"><span class="equipe__initiales" aria-hidden="true">FR</span><span class="equipe__qui"><strong>Fabio Rocco</strong> intervenant, consultant digital</span><span class="equipe__lien">LinkedIn</span></a></li>
+<li><a href="https://www.linkedin.com/in/bastien-simon-b32b85173/"><span class="equipe__initiales" aria-hidden="true">BS</span><span class="equipe__qui"><strong>Bastien Simon</strong> participation, consultant UX</span><span class="equipe__lien">LinkedIn</span></a></li>
+<li><a href="https://www.linkedin.com/in/elise-montaut/"><span class="equipe__initiales" aria-hidden="true">EM</span><span class="equipe__qui"><strong>Élise Montaut</strong> participation, consultante UX</span><span class="equipe__lien">LinkedIn</span></a></li>
 </ul>
 
 <h2 id="1-le-web-et-internet">1. Le web et internet</h2>
@@ -3778,15 +3787,16 @@ img {
 
 <thead><tr><th scope="col">Mesure</th><th scope="col">Version 2025/2026</th><th scope="col">Version actuelle</th></tr></thead>
 <tbody>
-<tr><th scope="row">Fichiers demandés</th><td>une dizaine</td><td>3</td></tr>
+<tr><th scope="row">Fichiers demandés</th><td>une dizaine</td><td>5</td></tr>
 <tr><th scope="row">Services extérieurs appelés</th><td>4 (polices, coloration du code, logo)</td><td>aucun</td></tr>
-<tr><th scope="row">Images</th><td>3 PNG, 518 Ko</td><td>3 dessins SVG écrits dans la page</td></tr>
-<tr><th scope="row">Poids de la page et de ses fichiers</th><td>766 Ko, sans compter les services extérieurs</td><td>320 Ko (moins de 100 Ko une fois compressés par le serveur)</td></tr>
-<tr><th scope="row">PDF à télécharger</th><td>8,8 Mo</td><td>1,6 Mo</td></tr>
+<tr><th scope="row">Images</th><td>3 PNG, 518 Ko</td><td>le logo et 3 dessins, en SVG</td></tr>
+<tr><th scope="row">Poids de la page et de ses fichiers</th><td>766 Ko, sans compter les services extérieurs</td><td>365 Ko (environ 130 Ko une fois compressés par le serveur)</td></tr>
+<tr><th scope="row">PDF à télécharger</th><td>8,8 Mo</td><td>2,1 Mo</td></tr>
 <tr><th scope="row">Erreurs d'accessibilité vues par un robot (axe)</th><td>26 éléments en défaut, dont 22 de contraste</td><td>aucun</td></tr>
 </tbody>
 </table>
 </div>
+<p><strong>Alléger n'oblige pas à effacer la marque.</strong> Un premier essai de refonte avait aussi retiré le logo, les couleurs et la police de l'école. La page était légère, et on ne savait plus d'où elle venait. L'identité est revenue pour 38 Ko : un logo en SVG nettoyé et une seule police, réduite aux caractères du français. Les deux sont hébergés avec la page, au lieu d'être demandés à d'autres sites. Quand vous allégez une maquette, coupez d'abord les photos trop lourdes, les services extérieurs et les scripts inutiles.</p>
 <p>Zéro erreur pour le robot : on aurait pu s'arrêter là. On a continué à la main, avec le clavier, le zoom et un lecteur d'écran, sur les 106 critères du RGAA. Voici une partie de ce que le robot n'avait pas vu, corrigé depuis :</p>
 <ul>
 <li>Dans la page de départ de votre projet, en mode sombre, les liens du menu étaient bleu foncé sur noir.</li>
@@ -4446,7 +4456,7 @@ img {
 <p class="fin">Support de cours - EFREI, M1 UX Design, développement web, 2026/2027. État des textes de loi et des outils vérifié en décembre 2026.</p>
 </main>
 <footer class="pied">
-<p>EFREI, M1 UX Design, développement web, 2026/2027. Ludovic Legendart et Fabio Rocco. Le <a href="https://github.com/TonyEight/efrei-m1-ux-devweb">code de cette page</a> est ouvert, inspectez-le. Pour lire hors ligne ou imprimer : <a href="efrei-m1-ux-developpement-web-2026-2027.pdf">le support en PDF (1,6 Mo)</a>. Ce support ne vous suit pas ; en ligne, GitHub enregistre votre adresse IP pour sa sécurité.</p>
+<p>EFREI, M1 UX Design, développement web, 2026/2027. Ludovic Legendart et Fabio Rocco. Le <a href="https://github.com/TonyEight/efrei-m1-ux-devweb">code de cette page</a> est ouvert, inspectez-le. Pour lire hors ligne ou imprimer : <a href="efrei-m1-ux-developpement-web-2026-2027.pdf">le support en PDF (2,1 Mo)</a>. Ce support ne vous suit pas ; en ligne, GitHub enregistre votre adresse IP pour sa sécurité.</p>
 </footer>
 </body>
 </html>

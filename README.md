@@ -13,7 +13,7 @@ Comprendre comment une page web fonctionne, en construire une vraie, et savoir j
 
 Pour lire le support en ligne : <https://tonyeight.github.io/efrei-m1-ux-devweb/>.
 
-Pour le lire sans connexion : téléchargez le dépôt (bouton vert **Code**, puis **Download ZIP**), décompressez-le et ouvrez `support/index.html` dans votre navigateur. Un PDF de 1,6 Mo se trouve dans le même dossier.
+Pour le lire sans connexion : téléchargez le dépôt (bouton vert **Code**, puis **Download ZIP**), décompressez-le et ouvrez `support/index.html` dans votre navigateur. Un PDF de 2,1 Mo se trouve dans le même dossier.
 
 ## Ce que contient le dépôt
 
@@ -23,7 +23,7 @@ Pour le lire sans connexion : téléchargez le dépôt (bouton vert **Code**, pu
 | `exercices/` | l'énoncé du fil rouge, les fichiers de départ, les recettes CSS, la grille d'audit |
 | `docs/` | plan de cours, plan du support, guide d'installation, glossaire, questions de révision, [rapport de conformité](docs/conformite-2026-2027.md) |
 
-Le support applique ce qu'il enseigne : aucune ressource extérieure, trois fichiers, lisible au clavier, en sombre, sur téléphone et sans JavaScript. Ses mesures et ses défauts connus sont dans la section 7.4. Vous en trouvez un autre ? Ouvrez une issue avec l'endroit, la preuve et la personne gênée.
+Le support applique ce qu'il enseigne : aucune ressource extérieure, cinq fichiers légers, lisible au clavier, en sombre, sur téléphone et sans JavaScript. Ses mesures et ses défauts connus sont dans la section 7.4. Vous en trouvez un autre ? Ouvrez une issue avec l'endroit, la preuve et la personne gênée.
 
 ## Versions par promotion
 
