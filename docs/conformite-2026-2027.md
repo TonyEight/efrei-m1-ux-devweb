@@ -6,12 +6,12 @@ Vous êtes étudiant ? Lisez surtout la partie 2 : ce sont de vrais défauts, tr
 
 ## 1. Le résultat
 
-| Référentiel | Conforme | Sans objet | Non conforme | À vérifier ou à décider |
-|---|---|---|---|---|
-| RGAA 4.1.2, 106 critères | 58 | 48 | 0 | 0 |
-| RGESN 2024, 78 critères | 31 | 35 | 0 | 12 |
+| Référentiel | Conforme | Sans objet | Non validé |
+|---|---|---|---|
+| RGAA 4.1.2, 106 critères | 58 | 48 | 0 |
+| RGESN 2024, 78 critères | 36 | 35 | 7 |
 
-Pour le RGAA, tous les critères applicables sont respectés dans cette auto-évaluation. Pour le RGESN, les points ouverts concernent l'hébergement, qui n'est pas encore choisi, et le nom de la personne référente.
+Pour le RGAA, tous les critères applicables sont respectés dans cette auto-évaluation. Pour le RGESN, tout ce qui dépend de la page est validé. Les sept critères non validés concernent les centres de données de l'hébergeur, GitHub Pages, qui ne publie pas les preuves demandées.
 
 **Pages évaluées**
 
@@ -66,27 +66,34 @@ Trois de ces défauts étaient dans des fichiers que vous alliez copier. Un mod�
 
 Une version bêta a été publiée en décembre 2026. Elle n'est pas encore applicable et contient 126 critères pour le web. Deux nouveautés ont déjà été testées ici : l'élément qui reçoit le focus n'est jamais entièrement caché, et les cibles isolées font au moins 24 px de côté. Les numéros de critères changent : la grille d'audit devra être reprise quand la version 5 s'appliquera.
 
-## 6. Les 12 points ouverts du RGESN
+## 6. L'hébergement : ce que GitHub Pages permet de prouver
 
-La page elle-même est prête : 3 fichiers, aucun service extérieur, lisible sans connexion une fois téléchargée. Les réponses qui manquent appartiennent à l'hébergeur et à l'équipe.
+Le support est publié avec GitHub Pages, à l'adresse https://tonyeight.github.io/efrei-m1-ux-devweb/. GitHub garde les fichiers, et le réseau de la société Fastly les distribue. Mesures faites sur le site en ligne le 25 décembre 2026.
 
-| Critère | La question à poser à l'hébergeur | Une bonne réponse |
+**Ce qui est validé**
+
+| Critère | Ce qu'on a vérifié | Résultat |
 |---|---|---|
-| 1.7 | Le site est-il servi en HTTPS, avec un certificat renouvelé automatiquement ? | oui, par défaut |
-| 3.3 | Proposez-vous HTTP/2 ou HTTP/3, et IPv6 ? | oui, sans réglage |
-| 6.2 | Quelle durée de cache pour les fichiers ? | quelques heures au moins, avec vérification de la version |
-| 6.3 | Les fichiers sont-ils compressés à l'envoi ? | gzip ou Brotli : la page passe alors de 320 à moins de 100 Ko |
-| 8.1 | Publiez-vous un bilan et des objectifs environnementaux chiffrés ? | un document daté et public |
-| 8.2 | Combien d'années gardez-vous vos serveurs, et que deviennent-ils ? | une durée et une filière de réemploi |
-| 8.3 | Quel est le PUE du centre qui hébergera le site ? | un chiffre annuel pour ce centre, le plus proche de 1 |
-| 8.4 | Quel est son WUE, donc sa consommation d'eau ? | un chiffre annuel pour ce centre, le plus proche de 0 |
-| 8.5 | D'où vient l'électricité, preuve à l'appui ? | une origine documentée, renouvelable en majorité |
-| 8.6 | Dans quel pays se trouvent les serveurs ? | en France ou à côté, là où sont les étudiants |
-| 8.7 | La chaleur des serveurs est-elle récupérée ? | oui, ou un refroidissement économe décrit |
+| 1.7 Chiffrement | documentation et site en ligne | HTTPS actif, certificat géré par GitHub |
+| 3.3 Protocoles | site en ligne et documentation | HTTP/2 mesuré, adresses IPv6 documentées |
+| 6.2 Cache | en-têtes du serveur | dix minutes de cache, puis vérification : si rien n'a changé, 0 octet est renvoyé |
+| 6.3 Compression | en-têtes du serveur | gzip actif |
 
-Le douzième point, le critère 1.3, attend un nom : celui de la personne qui veille au budget de poids et relance ce contrôle avant chaque session.
+**Ce qui n'est pas validé**
 
-**Et GitHub Pages ?** C'est la piste évoquée dans le dépôt. Sa documentation confirme le HTTPS. Nous n'avons pas trouvé de chiffres d'énergie ou d'eau propres à ce service : dans cet état, il ne permet pas de répondre aux critères 8.1 à 8.7.
+| Critère | Ce qu'on sait | Ce qui manque |
+|---|---|---|
+| 8.1 Démarche environnementale | Fastly publie un bilan annuel et dit préparer un objectif climatique | un objectif chiffré, et tout élément sur les serveurs de GitHub |
+| 8.2 Vie des équipements | rien de trouvé | la durée de vie des serveurs et leur réemploi |
+| 8.3 PUE, l'efficacité énergétique | 1,51 en moyenne en 2025 pour Fastly, d'après un extrait de son rapport. Plus on est proche de 1, mieux c'est | un chiffre plus bas, et celui de GitHub |
+| 8.4 WUE, la consommation d'eau | rien de trouvé | un chiffre |
+| 8.5 Origine de l'électricité | Fastly couvre par des certificats toute l'électricité non renouvelable de son réseau depuis 2025 | la même preuve pour les serveurs de GitHub |
+| 8.6 Lieu des serveurs | réseau mondial, sans pays garanti | un pays où l'électricité émet moins de 100 g de CO2 par kWh |
+| 8.7 Chaleur des serveurs | rien de trouvé | une récupération de chaleur, ou un PUE inférieur à 1,3 |
+
+**Pourquoi garder GitHub Pages malgré tout ?** C'est gratuit, le code y est déjà, et chaque binôme peut y publier sa page. Le poids du support reste sous les 100 Ko compressés par visite. Un hébergeur qui publie ces sept réponses serait un meilleur choix écologique : c'est un compromis, et on l'assume par écrit.
+
+**Et vos données ?** Le support ne collecte rien et ne dépose aucun traceur. GitHub enregistre l'adresse IP des visiteurs pour sa sécurité. Pour l'éviter, téléchargez le dépôt et lisez le support sans connexion.
 
 ## 7. RGAA 4.1.2, critère par critère
 
@@ -270,11 +277,11 @@ Le douzième point, le critère 1.3, attend un nom : celui de la personne qui ve
 |---|---|---|---|
 | 1.1 | Le service numérique a-t-il été évalué favorablement en termes d'utilité en tenant compte de ses impacts environnementaux ? | Conforme | Un support unique pour deux journées, qui remplace 8,8 Mo de PDF |
 | 1.2 | Le service numérique a-t-il défini ses cibles utilisatrices, les besoins métiers et les attentes réelles des utilisateurs-cibles ? | Conforme | Public et besoins décrits dans le plan de cours |
-| 1.3 | Le service numérique a-t-il au moins un référent identifié en écoconception numérique ? | À décider | Nommer la personne référente |
+| 1.3 | Le service numérique a-t-il au moins un référent identifié en écoconception numérique ? | Conforme | Ludovic Legendart, intervenant du cours : suit le budget de poids et relance ce contrôle avant chaque session |
 | 1.4 | Le service numérique réalise-t-il régulièrement des revues pour s'assurer du respect de sa démarche d'écoconception ? | Conforme | Contrôle prévu avant chaque session |
 | 1.5 | Le service numérique s'est-il fixé des objectifs en matière de réduction ou de limitation de ses propres impacts environnementaux ? | Conforme | Budget : 350 Ko et 3 fichiers pour la page du cours |
-| 1.6 | Le service numérique collecte-t-il la donnée de façon responsable et raisonnée ? | Conforme | Aucune donnée collectée |
-| 1.7 | Le service numérique a-t-il recours à un niveau de chiffrement adapté à ses besoins ? | À vérifier | Certificat à la charge de l'hébergeur, voir la partie 6 |
+| 1.6 | Le service numérique collecte-t-il la donnée de façon responsable et raisonnée ? | Conforme | Le support ne collecte rien. GitHub enregistre l'adresse IP des visiteurs pour sa sécurité |
+| 1.7 | Le service numérique a-t-il recours à un niveau de chiffrement adapté à ses besoins ? | Conforme | HTTPS actif, certificat géré par GitHub |
 | 1.8 | Le service numérique a-t-il mis en place des efforts d'open source ? | Conforme | Code source public |
 | 1.9 | Le service numérique a-t-il été conçu avec des technologies standard interopérables plutôt que des technologies spécifiques et fermées ? | Conforme | HTML, CSS et un peu de JavaScript |
 | 1.10 | Le service numérique repose-t-il sur des API documentées et ouvertes pour interagir avec le matériel ? | Sans objet | Aucun accès au matériel |
@@ -300,7 +307,7 @@ Le douzième point, le critère 1.3, attend un nom : celui de la personne qui ve
 |---|---|---|---|
 | 3.1 | Le service numérique repose-t-il sur une architecture, des ressources ou des composants conçus pour réduire leurs propres impacts environnementaux ? | Conforme | Fichiers statiques, sans base de données |
 | 3.2 | Le service numérique fonctionne-t-il sur une architecture pouvant adapter la quantité de ressources utilisées à la consommation du service ? | Sans objet | Aucun serveur applicatif |
-| 3.3 | Le service numérique est-il en mesure de supporter l'évolution technique des protocoles ? | À vérifier | Protocoles à la charge de l'hébergeur, voir la partie 6 |
+| 3.3 | Le service numérique est-il en mesure de supporter l'évolution technique des protocoles ? | Conforme | HTTP/2 mesuré, adresses IPv6 documentées |
 | 3.4 | Le service numérique garantit-il la mise à disposition de mises à jour correctives pendant toute la durée de vie prévue des équipements et des logiciels liés au service ? | Sans objet | Aucun logiciel installé |
 | 3.5 | Le service numérique propose-t-il d'installer des mises à jour correctives indépendamment des mises à jour évolutives de façon transparente ? | Sans objet | Aucun logiciel installé |
 | 3.6 | Le service numérique propose-t-il les mises à jour incrémentielles, afin de ne pas remplacer tout le code à chaque mise à jour ? | Sans objet | Aucun logiciel installé |
@@ -344,8 +351,8 @@ Le douzième point, le critère 1.3, attend un nom : celui de la personne qui ve
 | Critère | Question | État | Constat |
 |---|---|---|---|
 | 6.1 | Le service numérique s'astreint-il à un poids maximum et une limite de requête par écran ? | Conforme | 3 fichiers, 320 Ko, moins de 100 Ko une fois compressés |
-| 6.2 | Le service numérique utilise-t-il des mécanismes de mise en cache pour la totalité des contenus transférés dont il a le contrôle ? | À vérifier | Cache à la charge de l'hébergeur, voir la partie 6 |
-| 6.3 | Le service numérique a-t-il mis en place des techniques de compression pour les ressources transférées dont il a le contrôle ? | À vérifier | Compression à la charge de l'hébergeur, voir la partie 6 |
+| 6.2 | Le service numérique utilise-t-il des mécanismes de mise en cache pour la totalité des contenus transférés dont il a le contrôle ? | Conforme | Dix minutes de cache, puis vérification : 0 octet si rien n'a changé |
+| 6.3 | Le service numérique a-t-il mis en place des techniques de compression pour les ressources transférées dont il a le contrôle ? | Conforme | gzip mesuré sur le site en ligne |
 | 6.4 | Le service numérique affiche-t-il majoritairement des images dont les dimensions d'origine correspondent aux dimensions du contexte d'affichage ? | Sans objet | Aucune photo |
 | 6.5 | Le service numérique évite-t-il de déclencher le chargement de ressources et de contenus inutilisés pour chaque fonctionnalité ? | Conforme | Rien n'est chargé sans servir. Le PDF n'est téléchargé que sur demande |
 | 6.6 | Le service numérique restreint-il l'usage des capteurs des terminaux utilisateurs au besoin du service ? | Sans objet | Aucun capteur |
@@ -364,13 +371,13 @@ Le douzième point, le critère 1.3, attend un nom : celui de la personne qui ve
 
 | Critère | Question | État | Constat |
 |---|---|---|---|
-| 8.1 | Le service numérique utilise-t-il un hébergement ayant une démarche de réduction de son empreinte environnementale ? | À vérifier | À la charge de l'hébergeur, voir la partie 6 |
-| 8.2 | Le service numérique utilise-t-il un hébergement qui fournit une politique de gestion durable des équipements ? | À vérifier | À la charge de l'hébergeur, voir la partie 6 |
-| 8.3 | Le service numérique utilise-t-il un hébergement dont le PUE (Power Usage Effectiveness) est minimisé ? | À vérifier | À la charge de l'hébergeur, voir la partie 6 |
-| 8.4 | Le service numérique utilise-t-il un hébergement dont son WUE (Water Usage Effectiveness) est minimisé ? | À vérifier | À la charge de l'hébergeur, voir la partie 6 |
-| 8.5 | Le service numérique utilise-t-il un hébergement dont l'origine de consommation d'électricité est documentée et majoritairement d'origine renouvelable ? | À vérifier | À la charge de l'hébergeur, voir la partie 6 |
-| 8.6 | Le service numérique utilise-t-il un hébergement dont la localisation géographique est cohérente avec ses activités et qui minimise son empreinte environnementale ? | À vérifier | À la charge de l'hébergeur, voir la partie 6 |
-| 8.7 | Le service numérique utilise-t-il un hébergement qui traite efficacement la chaleur produite par les serveurs ? | À vérifier | À la charge de l'hébergeur, voir la partie 6 |
+| 8.1 | Le service numérique utilise-t-il un hébergement ayant une démarche de réduction de son empreinte environnementale ? | Non validé | GitHub Pages ne permet pas de le prouver, voir la partie 6 |
+| 8.2 | Le service numérique utilise-t-il un hébergement qui fournit une politique de gestion durable des équipements ? | Non validé | GitHub Pages ne permet pas de le prouver, voir la partie 6 |
+| 8.3 | Le service numérique utilise-t-il un hébergement dont le PUE (Power Usage Effectiveness) est minimisé ? | Non validé | GitHub Pages ne permet pas de le prouver, voir la partie 6 |
+| 8.4 | Le service numérique utilise-t-il un hébergement dont son WUE (Water Usage Effectiveness) est minimisé ? | Non validé | GitHub Pages ne permet pas de le prouver, voir la partie 6 |
+| 8.5 | Le service numérique utilise-t-il un hébergement dont l'origine de consommation d'électricité est documentée et majoritairement d'origine renouvelable ? | Non validé | GitHub Pages ne permet pas de le prouver, voir la partie 6 |
+| 8.6 | Le service numérique utilise-t-il un hébergement dont la localisation géographique est cohérente avec ses activités et qui minimise son empreinte environnementale ? | Non validé | GitHub Pages ne permet pas de le prouver, voir la partie 6 |
+| 8.7 | Le service numérique utilise-t-il un hébergement qui traite efficacement la chaleur produite par les serveurs ? | Non validé | GitHub Pages ne permet pas de le prouver, voir la partie 6 |
 | 8.8 | Le service numérique héberge-t-il de façon distincte les données "chaudes" et "froides" ? | Sans objet | Aucune base de données ni calcul différé |
 | 8.9 | Le service numérique duplique-t-il les données uniquement lorsque cela est nécessaire ? | Sans objet | Aucune base de données ni calcul différé |
 | 8.10 | Le service numérique tient-il compte des contraintes externes pour minimiser l'impact environnemental des calculs et transferts de données asynchrones ? | Sans objet | Aucune base de données ni calcul différé |
@@ -393,3 +400,6 @@ Le douzième point, le critère 1.3, attend un nom : celui de la personne qui ve
 - [RGAA 5, version bêta](https://rgaa5.accessibilite.numerique.gouv.fr/)
 - [RGESN 2024](https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/)
 - [HTTPS sur GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https)
+- [Données enregistrées par GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)
+- [Adresses IPv6 de GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
+- [Bilan environnemental 2025 de Fastly, présentation](https://www.fastly.com/blog/fastlys-2025-sustainability-report-running-decarbonization-marathon) et [rapport complet](https://investors.fastly.com/static-files/f978f9d2-b38f-49ef-9797-cc8a5174895d), dont nous n'avons lu qu'un extrait

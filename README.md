@@ -11,7 +11,9 @@ Comprendre comment une page web fonctionne, en construire une vraie, et savoir j
 | étudiant, avant un quiz | [les questions de révision](docs/quiz-revision.md) et [le glossaire](docs/glossaire.md) |
 | enseignant | [le plan de cours](docs/plan-de-cours-2026-2027.md) et [le plan du support](docs/plan-support-2026-2027.md) |
 
-Pour lire le support : téléchargez le dépôt (bouton vert **Code**, puis **Download ZIP**), décompressez-le et ouvrez `support/index.html` dans votre navigateur. Il fonctionne sans connexion. Un PDF de 1,6 Mo se trouve dans le même dossier.
+Pour lire le support en ligne : <https://tonyeight.github.io/efrei-m1-ux-devweb/>.
+
+Pour le lire sans connexion : téléchargez le dépôt (bouton vert **Code**, puis **Download ZIP**), décompressez-le et ouvrez `support/index.html` dans votre navigateur. Un PDF de 1,6 Mo se trouve dans le même dossier.
 
 ## Ce que contient le dépôt
 
