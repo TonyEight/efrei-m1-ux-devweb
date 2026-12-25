@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Billet Doux : la place de concert que vous ne pouvez plus honorer, au prix où vous l'avez payée.">
+  <title>Billet Doux - places de concert entre étudiants</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER : conteneur flex, logo d'un côté, navigation de l'autre -->
+  <header class="header">
+    <a class="header__logo" href="#hero">Billet Doux</a>
+    <nav class="header__nav" aria-label="Navigation principale">
+      <a href="#services">Le principe</a>
+      <a href="#faq">Questions</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO : centrage parfait en flexbox, un seul h1 dans toute la page -->
+    <section class="hero" id="hero">
+      <h1 class="hero__titre">Le concert est complet. Pas pour vous.</h1>
+      <p class="hero__soustitre">
+        Des étudiants revendent la place qu'ils ne peuvent plus utiliser,
+        au prix où ils l'ont payée. Pas un euro de plus.
+      </p>
+      <a class="btn btn--primaire" href="#services">Voir comment ça marche</a>
+    </section>
+
+    <!-- SERVICES : grille de cartes, responsive sans media query -->
+    <section class="services" id="services">
+      <h2>Trois façons d'en profiter</h2>
+      <div class="services__grille">
+
+        <article class="carte">
+          <h3 class="carte__titre">Reprendre une place</h3>
+          <p class="carte__texte">
+            Dites quel concert vous fait rêver, on vous prévient dès qu'une
+            place se libère.
+          </p>
+          <a class="carte__lien" href="#faq">Comment être prévenu</a>
+        </article>
+
+        <article class="carte">
+          <h3 class="carte__titre">Revendre la sienne</h3>
+          <p class="carte__texte">
+            Partiel déplacé, train annulé, ex dans la fosse : votre place
+            repart en deux minutes.
+          </p>
+          <a class="carte__lien" href="#faq">Fixer le prix de revente</a>
+        </article>
+
+        <article class="carte">
+          <h3 class="carte__titre">Y aller à plusieurs</h3>
+          <p class="carte__texte">
+            Vous n'avez personne avec qui y aller ? Rejoignez un petit groupe
+            qui part de votre campus.
+          </p>
+          <a class="carte__lien" href="#faq">Trouver un groupe</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- FAQ : accordéon natif, zéro JavaScript -->
+    <section class="faq" id="faq">
+      <h2>Questions fréquentes</h2>
+
+      <details class="faq__item">
+        <summary class="faq__question">Puis-je revendre ma place plus cher ?</summary>
+        <p class="faq__reponse">
+          Non. Le prix d'origine est lu sur le billet et sert de plafond.
+          Vous pouvez en revanche la céder moins cher.
+        </p>
+      </details>
+
+      <details class="faq__item">
+        <summary class="faq__question">Comment être sûr que le billet est vrai ?</summary>
+        <p class="faq__reponse">
+          L'ancien billet est annulé et un nouveau est émis à votre nom.
+          Le vendeur est payé le lendemain du concert.
+        </p>
+      </details>
+
+      <details class="faq__item">
+        <summary class="faq__question">Et si je ne connais personne sur place ?</summary>
+        <p class="faq__reponse">
+          Rejoignez un groupe de votre campus. Vous voyez qui en fait partie
+          avant d'accepter, et vous pouvez en partir quand vous voulez.
+        </p>
+      </details>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Billet Doux - service fictif, créé pour le cours de développement web</p>
+  </footer>
+
+</body>
+</html>
