@@ -19,7 +19,7 @@ Pour lire le support : téléchargez le dépôt (bouton vert **Code**, puis **Do
 |---|---|
 | `support/` | le support de cours et l'exemple complet "Billet Doux" (`support/exemple/`) |
 | `exercices/` | l'énoncé du fil rouge, les fichiers de départ, les recettes CSS, la grille d'audit |
-| `docs/` | plan de cours, plan du support, guide d'installation, glossaire, questions de révision |
+| `docs/` | plan de cours, plan du support, guide d'installation, glossaire, questions de révision, [rapport de conformité](docs/conformite-2026-2027.md) |
 
 Le support applique ce qu'il enseigne : aucune ressource extérieure, trois fichiers, lisible au clavier, en sombre, sur téléphone et sans JavaScript. Ses mesures et ses défauts connus sont dans la section 7.4. Vous en trouvez un autre ? Ouvrez une issue avec l'endroit, la preuve et la personne gênée.
 

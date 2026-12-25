@@ -148,7 +148,7 @@ code { font-family: var(--police-code); font-size: 0.9em; }
 .barre__titre { display: none; margin: 0; font-weight: 700; line-height: 1.2; }
 .barre__titre a { color: inherit; text-decoration: none; display: inline-block; padding: var(--e2) 0; }
 .barre__titre span { display: none; font-weight: 400; color: var(--texte-doux); }
-.barre__outils { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--e1) var(--e2); flex: 1; }
+.barre__outils { min-width: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--e1) var(--e2); flex: 1; }
 .barre__pdf { display: none; font-size: 0.9375rem; white-space: nowrap; padding: var(--e2); }
 
 .bouton {
@@ -208,8 +208,8 @@ li + li { margin-top: var(--e1); }
 .fraicheur, .fin { font-size: 0.9375rem; color: var(--texte-doux); }
 .fraicheur { border-left: 3px solid var(--trait); padding-left: var(--e3); }
 .formule { font-size: 1.125rem; }
-blockquote { margin: 0 auto var(--e3); padding: var(--e2) var(--e4); border-left: 4px solid var(--accent); font-size: 1.125rem; }
-blockquote > :last-child { margin-bottom: 0; }
+blockquote, .prompt { margin: 0 auto var(--e3); padding: var(--e2) var(--e4); border-left: 4px solid var(--accent); font-size: 1.125rem; }
+blockquote > :last-child, .prompt > :last-child { margin-bottom: 0; }
 
 /* 5. BLOCS -------------------------------------------------- */
 .repere { display: grid; gap: var(--e2) var(--e4); padding: var(--e3) 0; border-bottom: 1px solid var(--trait); }
@@ -245,6 +245,7 @@ table { width: 100%; border-collapse: collapse; font-size: 0.9688rem; line-heigh
 caption.invisible, .invisible { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 caption { text-align: left; font-size: 0.875rem; color: var(--texte-doux); padding-bottom: var(--e2); }
 th, td { padding: 10px var(--e3) 10px 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--trait); min-width: 7.5rem; }
+tbody th { font-weight: 400; }
 thead th { border-bottom: 2px solid var(--texte); }
 
 pre {
@@ -304,11 +305,13 @@ figcaption { font-size: 0.9375rem; color: var(--texte-doux); margin-top: var(--e
 .d-grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; }
 .d-btn { padding: 12px 24px; background: var(--accent); color: var(--fond); font-weight: 600; border-radius: var(--rayon); }
 .d-btn--serre { padding: 2px 4px; }
-/* Couleurs fixes ici : la démonstration doit garder son contraste fautif dans les deux thèmes */
-.d-contraste { background: #ffffff; padding: var(--e3); }
+/* Couleurs fixes ici : la même démonstration dans les deux thèmes. Le gris pâle ne vient que si on le demande */
+.d-contraste { color: #3d4250; background: #ffffff; padding: var(--e3); }
 .d-contraste p { margin: 0 0 var(--e2); font-size: 1.125rem; }
-.d-faible { color: #aaaaaa; }
-.d-fort { color: #3d4250; }
+.d-contraste:has(:checked) .d-essai { color: #aaaaaa; }
+.d-contraste label { display: inline-flex; align-items: center; gap: var(--e2); min-height: 44px; font-size: 1rem; }
+.d-contraste input { width: 24px; height: 24px; margin: 0; }
+.d-contraste :focus-visible { outline-color: #a3004f; }
 .d-form label { display: block; font-weight: 600; }
 .d-form input { width: 100%; min-height: 44px; padding: 0 var(--e2); font: inherit; color: var(--texte); background: var(--fond); border: 1px solid var(--texte-doux); border-radius: var(--rayon); }
 .d-form p { margin: var(--e1) 0 0; font-size: 0.9375rem; color: var(--texte-doux); }
@@ -330,10 +333,12 @@ figcaption { font-size: 0.9375rem; color: var(--texte-doux); margin-top: var(--e
   .repere { grid-template-columns: 2fr 1fr 1fr; }
   .barre__titre { display: block; }
   .barre__outils { flex: none; }
-  .barre__titre span { display: inline; margin-left: var(--e2); }
-  .barre__pdf { display: inline; }
   h1 { font-size: 3rem; }
   h2 { font-size: 2.25rem; }
+}
+@media (min-width: 800px) {
+  .barre__titre span { display: inline; margin-left: var(--e2); }
+  .barre__pdf { display: inline; }
 }
 @media (min-width: 1000px) {
   body { display: grid; grid-template-columns: 19rem minmax(0, 1fr); }

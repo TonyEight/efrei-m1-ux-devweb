@@ -4,7 +4,7 @@ Elle sert deux fois : pour l'audit croisé du jour 2 (25 minutes à deux) et com
 
 Pour chaque point, notez **OK**, **à corriger** ou **sans objet**, avec ce que vous avez vu. "Le focus est invisible sur les liens du footer" est un constat. "Le focus est à revoir" n'en est pas un.
 
-Les références entre parenthèses renvoient au RGAA 4.1 et au RGESN de mai 2024, vérifiés en décembre 2026. Vous n'avez pas à les apprendre : elles servent à retrouver le texte officiel.
+Les références entre parenthèses renvoient au RGAA 4.1.2 et au RGESN de mai 2024. Les numéros ont été vérifiés dans les textes officiels en décembre 2026. Ils changeront quand le RGAA 5, aujourd'hui en version bêta, s'appliquera. Vous n'avez pas à les apprendre : elles servent à retrouver le texte officiel.
 
 ## 1. Sans la souris (3 min)
 

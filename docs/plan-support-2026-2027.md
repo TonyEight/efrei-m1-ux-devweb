@@ -48,7 +48,7 @@ Le support applique ce qu'il enseigne. Avant de publier une modification :
 | Poids médian d'une page et part des images | HTTP Archive, données 2025, lues dans des sources secondaires | décembre 2026 |
 | Part des terminaux dans l'impact du numérique, 50 à 86 % | Arcep, données 2022 | décembre 2026 |
 | 78 critères, critères UX cités en 7.2 | RGESN, version de mai 2024 | décembre 2026 |
-| Calendrier du RGAA 5 | annonces de la direction interministérielle du numérique | décembre 2026, publication à confirmer |
+| Statut du RGAA 5 | dépôt officiel du référentiel | décembre 2026 : version bêta, pas encore applicable |
 
 ## Refaire le PDF
 

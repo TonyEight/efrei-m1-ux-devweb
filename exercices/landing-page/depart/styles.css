@@ -67,6 +67,11 @@ h1, h2, h3 {
   line-height: 1.2;
 }
 
+/* Sans cette ligne, les liens restent bleu foncé sur fond noir en mode sombre */
+a {
+  color: var(--couleur-primaire);
+}
+
 img {
   max-width: 100%;
   height: auto;
@@ -76,6 +81,21 @@ img {
 :focus-visible {
   outline: 3px solid var(--couleur-primaire);
   outline-offset: 2px;
+}
+
+/* Lien d'évitement : hors de l'écran, il apparaît quand il reçoit le focus */
+.evitement {
+  position: absolute;
+  top: -100px;
+  left: var(--espace-m);
+  z-index: 200;                     /* au-dessus du header collant */
+  padding: var(--espace-s) var(--espace-m);
+  background-color: var(--couleur-primaire);
+  color: var(--couleur-fond);
+}
+
+.evitement:focus {
+  top: var(--espace-m);
 }
 
 /* ============================================================

@@ -369,6 +369,7 @@ Et dans la media query, en bas du fichier :
 /* On remplace le triangle par un indicateur : sans lui, rien ne dit que ça s'ouvre */
 .faq__question::after {
   content: "+";
+  content: "+" / ""; /* décoratif : le lecteur d'écran ne le lit pas */
   font-size: 1.5rem;
   color: var(--couleur-primaire);
   transition: transform 0.2s ease;

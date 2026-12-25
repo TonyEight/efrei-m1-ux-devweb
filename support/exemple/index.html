@@ -9,6 +9,9 @@
 </head>
 <body>
 
+  <!-- Lien d'évitement : premier élément atteint avec Tab, il saute l'en-tête -->
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
   <!-- HEADER : conteneur flex, logo d'un côté, navigation de l'autre -->
   <header class="header">
     <a class="header__logo" href="#hero">Billet Doux</a>
@@ -18,7 +21,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="contenu">
 
     <!-- HERO : centrage parfait en flexbox, un seul h1 dans toute la page -->
     <section class="hero" id="hero">

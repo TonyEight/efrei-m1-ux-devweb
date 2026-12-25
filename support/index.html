@@ -6,7 +6,7 @@
 <title>Développement web pour designers UX - support de cours 2026/2027</title>
 <meta name="description" content="Support de cours EFREI M1 UX Design : comprendre le web, lire et écrire du HTML et du CSS, concevoir accessible et sobre, travailler avec l'IA sans lui laisser les commandes.">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23a3004f'/%3E%3Cpath d='M6 4 2.5 8 6 12M10 4l3.500 4L10 12' stroke='white' stroke-width='1.6' fill='none'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2016%2016'%3E%3Crect%20width='16'%20height='16'%20rx='3'%20fill='%23a3004f'/%3E%3Cpath%20d='M6%204%202.5%208%206%2012M10%204l3.500%204L10%2012'%20stroke='white'%20stroke-width='1.6'%20fill='none'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="support.css">
 <script src="support.js" defer></script>
 </head>
@@ -136,12 +136,12 @@
 <caption class="invisible">Quel chemin prendre ?</caption>
 <thead><tr><th scope="col">Votre situation</th><th scope="col">Lisez</th><th scope="col">Temps</th></tr></thead>
 <tbody>
-<tr><td>Je n'ai jamais vu une ligne de code</td><td>Chapitres 1 à 3, puis <a href="#51-structure-dune-page-html">5.1</a> et <a href="#52-la-semantique-html-pourquoi-les-balises-ont-un-sens">5.2</a></td><td>1 h 15</td></tr>
-<tr><td>Je prépare le premier jour</td><td>Chapitre <a href="#4-vos-outils-vs-code-et-les-navigateurs">4</a>, avec le guide d'installation, et <a href="#81-le-brief">8.1</a></td><td>45 min</td></tr>
-<tr><td>Je travaille entre les deux jours</td><td><a href="#61-le-box-model-la-fondation-de-tout">6.1</a> à <a href="#64-grid-la-grille-native">6.4</a>, puis <a href="#67-variables-css-et-design-tokens">6.7</a></td><td>1 h</td></tr>
-<tr><td>Je suis bloqué sur mon projet</td><td><a href="#611-exemple-complet-une-mini-landing-page">L'exemple complet 6.11</a> et <a href="#84-les-etapes">les étapes 8.4</a></td><td>20 min</td></tr>
-<tr><td>Je veux utiliser l'IA sans me faire avoir</td><td>Chapitre <a href="#9-coder-et-designer-avec-lia">9</a>, surtout <a href="#93-la-boucle-des-six-gestes">la boucle des six gestes</a></td><td>30 min</td></tr>
-<tr><td>Je rédige mon rapport d'audit</td><td><a href="#73-le-protocole-daudit">7.3</a> et <a href="#74-ce-support-passe-a-la-grille">7.4</a></td><td>25 min</td></tr>
+<tr><th scope="row">Je n'ai jamais vu une ligne de code</th><td>Chapitres 1 à 3, puis <a href="#51-structure-dune-page-html">section 5.1</a> et <a href="#52-la-semantique-html-pourquoi-les-balises-ont-un-sens">section 5.2</a></td><td>1 h 15</td></tr>
+<tr><th scope="row">Je prépare le premier jour</th><td><a href="#4-vos-outils-vs-code-et-les-navigateurs">Chapitre 4</a>, avec le guide d'installation, et <a href="#81-le-brief">section 8.1</a></td><td>45 min</td></tr>
+<tr><th scope="row">Je travaille entre les deux jours</th><td><a href="#61-le-box-model-la-fondation-de-tout">Section 6.1</a> à <a href="#64-grid-la-grille-native">section 6.4</a>, puis <a href="#67-variables-css-et-design-tokens">section 6.7</a></td><td>1 h</td></tr>
+<tr><th scope="row">Je suis bloqué sur mon projet</th><td><a href="#611-exemple-complet-une-mini-landing-page">L'exemple complet 6.11</a> et <a href="#84-les-etapes">les étapes 8.4</a></td><td>20 min</td></tr>
+<tr><th scope="row">Je veux utiliser l'IA sans me faire avoir</th><td><a href="#9-coder-et-designer-avec-lia">Chapitre 9</a>, surtout <a href="#93-la-boucle-des-six-gestes">la boucle des six gestes</a></td><td>30 min</td></tr>
+<tr><th scope="row">Je rédige mon rapport d'audit</th><td><a href="#73-le-protocole-daudit">Section 7.3</a> et <a href="#74-ce-support-passe-a-la-grille">section 7.4</a></td><td>25 min</td></tr>
 </tbody>
 </table>
 </div>
@@ -179,7 +179,7 @@
 <p><strong>Tip UX</strong> : Quand un utilisateur se plaint que "le site rame", le problème est souvent réseau (paquets perdus, serveur lent) avant d'être visuel. Les DevTools, onglet Network, vous montrent exactement où le temps se perd. C'est un réflexe à adopter avant de blâmer le design ou le code.</p>
 </div>
 <h4 id="ladresse-ip-et-le-dns">L'adresse IP et le DNS</h4>
-<p>Les humains retiennent des noms (<code>efrei.fr</code>), les machines ont besoin d'adresses IP (<code>185.42.117.11</code>). Le <strong>DNS (Domain Name System)</strong> fait la traduction - c'est l'annuaire d'Internet.</p>
+<p>Les humains retiennent des noms (<code>efrei.fr</code>), les machines ont besoin d'adresses IP (<code>185.42.117.11</code>). Le <strong>DNS (<span lang="en">Domain Name System</span>)</strong> fait la traduction - c'est l'annuaire d'Internet.</p>
 <p>Quand vous tapez <code>figma.com</code> dans votre navigateur :</p>
 <ol>
 <li>Votre machine consulte un serveur DNS</li>
@@ -214,22 +214,22 @@
 </thead>
 <tbody>
 <tr>
-<td><code>2xx</code></td>
+<th scope="row"><code>2xx</code></th>
 <td>Succès</td>
 <td><code>200 OK</code>, <code>201 Created</code></td>
 </tr>
 <tr>
-<td><code>3xx</code></td>
+<th scope="row"><code>3xx</code></th>
 <td>Redirection</td>
 <td><code>301 Moved Permanently</code>, <code>302 Found</code></td>
 </tr>
 <tr>
-<td><code>4xx</code></td>
+<th scope="row"><code>4xx</code></th>
 <td>Erreur client</td>
 <td><code>404 Not Found</code>, <code>403 Forbidden</code>, <code>401 Unauthorized</code></td>
 </tr>
 <tr>
-<td><code>5xx</code></td>
+<th scope="row"><code>5xx</code></th>
 <td>Erreur serveur</td>
 <td><code>500 Internal Server Error</code>, <code>503 Service Unavailable</code></td>
 </tr>
@@ -262,7 +262,7 @@
 <li>Les états de chargement ("loading states") ne sont pas décoratifs - ils représentent un temps réseau réel que l'utilisateur perçoit</li>
 </ul>
 <h4 id="les-navigateurs-et-moteurs-de-rendu">Les navigateurs et moteurs de rendu</h4>
-<figure class="schema">
+<figure class="schema" role="figure" aria-label="De l'adresse tapée à la page affichée, en sept étapes.">
 <svg viewBox="0 0 640 330" role="img" aria-labelledby="nav-t nav-d">
 <title id="nav-t">Ce qui se passe entre l'adresse tapée et la page affichée</title>
 <desc id="nav-d">Le navigateur envoie une requête au serveur, qui répond avec des fichiers HTML, CSS et JavaScript. Le navigateur enchaîne ensuite cinq étapes détaillées dans la liste qui suit le schéma.</desc>
@@ -305,15 +305,15 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Blink</strong></td>
+<th scope="row"><strong>Blink</strong></th>
 <td>Chrome, Edge, Opera, Brave, Arc</td>
 </tr>
 <tr>
-<td><strong>WebKit</strong></td>
+<th scope="row"><strong>WebKit</strong></th>
 <td>Safari (iOS et macOS)</td>
 </tr>
 <tr>
-<td><strong>Gecko</strong></td>
+<th scope="row"><strong>Gecko</strong></th>
 <td>Firefox</td>
 </tr>
 </tbody>
@@ -326,7 +326,7 @@
 <p>Pour qu'un site soit accessible en ligne, il faut qu'il soit <strong>hébergé</strong> - stocké sur un serveur connecté en permanence à Internet. Sans hébergement, votre site n'existe que sur votre ordinateur.</p>
 <p>En pratique, il existe des solutions simples et gratuites pour héberger un site vitrine ou un portfolio (comme <strong>GitHub Pages</strong>, <strong>Netlify</strong> ou <strong>Vercel</strong>), et des solutions plus complexes et payantes pour des applications qui gèrent des données utilisateur (comptes, paiements, etc.).</p>
 <div class="encadre">
-<p><strong>Ce qu'il faut retenir</strong> : l'hébergement est un coût et une contrainte technique. Quand votre développeur dit "ça nécessite un serveur", ça veut dire que la feature a un coût d'infrastructure en plus du coût de développement. Un site vitrine statique (HTML/CSS) coûte quasiment rien à héberger. Une application avec comptes utilisateurs, base de données et envoi d'emails coûte nettement plus.</p>
+<p><strong>Ce qu'il faut retenir</strong> : l'hébergement est un coût et une contrainte technique. Quand votre développeur dit "ça nécessite un serveur", ça veut dire que la fonctionnalité a un coût d'infrastructure en plus du coût de développement. Un site vitrine statique (HTML/CSS) coûte quasiment rien à héberger. Une application avec comptes utilisateurs, base de données et envoi d'emails coûte nettement plus.</p>
 </div>
 <h3 id="15-open-source-vs-proprietaire">1.5 Open source ou propriétaire</h3>
 <p>Deux grandes approches coexistent dans le monde du logiciel - et donc du web.</p>
@@ -361,7 +361,7 @@
 <h3 id="ia-1" class="hors-sommaire">Le coup de pouce IA</h3>
 <div class="ia">
 <p>À copier dans l'assistant de votre choix :</p>
-<blockquote class="prompt"><p>Je suis en master de design UX et je n'ai jamais codé. Explique-moi ce qu'est une requête HTTP en utilisant une commande dans un fast-food comme fil conducteur, en 120 mots. Ensuite, pose-moi trois questions pour vérifier que j'ai compris, une par une, et attends ma réponse avant de corriger.</p></blockquote>
+<div class="prompt"><p>Je suis en master de design UX et je n'ai jamais codé. Explique-moi ce qu'est une requête HTTP en utilisant une commande dans un fast-food comme fil conducteur, en 120 mots. Ensuite, pose-moi trois questions pour vérifier que j'ai compris, une par une, et attends ma réponse avant de corriger.</p></div>
 <p><strong>Ce que vous vérifiez</strong> : que l'explication distingue bien celui qui demande (le client) de celui qui répond (le serveur), et que les codes cités correspondent au tableau de la section 1.2. Une analogie séduisante peut être fausse sur un détail : c'est le détail qui vous servira en réunion.</p>
 </div>
 
@@ -381,7 +381,7 @@ Ce que l'utilisateur voit, touche et ressent. Le front-end reçoit les demandes 
 Logique métier, données, authentification, calculs. Le back-end traite les requêtes du front-end et s'appuie sur l'infrastructure pour stocker et récupérer les données.</p>
 <p><strong>L'infrastructure</strong> (serveurs, cloud, bases de données, DevOps)<br>
 Les fondations qui font tourner tout ça.</p>
-<figure class="schema">
+<figure class="schema" role="figure" aria-label="Une maquette Figma dessine la pointe. La plupart des &quot;c'est compliqué&quot; viennent de sous la ligne d'eau.">
 <svg viewBox="0 0 640 400" role="img" aria-labelledby="couches-t couches-d">
 <title id="couches-t">Les trois domaines du web représentés par un iceberg</title>
 <desc id="couches-d">Au-dessus de la ligne d'eau, le front-end, seule partie visible. Sous l'eau, l'API qui fait passer les messages, puis le back-end. L'infrastructure soutient l'ensemble.</desc>
@@ -413,15 +413,15 @@ Les fondations qui font tourner tout ça.</p>
 <p><strong>Responsabilités :</strong></p>
 <ul>
 <li>Intégrer les maquettes (passer de Figma au code)</li>
-<li>Gérer l'affichage sur différents devices (responsive)</li>
+<li>Gérer l'affichage sur différents appareils (responsive)</li>
 <li>Implémenter les interactions (animations, transitions, formulaires)</li>
 <li>Optimiser les performances visuelles</li>
 <li>Garantir l'accessibilité</li>
 </ul>
 <p><strong>Technologies :</strong></p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Le front-end">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Le rôle de chaque langage du front-end">
 <table>
-<caption class="invisible">Le front-end</caption>
+<caption class="invisible">Le rôle de chaque langage du front-end</caption>
 <thead>
 <tr>
 <th scope="col">Langage</th>
@@ -430,15 +430,15 @@ Les fondations qui font tourner tout ça.</p>
 </thead>
 <tbody>
 <tr>
-<td>HTML</td>
+<th scope="row">HTML</th>
 <td>Structure et contenu</td>
 </tr>
 <tr>
-<td>CSS</td>
+<th scope="row">CSS</th>
 <td>Apparence et mise en page</td>
 </tr>
 <tr>
-<td>JavaScript</td>
+<th scope="row">JavaScript</th>
 <td>Interactivité et dynamisme</td>
 </tr>
 </tbody>
@@ -520,7 +520,7 @@ C'est la discipline qui fait le lien entre le développement (Dev) et la mise en
 <h3 id="ia-2" class="hors-sommaire">Le coup de pouce IA</h3>
 <div class="ia">
 <p>À copier dans l'assistant de votre choix :</p>
-<blockquote class="prompt"><p>Joue le rôle d'une développeuse back-end patiente. Je suis designer UX et je veux ajouter [votre idée de fonctionnalité] à mon appli. Pose-moi, une par une, les cinq questions que tu poserais avant de donner une estimation. Ne propose aucune solution tant que je n'ai pas répondu.</p></blockquote>
+<div class="prompt"><p>Joue le rôle d'une développeuse back-end patiente. Je suis designer UX et je veux ajouter [votre idée de fonctionnalité] à mon appli. Pose-moi, une par une, les cinq questions que tu poserais avant de donner une estimation. Ne propose aucune solution tant que je n'ai pas répondu.</p></div>
 <p><strong>Ce que vous vérifiez</strong> : que les questions portent sur les données (que faut-il retenir ?), les cas d'erreur (et si ça échoue ?) et les droits (qui voit quoi ?). S'il en manque une famille, ajoutez-la : vous venez d'améliorer votre brief.</p>
 </div>
 
@@ -538,16 +538,16 @@ C'est la discipline qui fait le lien entre le développement (Dev) et la mise en
 <caption class="invisible">HTML, CSS et JavaScript : les trois piliers du front-end</caption>
 <thead><tr><th scope="col">Langage</th><th scope="col">Si votre page était un appartement</th><th scope="col">Si votre page était une story</th></tr></thead>
 <tbody>
-<tr><td><strong>HTML</strong></td><td>les murs, les pièces, les portes</td><td>le texte, la photo, le lien, dans l'ordre</td></tr>
-<tr><td><strong>CSS</strong></td><td>la peinture, les meubles, la lumière</td><td>la police, le filtre, la position du sticker</td></tr>
-<tr><td><strong>JavaScript</strong></td><td>l'électricité : l'interrupteur, la sonnette</td><td>le sondage qui compte les votes en direct</td></tr>
+<tr><th scope="row"><strong>HTML</strong></th><td>les murs, les pièces, les portes</td><td>le texte, la photo, le lien, dans l'ordre</td></tr>
+<tr><th scope="row"><strong>CSS</strong></th><td>la peinture, les meubles, la lumière</td><td>la police, le filtre, la position du sticker</td></tr>
+<tr><th scope="row"><strong>JavaScript</strong></th><td>l'électricité : l'interrupteur, la sonnette</td><td>le sondage qui compte les votes en direct</td></tr>
 </tbody>
 </table>
 </div>
 
 <p>Ces trois langages sont <strong>universels</strong> et <strong>interprétés directement par le navigateur</strong> - aucune installation, aucun logiciel supplémentaire. Tout appareil connecté peut lire du HTML/CSS/JS.</p>
 <h3 id="32-html-un-langage-de-balisage">3.2 HTML - un langage de balisage</h3>
-<p>HTML signifie <strong>HyperText Markup Language</strong>. Ce n'est pas un langage de programmation - il ne calcule rien. C'est un <strong>langage de description</strong> : il dit au navigateur <em>ce qu'est</em> le contenu, pas <em>comment il doit avoir l'air</em>.</p>
+<p>HTML signifie <strong><span lang="en">HyperText Markup Language</span></strong>. Ce n'est pas un langage de programmation - il ne calcule rien. C'est un <strong>langage de description</strong> : il dit au navigateur <em>ce qu'est</em> le contenu, pas <em>comment il doit avoir l'air</em>.</p>
 <p><strong>La logique des balises :</strong></p>
 <pre tabindex="0" role="group" aria-label="Code HTML"><code class="language-html">&lt;balise attribut=&quot;valeur&quot;&gt;Contenu&lt;/balise&gt;
 </code></pre>
@@ -568,7 +568,7 @@ C'est la discipline qui fait le lien entre le développement (Dev) et la mise en
 <p><strong>Référence</strong> : la liste complète des balises HTML avec leur usage est disponible sur <a href="https://developer.mozilla.org/fr/docs/Web/HTML/Element">MDN - Référence des éléments HTML</a>.</p>
 </div>
 <h3 id="33-css-les-feuilles-de-style">3.3 CSS - les feuilles de style</h3>
-<p>CSS signifie <strong>Cascading Style Sheets</strong> (Feuilles de Style en Cascade). Il contrôle <strong>l'apparence</strong> du HTML : couleurs, typographie, espacement, mise en page, animations.</p>
+<p>CSS signifie <strong><span lang="en">Cascading Style Sheets</span></strong> (Feuilles de Style en Cascade). Il contrôle <strong>l'apparence</strong> du HTML : couleurs, typographie, espacement, mise en page, animations.</p>
 <p><strong>La logique de base :</strong></p>
 <pre tabindex="0" role="group" aria-label="Code CSS"><code class="language-css">sélecteur {
   propriété: valeur;
@@ -593,18 +593,18 @@ C'est la discipline qui fait le lien entre le développement (Dev) et la mise en
 <p>JavaScript (à ne pas confondre avec Java - ce sont deux langages totalement différents) est le <strong>seul langage de programmation natif du navigateur</strong>.</p>
 <p>Là où HTML décrit et CSS stylise, JavaScript <strong>agit</strong> : il peut lire et modifier le contenu de la page, réagir aux interactions utilisateur, charger des données depuis un serveur, créer des animations complexes.</p>
 <p>Le vrai critère tient en trois verbes. Une page a besoin de JavaScript dès qu'elle doit <strong>calculer</strong>, <strong>mémoriser</strong> ou <strong>communiquer</strong> après son chargement.</p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : JavaScript - comprendre et spécifier, sans écrire">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Ces écrans ont-ils besoin de JavaScript ?">
 <table>
-<caption class="invisible">JavaScript - comprendre et spécifier, sans écrire</caption>
+<caption class="invisible">Ces écrans ont-ils besoin de JavaScript ?</caption>
 <thead><tr><th scope="col">Ce que vous dessinez</th><th scope="col">Verbe</th><th scope="col">JavaScript ?</th></tr></thead>
 <tbody>
-<tr><td>Le compteur de likes qui monte sans recharger la page</td><td>communiquer</td><td>Oui</td></tr>
-<tr><td>Le panier qui garde vos articles pendant que vous continuez à fouiller</td><td>mémoriser</td><td>Oui</td></tr>
-<tr><td>Le total qui se recalcule quand on répartit une addition à cinq</td><td>calculer</td><td>Oui</td></tr>
-<tr><td>La messagerie où l'on voit l'autre en train d'écrire</td><td>communiquer</td><td>Oui</td></tr>
-<tr><td>Une FAQ qui s'ouvre au clic</td><td>aucun</td><td>Non, HTML suffit</td></tr>
-<tr><td>Un header qui reste en haut, un bouton qui réagit au survol</td><td>aucun</td><td>Non, CSS suffit</td></tr>
-<tr><td>Une galerie qui défile au doigt</td><td>aucun</td><td>Non, CSS suffit</td></tr>
+<tr><th scope="row">Le compteur de likes qui monte sans recharger la page</th><td>communiquer</td><td>Oui</td></tr>
+<tr><th scope="row">Le panier qui garde vos articles pendant que vous continuez à fouiller</th><td>mémoriser</td><td>Oui</td></tr>
+<tr><th scope="row">Le total qui se recalcule quand on répartit une addition à cinq</th><td>calculer</td><td>Oui</td></tr>
+<tr><th scope="row">La messagerie où l'on voit l'autre en train d'écrire</th><td>communiquer</td><td>Oui</td></tr>
+<tr><th scope="row">Une FAQ qui s'ouvre au clic</th><td>aucun</td><td>Non, HTML suffit</td></tr>
+<tr><th scope="row">Un header qui reste en haut, un bouton qui réagit au survol</th><td>aucun</td><td>Non, CSS suffit</td></tr>
+<tr><th scope="row">Une galerie qui défile au doigt</th><td>aucun</td><td>Non, CSS suffit</td></tr>
 </tbody>
 </table>
 </div>
@@ -637,7 +637,7 @@ C'est la discipline qui fait le lien entre le développement (Dev) et la mise en
 <h3 id="ia-3" class="hors-sommaire">Le coup de pouce IA</h3>
 <div class="ia">
 <p>À copier dans l'assistant de votre choix :</p>
-<blockquote class="prompt"><p>Voici le HTML d'une petite carte produit : [collez dix à quinze lignes copiées depuis les DevTools]. Je débute. Explique chaque ligne en une phrase simple, puis dis-moi quelle ligne tu modifierais pour changer le prix. N'invente rien : si tu ne sais pas à quoi sert une classe, dis-le.</p></blockquote>
+<div class="prompt"><p>Voici le HTML d'une petite carte produit : [collez dix à quinze lignes copiées depuis les DevTools]. Je débute. Explique chaque ligne en une phrase simple, puis dis-moi quelle ligne tu modifierais pour changer le prix. N'invente rien : si tu ne sais pas à quoi sert une classe, dis-le.</p></div>
 <p><strong>Ce que vous vérifiez</strong> : ouvrez la page, modifiez la ligne indiquée et voyez si le prix change. Si l'assistant explique une classe avec assurance alors que son nom ne dit rien (<code>.x1a2b</code>), il devine.</p>
 </div>
 
@@ -657,7 +657,7 @@ C'est la discipline qui fait le lien entre le développement (Dev) et la mise en
 <li>Aller sur <a href="https://code.visualstudio.com">code.visualstudio.com</a></li>
 <li>Cliquer sur <strong>"Download for Mac"</strong> et récupérer un fichier <code>.zip</code></li>
 <li>Double-cliquer sur le <code>.zip</code>, puis glisser <strong>Visual Studio Code.app</strong> dans le dossier <strong>Applications</strong></li>
-<li>Ouvrir VS Code, ouvrir la palette de commandes (<code>Cmd + Shift + P</code>), taper <code>shell command</code>, puis cliquer <strong>"Install 'code' command in PATH"</strong></li>
+<li>Ouvrir VS Code, ouvrir la palette de commandes (<code>Cmd + Shift + P</code>), taper <code>shell command</code>, puis cliquer <strong>"<span lang="en">Install 'code' command in PATH</span>"</strong></li>
 </ol>
 <div class="encadre">
 <p>Ce dernier point permet de taper <code>code .</code> dans le Terminal pour ouvrir n'importe quel dossier dans VS Code directement.</p>
@@ -666,7 +666,7 @@ C'est la discipline qui fait le lien entre le développement (Dev) et la mise en
 <ol>
 <li>Aller sur <a href="https://code.visualstudio.com">code.visualstudio.com</a></li>
 <li>Cliquer sur <strong>"Download for Windows"</strong> et récupérer un fichier <code>.exe</code></li>
-<li>Lancer l'installateur, <strong>cocher impérativement</strong> :<br>"Ajouter à PATH"<br>"Ajouter l'action 'Ouvrir avec Code' au menu contextuel"</li>
+<li>Lancer l'installateur, <strong>cocher impérativement</strong> :<ul><li>"Ajouter à PATH"</li><li>"Ajouter l'action 'Ouvrir avec Code' au menu contextuel"</li></ul></li>
 <li>Redémarrer si demandé</li>
 </ol>
 <h4 id="extensions-indispensables">Extensions indispensables</h4>
@@ -682,23 +682,23 @@ C'est la discipline qui fait le lien entre le développement (Dev) et la mise en
 </thead>
 <tbody>
 <tr>
-<td><strong>Live Server</strong> (Ritwick Dey)</td>
+<th scope="row"><strong>Live Server</strong> (Ritwick Dey)</th>
 <td>Lance un serveur local, recharge le navigateur automatiquement à chaque sauvegarde - <strong>absolument indispensable</strong></td>
 </tr>
 <tr>
-<td><strong>Prettier</strong></td>
+<th scope="row"><strong>Prettier</strong></th>
 <td>Formate automatiquement votre code HTML/CSS à la sauvegarde - élimine les problèmes d'indentation</td>
 </tr>
 <tr>
-<td><strong>Auto Rename Tag</strong></td>
+<th scope="row"><strong>Auto Rename Tag</strong></th>
 <td>Renomme la balise fermante automatiquement quand vous modifiez la balise ouvrante</td>
 </tr>
 <tr>
-<td><strong>CSS Peek</strong></td>
+<th scope="row"><strong>CSS Peek</strong></th>
 <td>Survol d'une classe HTML : affiche immédiatement la règle CSS correspondante</td>
 </tr>
 <tr>
-<td><strong>French Language Pack</strong></td>
+<th scope="row"><strong>French Language Pack</strong></th>
 <td>Interface en français</td>
 </tr>
 </tbody>
@@ -746,42 +746,42 @@ C'est la discipline qui fait le lien entre le développement (Dev) et la mise en
 <tr>
 <td><code>Cmd + S</code></td>
 <td><code>Ctrl + S</code></td>
-<td>Sauvegarder</td>
+<th scope="row">Sauvegarder</th>
 </tr>
 <tr>
 <td><code>Cmd + Z</code></td>
 <td><code>Ctrl + Z</code></td>
-<td>Annuler</td>
+<th scope="row">Annuler</th>
 </tr>
 <tr>
 <td><code>Cmd + Shift + Z</code></td>
 <td><code>Ctrl + Y</code></td>
-<td>Rétablir</td>
+<th scope="row">Rétablir</th>
 </tr>
 <tr>
 <td><code>Cmd + /</code></td>
 <td><code>Ctrl + /</code></td>
-<td>Commenter/décommenter</td>
+<th scope="row">Commenter/décommenter</th>
 </tr>
 <tr>
 <td><code>Cmd + D</code></td>
 <td><code>Ctrl + D</code></td>
-<td>Sélectionner la prochaine occurrence</td>
+<th scope="row">Sélectionner la prochaine occurrence</th>
 </tr>
 <tr>
 <td><code>Alt + ↑/↓</code></td>
 <td><code>Alt + ↑/↓</code></td>
-<td>Déplacer la ligne</td>
+<th scope="row">Déplacer la ligne</th>
 </tr>
 <tr>
 <td><code>Cmd + P</code></td>
 <td><code>Ctrl + P</code></td>
-<td>Ouvrir rapidement un fichier</td>
+<th scope="row">Ouvrir rapidement un fichier</th>
 </tr>
 <tr>
 <td><code>Cmd + Shift + P</code></td>
 <td><code>Ctrl + Shift + P</code></td>
-<td>Palette de commandes</td>
+<th scope="row">Palette de commandes</th>
 </tr>
 </tbody>
 </table>
@@ -818,22 +818,22 @@ C'est la discipline qui fait le lien entre le développement (Dev) et la mise en
 </thead>
 <tbody>
 <tr>
-<td><strong>Chrome</strong></td>
+<th scope="row"><strong>Chrome</strong></th>
 <td><code>Cmd + Option + I</code></td>
 <td><code>F12</code></td>
 </tr>
 <tr>
-<td><strong>Safari</strong></td>
+<th scope="row"><strong>Safari</strong></th>
 <td><code>Cmd + Option + I</code></td>
 <td>(macOS uniquement)</td>
 </tr>
 <tr>
-<td><strong>Brave</strong></td>
+<th scope="row"><strong>Brave</strong></th>
 <td><code>Cmd + Option + I</code></td>
 <td><code>F12</code></td>
 </tr>
 <tr>
-<td><strong>Firefox</strong></td>
+<th scope="row"><strong>Firefox</strong></th>
 <td><code>Cmd + Option + I</code></td>
 <td><code>F12</code></td>
 </tr>
@@ -888,7 +888,7 @@ C'est la discipline qui fait le lien entre le développement (Dev) et la mise en
 <h3 id="ia-4" class="hors-sommaire">Le coup de pouce IA</h3>
 <div class="ia">
 <p>À copier dans l'assistant de votre choix :</p>
-<blockquote class="prompt"><p>J'ai cette erreur dans VS Code (ou dans la console du navigateur) : [collez le message exact]. Je suis débutant, sur [Windows ou Mac]. Dis-moi ce qu'elle signifie en une phrase, puis donne-moi une seule chose à vérifier. J'ai besoin de comprendre, pas d'une liste de dix solutions.</p></blockquote>
+<div class="prompt"><p>J'ai cette erreur dans VS Code (ou dans la console du navigateur) : [collez le message exact]. Je suis débutant, sur [Windows ou Mac]. Dis-moi ce qu'elle signifie en une phrase, puis donne-moi une seule chose à vérifier. J'ai besoin de comprendre, pas d'une liste de dix solutions.</p></div>
 <p><strong>Ce que vous vérifiez</strong> : que la vérification proposée est réversible. Si on vous demande de taper une commande dans un terminal ou de désactiver une protection, arrêtez-vous et demandez à quelqu'un.</p>
 </div>
 
@@ -1041,9 +1041,9 @@ C'est la discipline qui fait le lien entre le développement (Dev) et la mise en
 </code></pre>
 <h3 id="52-la-semantique-html-pourquoi-les-balises-ont-un-sens">5.2 La sémantique HTML : pourquoi les balises ont un sens</h3>
 <p><strong>Balises sémantiques vs non-sémantiques :</strong></p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : La sémantique HTML : pourquoi les balises ont un sens">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Les balises de structure et leur usage">
 <table>
-<caption class="invisible">La sémantique HTML : pourquoi les balises ont un sens</caption>
+<caption class="invisible">Les balises de structure et leur usage</caption>
 <thead>
 <tr>
 <th scope="col">Balise</th>
@@ -1053,57 +1053,57 @@ C'est la discipline qui fait le lien entre le développement (Dev) et la mise en
 </thead>
 <tbody>
 <tr>
-<td><code>&lt;header&gt;</code></td>
+<th scope="row"><code>&lt;header&gt;</code></th>
 <td>Oui</td>
 <td>En-tête de page ou de section</td>
 </tr>
 <tr>
-<td><code>&lt;nav&gt;</code></td>
+<th scope="row"><code>&lt;nav&gt;</code></th>
 <td>Oui</td>
 <td>Navigation principale</td>
 </tr>
 <tr>
-<td><code>&lt;main&gt;</code></td>
+<th scope="row"><code>&lt;main&gt;</code></th>
 <td>Oui</td>
 <td>Contenu principal (unique par page)</td>
 </tr>
 <tr>
-<td><code>&lt;section&gt;</code></td>
+<th scope="row"><code>&lt;section&gt;</code></th>
 <td>Oui</td>
 <td>Groupe thématique de contenu</td>
 </tr>
 <tr>
-<td><code>&lt;article&gt;</code></td>
+<th scope="row"><code>&lt;article&gt;</code></th>
 <td>Oui</td>
 <td>Contenu autonome (article, carte projet)</td>
 </tr>
 <tr>
-<td><code>&lt;aside&gt;</code></td>
+<th scope="row"><code>&lt;aside&gt;</code></th>
 <td>Oui</td>
 <td>Contenu secondaire (sidebar, encart)</td>
 </tr>
 <tr>
-<td><code>&lt;footer&gt;</code></td>
+<th scope="row"><code>&lt;footer&gt;</code></th>
 <td>Oui</td>
 <td>Pied de page</td>
 </tr>
 <tr>
-<td><code>&lt;h1&gt;</code> à <code>&lt;h6&gt;</code></td>
+<th scope="row"><code>&lt;h1&gt;</code> à <code>&lt;h6&gt;</code></th>
 <td>Oui</td>
 <td>Hiérarchie de titres</td>
 </tr>
 <tr>
-<td><code>&lt;p&gt;</code></td>
+<th scope="row"><code>&lt;p&gt;</code></th>
 <td>Oui</td>
 <td>Paragraphe de texte</td>
 </tr>
 <tr>
-<td><code>&lt;div&gt;</code></td>
+<th scope="row"><code>&lt;div&gt;</code></th>
 <td>Non</td>
 <td>Conteneur générique, sans sens</td>
 </tr>
 <tr>
-<td><code>&lt;span&gt;</code></td>
+<th scope="row"><code>&lt;span&gt;</code></th>
 <td>Non</td>
 <td>Conteneur inline générique</td>
 </tr>
@@ -1152,22 +1152,22 @@ C'est la discipline qui fait le lien entre le développement (Dev) et la mise en
 </thead>
 <tbody>
 <tr>
-<td>Mobile</td>
+<th scope="row">Mobile</th>
 <td>&lt; 768px</td>
 <td>Smartphones</td>
 </tr>
 <tr>
-<td>Tablet</td>
+<th scope="row">Tablet</th>
 <td>768px à 1024px</td>
 <td>Tablettes</td>
 </tr>
 <tr>
-<td>Desktop</td>
+<th scope="row">Desktop</th>
 <td>&gt; 1024px</td>
 <td>Ordinateurs</td>
 </tr>
 <tr>
-<td>Wide</td>
+<th scope="row">Wide</th>
 <td>&gt; 1440px</td>
 <td>Grands écrans</td>
 </tr>
@@ -1328,7 +1328,7 @@ C'est la discipline qui fait le lien entre le développement (Dev) et la mise en
 &lt;a href=&quot;pdf/mon-cv.pdf&quot; download&gt;Télécharger mon CV (PDF)&lt;/a&gt;
 </code></pre>
 <div class="encadre">
-<p><strong>Tip UX</strong> : Le texte d'un lien (ce qu'on appelle le "link text") a un impact direct sur l'accessibilité et le SEO. "Cliquez ici" ou "En savoir plus" ne dit rien quand il est lu seul par un lecteur d'écran. Préférez des textes explicites : "Voir le cas d'étude Covoiturage pour festivals" ou "Télécharger mon CV (PDF, 320 Ko)". Dans vos maquettes Figma, c'est votre responsabilité de rédiger ces textes correctement - le développeur ne devrait pas avoir à les inventer.</p>
+<p><strong>Tip UX</strong> : Le texte d'un lien (ce qu'on appelle le <span lang="en">"link text"</span>) a un impact direct sur l'accessibilité et le SEO. "Cliquez ici" ou "En savoir plus" ne dit rien quand il est lu seul par un lecteur d'écran. Préférez des textes explicites : "Voir le cas d'étude Covoiturage pour festivals" ou "Télécharger mon CV (PDF, 320 Ko)". Dans vos maquettes Figma, c'est votre responsabilité de rédiger ces textes correctement - le développeur ne devrait pas avoir à les inventer.</p>
 </div>
 <h3 id="56-les-pieges-des-espaces-et-caracteres-en-html">5.6 Les pièges des espaces et caractères en HTML</h3>
 <p>Ce sujet peut surprendre au début, mais il explique pas mal de "bugs" rencontrés par les débutants en HTML.</p>
@@ -1353,7 +1353,7 @@ Première ligne Deuxième ligne Troisième ligne
 </code></pre>
 <p>Tout est collé sur une seule ligne, les sauts de ligne devenant de simples espaces.</p>
 <h4 id="comment-forcer-un-espace-insecable-nbsp">Comment forcer un espace insécable : <code>&amp;nbsp;</code></h4>
-<p><code>&amp;nbsp;</code> (Non-Breaking Space) est une <strong>entité HTML</strong> qui représente un espace que le navigateur n'ignorera pas et sur lequel il ne coupera pas une ligne.</p>
+<p><code>&amp;nbsp;</code> (<span lang="en">Non-Breaking Space</span>) est une <strong>entité HTML</strong> qui représente un espace que le navigateur n'ignorera pas et sur lequel il ne coupera pas une ligne.</p>
 <pre tabindex="0" role="group" aria-label="Code HTML"><code class="language-html">&lt;!-- Forcer 3 espaces entre deux mots --&gt;
 &lt;p&gt;Prix&amp;nbsp;&amp;nbsp;&amp;nbsp;: 42 €&lt;/p&gt;
 
@@ -1377,42 +1377,42 @@ Première ligne Deuxième ligne Troisième ligne
 </thead>
 <tbody>
 <tr>
-<td><code>&lt;</code></td>
+<th scope="row"><code>&lt;</code></th>
 <td><code>&amp;lt;</code></td>
 <td>Afficher le signe "inférieur à" (sinon interprété comme balise)</td>
 </tr>
 <tr>
-<td><code>&gt;</code></td>
+<th scope="row"><code>&gt;</code></th>
 <td><code>&amp;gt;</code></td>
 <td>Afficher le signe "supérieur à"</td>
 </tr>
 <tr>
-<td><code>&amp;</code></td>
+<th scope="row"><code>&amp;</code></th>
 <td><code>&amp;amp;</code></td>
 <td>Afficher l'esperluette (sinon début d'entité)</td>
 </tr>
 <tr>
-<td><code>"</code></td>
+<th scope="row"><code>"</code></th>
 <td><code>&amp;quot;</code></td>
 <td>Guillemet double dans un attribut</td>
 </tr>
 <tr>
-<td>espace insécable</td>
+<th scope="row">espace insécable</th>
 <td><code>&amp;nbsp;</code></td>
 <td>Espace non collapsible</td>
 </tr>
 <tr>
-<td><code>©</code></td>
+<th scope="row"><code>©</code></th>
 <td><code>&amp;copy;</code></td>
 <td>Symbole copyright</td>
 </tr>
 <tr>
-<td>flèche droite</td>
+<th scope="row">flèche droite</th>
 <td><code>&amp;rarr;</code></td>
 <td>Flèche droite</td>
 </tr>
 <tr>
-<td><code>€</code></td>
+<th scope="row"><code>€</code></th>
 <td><code>&amp;euro;</code></td>
 <td>Symbole euro</td>
 </tr>
@@ -1464,9 +1464,9 @@ Première ligne Deuxième ligne Troisième ligne
 &gt;
 </code></pre>
 <p><strong>Décryptage attribut par attribut :</strong></p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : La balise &lt;img&gt; et ses attributs essentiels">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Les attributs de la balise img">
 <table>
-<caption class="invisible">La balise &lt;img&gt; et ses attributs essentiels</caption>
+<caption class="invisible">Les attributs de la balise img</caption>
 <thead>
 <tr>
 <th scope="col">Attribut</th>
@@ -1476,22 +1476,22 @@ Première ligne Deuxième ligne Troisième ligne
 </thead>
 <tbody>
 <tr>
-<td><code>src</code></td>
+<th scope="row"><code>src</code></th>
 <td>Oui</td>
 <td>Chemin vers l'image (relatif ou URL)</td>
 </tr>
 <tr>
-<td><code>alt</code></td>
+<th scope="row"><code>alt</code></th>
 <td>Oui</td>
 <td>Description textuelle - accessibilité + SEO</td>
 </tr>
 <tr>
-<td><code>width</code> / <code>height</code></td>
+<th scope="row"><code>width</code> / <code>height</code></th>
 <td>Recommandé</td>
 <td>Dimensions naturelles - évite le saut de mise en page au chargement</td>
 </tr>
 <tr>
-<td><code>loading="lazy"</code></td>
+<th scope="row"><code>loading="lazy"</code></th>
 <td>Recommandé</td>
 <td>L'image se charge seulement quand elle approche du viewport</td>
 </tr>
@@ -1531,37 +1531,37 @@ Première ligne Deuxième ligne Troisième ligne
 </thead>
 <tbody>
 <tr>
-<td><strong>JPEG / JPG</strong></td>
+<th scope="row"><strong>JPEG / JPG</strong></th>
 <td>Photos, images complexes</td>
 <td>Non</td>
 <td>Non</td>
 </tr>
 <tr>
-<td><strong>PNG</strong></td>
+<th scope="row"><strong>PNG</strong></th>
 <td>Logos, illustrations avec fond transparent</td>
 <td>Oui</td>
 <td>Non</td>
 </tr>
 <tr>
-<td><strong>SVG</strong></td>
+<th scope="row"><strong>SVG</strong></th>
 <td>Icônes, logos, illustrations vectorielles</td>
 <td>Oui</td>
 <td>Oui</td>
 </tr>
 <tr>
-<td><strong>WebP</strong></td>
+<th scope="row"><strong>WebP</strong></th>
 <td>Photos + transparence + meilleure compression</td>
 <td>Oui</td>
 <td>Oui</td>
 </tr>
 <tr>
-<td><strong>AVIF</strong></td>
+<th scope="row"><strong>AVIF</strong></th>
 <td>Compression maximale (support 2024+)</td>
 <td>Oui</td>
 <td>Oui</td>
 </tr>
 <tr>
-<td><strong>GIF</strong></td>
+<th scope="row"><strong>GIF</strong></th>
 <td>Animations simples (remplacé par WebP/AVIF)</td>
 <td>Oui</td>
 <td>Oui</td>
@@ -1594,9 +1594,9 @@ Première ligne Deuxième ligne Troisième ligne
   object-position: center top; /* positionne le &quot;point focal&quot; : ici centré en haut */
 }
 </code></pre>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Object-fit : contrôler comment l&#x27;image remplit son conteneur">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Les valeurs de object-fit">
 <table>
-<caption class="invisible">Object-fit : contrôler comment l'image remplit son conteneur</caption>
+<caption class="invisible">Les valeurs de object-fit</caption>
 <thead>
 <tr>
 <th scope="col">Valeur</th>
@@ -1605,19 +1605,19 @@ Première ligne Deuxième ligne Troisième ligne
 </thead>
 <tbody>
 <tr>
-<td><code>fill</code></td>
+<th scope="row"><code>fill</code></th>
 <td>Étire l'image pour remplir exactement (déformation possible - valeur par défaut)</td>
 </tr>
 <tr>
-<td><code>cover</code></td>
+<th scope="row"><code>cover</code></th>
 <td>Recadre l'image pour remplir sans déformer (la référence)</td>
 </tr>
 <tr>
-<td><code>contain</code></td>
+<th scope="row"><code>contain</code></th>
 <td>Affiche l'image entière, avec des bandes si le ratio diffère</td>
 </tr>
 <tr>
-<td><code>none</code></td>
+<th scope="row"><code>none</code></th>
 <td>Image à sa taille naturelle, peut déborder du conteneur</td>
 </tr>
 </tbody>
@@ -1652,7 +1652,7 @@ Première ligne Deuxième ligne Troisième ligne
 <ul>
 <li><strong>Redimensionner avant d'exporter</strong> : n'exportez jamais une photo de 5000 px de large si votre layout fait 800 px.</li>
 <li><strong>Compresser</strong> : utilisez <a href="https://squoosh.app">Squoosh.app</a> ou <a href="https://tinypng.com">TinyPNG</a> avant de mettre une image en ligne.</li>
-<li><strong>Lazy loading</strong> : ajoutez <code>loading="lazy"</code> sur toutes les images qui ne sont pas visibles immédiatement au chargement.</li>
+<li><strong lang="en">Lazy loading</strong> : ajoutez <code>loading="lazy"</code> sur toutes les images qui ne sont pas visibles immédiatement au chargement.</li>
 <li><strong>Précharger le hero</strong> : <code>&lt;link rel="preload" as="image" href="hero.webp"&gt;</code> dans le <code>&lt;head&gt;</code> pour la première image visible.</li>
 </ul>
 <div class="encadre">
@@ -1661,16 +1661,16 @@ Première ligne Deuxième ligne Troisième ligne
 </div>
 <h3 id="58-les-composants-que-html-vous-offre">5.8 Les composants que HTML vous offre</h3>
 <p>Avant de dessiner un composant à partir de zéro, regardez ce que le navigateur fournit déjà. Ces éléments fonctionnent au clavier, parlent aux lecteurs d'écran et ne pèsent rien.</p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Les composants que HTML vous offre">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Ce que HTML propose pour chaque besoin d'interface">
 <table>
-<caption class="invisible">Les composants que HTML vous offre</caption>
+<caption class="invisible">Ce que HTML propose pour chaque besoin d'interface</caption>
 <thead><tr><th scope="col">Vous dessinez...</th><th scope="col">HTML propose</th><th scope="col">Ce que vous gagnez</th></tr></thead>
 <tbody>
-<tr><td>Une FAQ, un "voir plus"</td><td><code>&lt;details&gt;</code> et <code>&lt;summary&gt;</code></td><td>ouverture au clic, à Entrée et à Espace</td></tr>
-<tr><td>Un champ de date, d'email, de téléphone</td><td><code>&lt;input type="date"&gt;</code>, <code>email</code>, <code>tel</code></td><td>le bon clavier s'affiche sur le téléphone</td></tr>
-<tr><td>Une liste de choix</td><td><code>&lt;select&gt;</code></td><td>la roulette ou la liste que chacun connaît déjà sur son appareil</td></tr>
-<tr><td>Une fenêtre qui interrompt</td><td><code>&lt;dialog&gt;</code></td><td>le focus reste dedans, Échap la ferme (une ligne de script pour l'ouvrir)</td></tr>
-<tr><td>Un petit menu, une bulle d'aide au clic</td><td>l'attribut <code>popover</code></td><td>ouverture et fermeture sans script, dans les navigateurs à jour depuis 2025</td></tr>
+<tr><th scope="row">Une FAQ, un "voir plus"</th><td><code>&lt;details&gt;</code> et <code>&lt;summary&gt;</code></td><td>ouverture au clic, à Entrée et à Espace</td></tr>
+<tr><th scope="row">Un champ de date, d'email, de téléphone</th><td><code>&lt;input type="date"&gt;</code>, <code>email</code>, <code>tel</code></td><td>le bon clavier s'affiche sur le téléphone</td></tr>
+<tr><th scope="row">Une liste de choix</th><td><code>&lt;select&gt;</code></td><td>la roulette ou la liste que chacun connaît déjà sur son appareil</td></tr>
+<tr><th scope="row">Une fenêtre qui interrompt</th><td><code>&lt;dialog&gt;</code></td><td>le focus reste dedans, Échap la ferme (une ligne de script pour l'ouvrir)</td></tr>
+<tr><th scope="row">Un petit menu, une bulle d'aide au clic</th><td>l'attribut <code>popover</code></td><td>ouverture et fermeture sans script, dans les navigateurs à jour depuis 2025</td></tr>
 </tbody>
 </table>
 </div>
@@ -1714,7 +1714,7 @@ Première ligne Deuxième ligne Troisième ligne
 <h3 id="ia-5" class="hors-sommaire">Le coup de pouce IA</h3>
 <div class="ia">
 <p>À copier dans l'assistant de votre choix :</p>
-<blockquote class="prompt"><p>Voici le HTML de ma page : [collez votre code]. Tu es relectrice spécialisée en sémantique et en accessibilité. Donne-moi au maximum cinq remarques, de la plus grave à la moins grave. Pour chacune : la ligne concernée, le problème pour une vraie personne, et une question qui me met sur la piste. Ne me donne pas le code corrigé.</p></blockquote>
+<div class="prompt"><p>Voici le HTML de ma page : [collez votre code]. Tu es relectrice spécialisée en sémantique et en accessibilité. Donne-moi au maximum cinq remarques, de la plus grave à la moins grave. Pour chacune : la ligne concernée, le problème pour une vraie personne, et une question qui me met sur la piste. Ne me donne pas le code corrigé.</p></div>
 <p><strong>Ce que vous vérifiez</strong> : chaque remarque, dans votre page. Une relectrice artificielle signale volontiers des problèmes qui n'existent pas et ajoute des attributs <code>aria-</code> là où la bonne balise suffit. Notez ce que vous acceptez, ce que vous refusez, et pourquoi.</p>
 </div>
 
@@ -1727,7 +1727,7 @@ Première ligne Deuxième ligne Troisième ligne
 <p>Le même HTML peut ressembler à un fanzine punk ou à un site de banque. Le contenu ne bouge pas, seul le CSS change. Si vous utilisez l'auto layout de Figma, vous connaissez déjà la moitié de ce chapitre sous d'autres noms. C'est le plus long du support : prenez 6.1 à 6.4 en priorité, le reste se consulte au moment où vous en avez besoin.</p>
 <h3 id="61-le-box-model-la-fondation-de-tout">6.1 Le box model : la fondation de tout</h3>
 <p><strong>Chaque élément HTML est une boîte</strong>. Et cette boîte est composée de 4 couches concentriques :</p>
-<figure class="schema">
+<figure class="schema" role="figure" aria-label="Le box model, de l'extérieur vers l'intérieur : margin, border, padding, contenu.">
 <svg viewBox="0 0 560 330" role="img" aria-labelledby="bm-t bm-d">
 <title id="bm-t">Les quatre couches du box model</title>
 <desc id="bm-d">Quatre rectangles emboîtés. De l'extérieur vers l'intérieur : margin 20 pixels, border 10 pixels, padding 20 pixels, contenu.</desc>
@@ -1774,7 +1774,7 @@ Première ligne Deuxième ligne Troisième ligne
 </div>
 <h4 id="le-box-model-en-vrai">Le box model en vrai</h4>
 <p>Les deux boutons ont le même texte et la même taille de police. Seul le padding change. Lequel préférez-vous viser avec le pouce, debout dans le tram ?</p>
-<figure class="demo"><div class="d-flex d-centre"><span class="d-btn d-btn--serre">Je participe</span><span class="d-btn">Je participe</span></div><figcaption>À gauche <code>padding: 2px 4px;</code>, à droite <code>padding: 12px 24px;</code></figcaption></figure>
+<figure class="demo"><div class="d-flex d-centre"><span class="d-btn d-btn--serre">Je participe</span><span class="d-btn">Je participe</span></div><figcaption>Le premier bouton, serré : <code>padding: 2px 4px;</code>. Le second, confortable : <code>padding: 12px 24px;</code></figcaption></figure>
 
 <h3 id="62-display-block-inline-inline-block">6.2 Display - block, inline, inline-block</h3>
 <p>La propriété <code>display</code> contrôle comment un élément <strong>occupe l'espace</strong> dans la page.</p>
@@ -1864,9 +1864,9 @@ Première ligne Deuxième ligne Troisième ligne
 <p><strong>En pratique</strong> : ces trois solutions sont des contournements, et vous les croiserez dans du code existant. Aujourd'hui, quand on veut placer des éléments côte à côte, on n'utilise plus <code>inline-block</code> du tout : on passe le parent en <code>display: flex</code> (section 6.3) et l'espace fantôme disparaît avec le problème. Gardez <code>inline-block</code> pour ce qu'il fait bien : donner des dimensions à un élément qui reste dans le flux du texte, comme un bouton ou un badge.</p>
 </div>
 <p><strong>Tableau récapitulatif - quand utiliser quoi :</strong></p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Le piège classique d&#x27;inline-block : l&#x27;espace fantôme">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Quel display pour quelle situation ?">
 <table>
-<caption class="invisible">Le piège classique d'inline-block : l'espace fantôme</caption>
+<caption class="invisible">Quel display pour quelle situation ?</caption>
 <thead>
 <tr>
 <th scope="col">Situation</th>
@@ -1875,19 +1875,19 @@ Première ligne Deuxième ligne Troisième ligne
 </thead>
 <tbody>
 <tr>
-<td>Un élément inline qui a besoin d'un padding/height</td>
+<th scope="row">Un élément inline qui a besoin d'un padding/height</th>
 <td><code>display: inline-block</code></td>
 </tr>
 <tr>
-<td>Un bouton dans un texte</td>
+<th scope="row">Un bouton dans un texte</th>
 <td><code>display: inline-block</code></td>
 </tr>
 <tr>
-<td>Éléments côte à côte</td>
+<th scope="row">Éléments côte à côte</th>
 <td><code>display: flex</code> sur le parent (voir section 6.3)</td>
 </tr>
 <tr>
-<td>Masquer/afficher conditionnellement</td>
+<th scope="row">Masquer/afficher conditionnellement</th>
 <td><code>display: none</code> / <code>display: block</code></td>
 </tr>
 </tbody>
@@ -1921,9 +1921,9 @@ Première ligne Deuxième ligne Troisième ligne
 <h3 id="63-flexbox-lauto-layout-du-web">6.3 Flexbox - l'auto layout du web</h3>
 <p>Bonne nouvelle : vous savez déjà faire du flexbox. Chaque fois que vous appliquez un <strong>auto layout</strong> dans Figma, que vous choisissez une direction, un espacement, un alignement, que vous réglez un élément en <em>hug</em> ou en <em>fill</em>, vous décrivez exactement ce que flexbox fait en CSS. L'auto layout de Figma a été conçu d'après flexbox : les concepts sont les mêmes, seuls les mots changent.</p>
 <p>Voici le dictionnaire. Gardez-le sous les yeux, tout le reste de la section en découle.</p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Flexbox - l&#x27;auto layout du web">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : L'auto layout de Figma traduit en CSS">
 <table>
-<caption class="invisible">Flexbox - l'auto layout du web</caption>
+<caption class="invisible">L'auto layout de Figma traduit en CSS</caption>
 <thead>
 <tr>
 <th scope="col">Dans Figma</th>
@@ -1931,16 +1931,16 @@ Première ligne Deuxième ligne Troisième ligne
 </tr>
 </thead>
 <tbody>
-<tr><td>Appliquer un auto layout à une frame</td><td><code>display: flex</code></td></tr>
-<tr><td>Direction horizontale ou verticale</td><td><code>flex-direction: row</code> / <code>column</code></td></tr>
-<tr><td>Espacement entre les éléments (item spacing)</td><td><code>gap</code></td></tr>
-<tr><td>Padding de la frame</td><td><code>padding</code></td></tr>
-<tr><td>Alignement le long de la direction choisie</td><td><code>justify-content</code></td></tr>
-<tr><td>Alignement sur l'autre axe</td><td><code>align-items</code></td></tr>
-<tr><td>Espacement automatique (space between)</td><td><code>justify-content: space-between</code></td></tr>
-<tr><td>Fill container</td><td><code>flex: 1</code></td></tr>
-<tr><td>Hug contents</td><td>le comportement par défaut, rien à écrire</td></tr>
-<tr><td>Wrap (passage à la ligne)</td><td><code>flex-wrap: wrap</code></td></tr>
+<tr><th scope="row">Appliquer un auto layout à une frame</th><td><code>display: flex</code></td></tr>
+<tr><th scope="row">Direction horizontale ou verticale</th><td><code>flex-direction: row</code> / <code>column</code></td></tr>
+<tr><th scope="row">Espacement entre les éléments (item spacing)</th><td><code>gap</code></td></tr>
+<tr><th scope="row">Padding de la frame</th><td><code>padding</code></td></tr>
+<tr><th scope="row">Alignement le long de la direction choisie</th><td><code>justify-content</code></td></tr>
+<tr><th scope="row">Alignement sur l'autre axe</th><td><code>align-items</code></td></tr>
+<tr><th scope="row">Espacement automatique (space between)</th><td><code>justify-content: space-between</code></td></tr>
+<tr><th scope="row">Fill container</th><td><code>flex: 1</code></td></tr>
+<tr><th scope="row">Hug contents</th><td>le comportement par défaut, rien à écrire</td></tr>
+<tr><th scope="row">Wrap (passage à la ligne)</th><td><code>flex-wrap: wrap</code></td></tr>
 </tbody>
 </table>
 </div>
@@ -2096,9 +2096,9 @@ Première ligne Deuxième ligne Troisième ligne
 <h3 id="64-grid-la-grille-native">6.4 Grid - la grille native</h3>
 <p>Flexbox range des éléments <strong>le long d'une direction</strong> et laisse le contenu décider de la place qu'il prend. Grid fait l'inverse : il pose d'abord une <strong>trame en deux dimensions</strong>, lignes et colonnes, puis fait entrer le contenu dedans. C'est la différence entre aligner des objets sur une étagère et dessiner un gabarit de mise en page.</p>
 <p>La règle de décision tient en trois lignes :</p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Grid - la grille native">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Flexbox ou grid : trois questions pour choisir">
 <table>
-<caption class="invisible">Grid - la grille native</caption>
+<caption class="invisible">Flexbox ou grid : trois questions pour choisir</caption>
 <thead>
 <tr>
 <th scope="col">La question à se poser</th>
@@ -2106,9 +2106,9 @@ Première ligne Deuxième ligne Troisième ligne
 </tr>
 </thead>
 <tbody>
-<tr><td>Mes éléments se suivent sur une seule ligne ou une seule colonne ?</td><td>flexbox</td></tr>
-<tr><td>J'ai besoin que les colonnes soient alignées entre plusieurs rangées ?</td><td>grid</td></tr>
-<tr><td>C'est le contenu qui dicte les tailles, ou la grille ?</td><td>le contenu, flexbox. La grille, grid.</td></tr>
+<tr><th scope="row">Mes éléments se suivent sur une seule ligne ou une seule colonne ?</th><td>flexbox</td></tr>
+<tr><th scope="row">J'ai besoin que les colonnes soient alignées entre plusieurs rangées ?</th><td>grid</td></tr>
+<tr><th scope="row">C'est le contenu qui dicte les tailles, ou la grille ?</th><td>le contenu, flexbox. La grille, grid.</td></tr>
 </tbody>
 </table>
 </div>
@@ -2192,9 +2192,9 @@ Première ligne Deuxième ligne Troisième ligne
 </div>
 <h4 id="le-miroir-figma-les-layout-grids">Le miroir Figma : les layout grids</h4>
 <p>Le layout grid de Figma (colonnes, gouttière, marge) et grid CSS partagent le vocabulaire, mais pas le rôle, et la confusion est fréquente :</p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Le miroir Figma : les layout grids">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Le layout grid de Figma et la grille CSS">
 <table>
-<caption class="invisible">Le miroir Figma : les layout grids</caption>
+<caption class="invisible">Le layout grid de Figma et la grille CSS</caption>
 <thead>
 <tr>
 <th scope="col">Figma</th>
@@ -2203,18 +2203,18 @@ Première ligne Deuxième ligne Troisième ligne
 </tr>
 </thead>
 <tbody>
-<tr><td>Count : 12 colonnes</td><td><code>grid-template-columns: repeat(12, 1fr)</code></td><td>identique dans l'esprit</td></tr>
-<tr><td>Gutter</td><td><code>gap</code></td><td>identique</td></tr>
-<tr><td>Margin</td><td><code>padding</code> du conteneur</td><td>identique</td></tr>
-<tr><td>La grille est un <strong>repère visuel</strong> : les éléments s'y calent à l'oeil</td><td>La grille <strong>contraint réellement</strong> les éléments</td><td>c'est là que ça diverge</td></tr>
+<tr><th scope="row">Count : 12 colonnes</th><td><code>grid-template-columns: repeat(12, 1fr)</code></td><td>identique dans l'esprit</td></tr>
+<tr><th scope="row">Gutter</th><td><code>gap</code></td><td>identique</td></tr>
+<tr><th scope="row">Margin</th><td><code>padding</code> du conteneur</td><td>identique</td></tr>
+<tr><th scope="row">La grille est un <strong>repère visuel</strong> : les éléments s'y calent à l'oeil</th><td>La grille <strong>contraint réellement</strong> les éléments</td><td>c'est là que ça diverge</td></tr>
 </tbody>
 </table>
 </div>
 <p>Conséquence pratique en revue de maquette : si un bloc déborde légèrement de la grille dans Figma, personne ne s'en aperçoit. En CSS, il faudra une règle explicite pour le sortir de la trame. Quand vous livrez une maquette, dites clairement quels éléments sont volontairement hors grille, et lesquels ont juste glissé.</p>
 <h4 id="flexbox-ou-grid-le-tableau-de-decision">Flexbox ou grid ? Le tableau de décision</h4>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Flexbox ou grid ? Le tableau de décision">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Flexbox ou grid, cas par cas">
 <table>
-<caption class="invisible">Flexbox ou grid ? Le tableau de décision</caption>
+<caption class="invisible">Flexbox ou grid, cas par cas</caption>
 <thead>
 <tr>
 <th scope="col">Ce que vous voulez construire</th>
@@ -2222,14 +2222,14 @@ Première ligne Deuxième ligne Troisième ligne
 </tr>
 </thead>
 <tbody>
-<tr><td>Un header, une barre d'outils, un groupe de boutons</td><td>flexbox</td></tr>
-<tr><td>Une liste de tags qui passe à la ligne</td><td>flexbox</td></tr>
-<tr><td>Un champ qui s'étire à côté d'un bouton fixe</td><td>flexbox</td></tr>
-<tr><td>Le contenu interne d'une carte (titre, texte, lien poussé en bas)</td><td>flexbox en colonne</td></tr>
-<tr><td>Une galerie ou une grille de cartes régulière</td><td>grid</td></tr>
-<tr><td>Un gabarit de page (entête, menu, contenu, pied)</td><td>grid</td></tr>
-<tr><td>Un tableau de bord avec des blocs de tailles différentes</td><td>grid</td></tr>
-<tr><td>Une mosaïque d'images alignée dans les deux sens</td><td>grid</td></tr>
+<tr><th scope="row">Un header, une barre d'outils, un groupe de boutons</th><td>flexbox</td></tr>
+<tr><th scope="row">Une liste de tags qui passe à la ligne</th><td>flexbox</td></tr>
+<tr><th scope="row">Un champ qui s'étire à côté d'un bouton fixe</th><td>flexbox</td></tr>
+<tr><th scope="row">Le contenu interne d'une carte (titre, texte, lien poussé en bas)</th><td>flexbox en colonne</td></tr>
+<tr><th scope="row">Une galerie ou une grille de cartes régulière</th><td>grid</td></tr>
+<tr><th scope="row">Un gabarit de page (entête, menu, contenu, pied)</th><td>grid</td></tr>
+<tr><th scope="row">Un tableau de bord avec des blocs de tailles différentes</th><td>grid</td></tr>
+<tr><th scope="row">Une mosaïque d'images alignée dans les deux sens</th><td>grid</td></tr>
 </tbody>
 </table>
 </div>
@@ -2337,17 +2337,17 @@ header {
 </thead>
 <tbody>
 <tr>
-<td><code>float: left</code> ou <code>float: right</code>, avec un <code>.clearfix</code> ou un <code>overflow: hidden</code> sur le parent</td>
+<th scope="row"><code>float: left</code> ou <code>float: right</code>, avec un <code>.clearfix</code> ou un <code>overflow: hidden</code> sur le parent</th>
 <td>Placer des blocs côte à côte</td>
 <td><code>display: flex</code>, ou <code>display: grid</code> pour une grille</td>
 </tr>
 <tr>
-<td><code>display: inline-block</code> plus <code>vertical-align: middle</code></td>
+<th scope="row"><code>display: inline-block</code> plus <code>vertical-align: middle</code></th>
 <td>Aligner une icône avec le texte qui la suit</td>
 <td><code>display: flex; align-items: center; gap: 8px</code></td>
 </tr>
 <tr>
-<td><code>height: 48px; line-height: 48px</code></td>
+<th scope="row"><code>height: 48px; line-height: 48px</code></th>
 <td>Centrer verticalement une ligne de texte dans un bouton ou une barre</td>
 <td><code>display: flex; align-items: center</code></td>
 </tr>
@@ -2365,9 +2365,9 @@ header {
 </div>
 <h4 id="recapitulatif-quelle-technique-pour-quel-besoin">Récapitulatif - quelle technique pour quel besoin ?</h4>
 <p>Ce tableau est le résumé opérationnel de tout le chapitre. Si vous ne deviez en retenir qu'une page, c'est celle-ci.</p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Récapitulatif - quelle technique pour quel besoin ?">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Quelle technique pour quel besoin ?">
 <table>
-<caption class="invisible">Récapitulatif - quelle technique pour quel besoin ?</caption>
+<caption class="invisible">Quelle technique pour quel besoin ?</caption>
 <thead>
 <tr>
 <th scope="col">Besoin</th>
@@ -2375,21 +2375,21 @@ header {
 </tr>
 </thead>
 <tbody>
-<tr><td>Logo à gauche, navigation à droite</td><td><code>display: flex; justify-content: space-between; align-items: center</code></td></tr>
-<tr><td>Une rangée d'éléments régulièrement espacés</td><td><code>display: flex; gap: 16px</code></td></tr>
-<tr><td>Aligner une icône avec son texte</td><td><code>display: flex; align-items: center; gap: 8px</code></td></tr>
-<tr><td>Centrer un élément horizontalement et verticalement</td><td><code>display: flex; align-items: center; justify-content: center</code></td></tr>
-<tr><td>Un contenu qui occupe tout l'espace restant</td><td><code>flex: 1</code> sur cet élément</td></tr>
-<tr><td>Des éléments qui passent à la ligne quand la place manque</td><td><code>display: flex; flex-wrap: wrap</code></td></tr>
-<tr><td>Une grille de cartes responsive</td><td><code>display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr))</code></td></tr>
-<tr><td>Un gabarit de page complet</td><td><code>display: grid</code> avec <code>grid-template-areas</code></td></tr>
-<tr><td>Pousser un lien en bas d'une carte de hauteur variable</td><td>carte en <code>display: flex; flex-direction: column</code>, puis <code>margin-top: auto</code> sur le lien</td></tr>
-<tr><td>Centrer un bloc de largeur limitée dans la page</td><td><code>max-width</code> plus <code>margin: 0 auto</code></td></tr>
-<tr><td>Centrer du texte</td><td><code>text-align: center</code></td></tr>
-<tr><td>Un header qui reste visible au défilement</td><td><code>position: sticky; top: 0</code></td></tr>
-<tr><td>Un badge dans le coin d'une carte</td><td><code>position: absolute</code> sur le badge, <code>position: relative</code> sur la carte</td></tr>
-<tr><td>Faire passer un élément devant un autre</td><td><code>position</code> non statique plus <code>z-index</code></td></tr>
-<tr><td>Faire couler du texte autour d'une image</td><td><code>float: left</code> - son seul usage encore légitime</td></tr>
+<tr><th scope="row">Logo à gauche, navigation à droite</th><td><code>display: flex; justify-content: space-between; align-items: center</code></td></tr>
+<tr><th scope="row">Une rangée d'éléments régulièrement espacés</th><td><code>display: flex; gap: 16px</code></td></tr>
+<tr><th scope="row">Aligner une icône avec son texte</th><td><code>display: flex; align-items: center; gap: 8px</code></td></tr>
+<tr><th scope="row">Centrer un élément horizontalement et verticalement</th><td><code>display: flex; align-items: center; justify-content: center</code></td></tr>
+<tr><th scope="row">Un contenu qui occupe tout l'espace restant</th><td><code>flex: 1</code> sur cet élément</td></tr>
+<tr><th scope="row">Des éléments qui passent à la ligne quand la place manque</th><td><code>display: flex; flex-wrap: wrap</code></td></tr>
+<tr><th scope="row">Une grille de cartes responsive</th><td><code>display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr))</code></td></tr>
+<tr><th scope="row">Un gabarit de page complet</th><td><code>display: grid</code> avec <code>grid-template-areas</code></td></tr>
+<tr><th scope="row">Pousser un lien en bas d'une carte de hauteur variable</th><td>carte en <code>display: flex; flex-direction: column</code>, puis <code>margin-top: auto</code> sur le lien</td></tr>
+<tr><th scope="row">Centrer un bloc de largeur limitée dans la page</th><td><code>max-width</code> plus <code>margin: 0 auto</code></td></tr>
+<tr><th scope="row">Centrer du texte</th><td><code>text-align: center</code></td></tr>
+<tr><th scope="row">Un header qui reste visible au défilement</th><td><code>position: sticky; top: 0</code></td></tr>
+<tr><th scope="row">Un badge dans le coin d'une carte</th><td><code>position: absolute</code> sur le badge, <code>position: relative</code> sur la carte</td></tr>
+<tr><th scope="row">Faire passer un élément devant un autre</th><td><code>position</code> non statique plus <code>z-index</code></td></tr>
+<tr><th scope="row">Faire couler du texte autour d'une image</th><td><code>float: left</code> - son seul usage encore légitime</td></tr>
 </tbody>
 </table>
 </div>
@@ -2765,9 +2765,9 @@ body {
 }
 </code></pre>
 <p>Le geste de design consiste à trier, pas à tout éteindre. Une interface totalement figée perd ses repères : l'utilisateur ne sait plus qu'un panneau s'est ouvert ni qu'un bouton a réagi. La règle pratique tient en une ligne : <strong>on supprime le déplacement, on garde le retour visuel</strong>.</p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Le mouvement réduit : une décision de design">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Mouvement réduit : ce qu'on coupe, ce qu'on garde">
 <table>
-<caption class="invisible">Le mouvement réduit : une décision de design</caption>
+<caption class="invisible">Mouvement réduit : ce qu'on coupe, ce qu'on garde</caption>
 <thead>
 <tr>
 <th scope="col">Ce qu'on coupe ou remplace</th>
@@ -2775,11 +2775,11 @@ body {
 </tr>
 </thead>
 <tbody>
-<tr><td>Parallaxe et effets liés au défilement</td><td>Changements de couleur au survol et au focus</td></tr>
-<tr><td>Translations amples, éléments qui traversent l'écran</td><td>Fondus courts, sous 200 ms</td></tr>
-<tr><td>Apparitions en glissement au défilement</td><td>Apparition immédiate, sans mouvement</td></tr>
-<tr><td>Carrousels et défilements automatiques</td><td>Le même contenu, en défilement manuel</td></tr>
-<tr><td>Rotations, zooms, effets de rebond</td><td>Indicateurs de chargement discrets</td></tr>
+<tr><th scope="row">Parallaxe et effets liés au défilement</th><td>Changements de couleur au survol et au focus</td></tr>
+<tr><th scope="row">Translations amples, éléments qui traversent l'écran</th><td>Fondus courts, sous 200 ms</td></tr>
+<tr><th scope="row">Apparitions en glissement au défilement</th><td>Apparition immédiate, sans mouvement</td></tr>
+<tr><th scope="row">Carrousels et défilements automatiques</th><td>Le même contenu, en défilement manuel</td></tr>
+<tr><th scope="row">Rotations, zooms, effets de rebond</th><td>Indicateurs de chargement discrets</td></tr>
 </tbody>
 </table>
 </div>
@@ -2823,7 +2823,7 @@ body {
 }
 
 .faq__question::after {
-  content: &quot;+&quot;;
+  content: &quot;+&quot; / &quot;&quot;;
   font-size: 1.5rem;
   transition: transform 0.2s ease;
 }
@@ -2877,7 +2877,7 @@ body {
 <p>À manier avec précaution : le changement d'ancre ajoute une entrée dans l'historique du navigateur, donc le bouton retour se met à parcourir vos onglets. Et il faut prévoir un état initial, sinon la page s'affiche vide tant que rien n'est sélectionné. C'est une technique à connaître pour la lire, rarement la meilleure réponse à écrire.</p>
 </div>
 <h4 id="ce-quon-ne-fait-pas-le-detournement-de-case-a-cocher">Ce qu'on ne fait pas : le détournement de case à cocher</h4>
-<p>Vous croiserez immanquablement cette technique dans les tutoriels, sous le nom de <em>checkbox hack</em> : on cache une case à cocher, on lui associe un <code>&lt;label&gt;</code> déguisé en bouton hamburger, et on affiche le menu quand la case est cochée.</p>
+<p>Vous croiserez immanquablement cette technique dans les tutoriels, sous le nom de <em lang="en">checkbox hack</em> : on cache une case à cocher, on lui associe un <code>&lt;label&gt;</code> déguisé en bouton hamburger, et on affiche le menu quand la case est cochée.</p>
 <pre tabindex="0" role="group" aria-label="Code HTML"><code class="language-html">&lt;!-- À NE PAS reproduire --&gt;
 &lt;input type=&quot;checkbox&quot; id=&quot;menu-toggle&quot; class=&quot;cache&quot;&gt;
 &lt;label for=&quot;menu-toggle&quot; class=&quot;hamburger&quot;&gt;Menu&lt;/label&gt;
@@ -2894,9 +2894,9 @@ body {
 <p><strong>Le principe à retenir, et il dépasse largement ce cours</strong> : une contrainte technique ne justifie jamais de casser l'accessibilité. Si un composant ne peut pas être fait proprement sans JavaScript, la bonne réponse est d'en choisir un plus simple, pas de simuler le premier avec des éléments détournés. Pour une navigation mobile, une liste de liens toujours visible, ou une ancre vers un menu en bas de page, est parfaitement acceptable dans le cadre de votre projet.</p>
 </div>
 <h4 id="je-crois-avoir-besoin-de-javascript">"Je crois que j'ai besoin de JavaScript"</h4>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : &quot;Je crois que j&#x27;ai besoin de JavaScript&quot;">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Ces besoins exigent-ils du JavaScript ?">
 <table>
-<caption class="invisible">"Je crois que j'ai besoin de JavaScript"</caption>
+<caption class="invisible">Ces besoins exigent-ils du JavaScript ?</caption>
 <thead>
 <tr>
 <th scope="col">Le besoin</th>
@@ -2905,14 +2905,14 @@ body {
 </tr>
 </thead>
 <tbody>
-<tr><td>Accordéon, FAQ</td><td><code>&lt;details&gt;</code> et <code>&lt;summary&gt;</code></td><td>meilleur que la version scriptée</td></tr>
-<tr><td>En-tête qui reste visible</td><td><code>position: sticky</code></td><td>équivalent</td></tr>
-<tr><td>Menu déroulant au survol</td><td><code>:hover</code> et <code>:focus-within</code></td><td>correct sur ordinateur, à éviter sur mobile</td></tr>
-<tr><td>Galerie défilante</td><td><code>scroll-snap</code></td><td>bon, sans les flèches</td></tr>
-<tr><td>Retour en haut de page</td><td>un lien vers <code>#haut</code></td><td>équivalent</td></tr>
-<tr><td>Défilement fluide vers une ancre</td><td><code>scroll-behavior: smooth</code></td><td>équivalent</td></tr>
-<tr><td>Onglets</td><td><code>:target</code></td><td>possible, avec des réserves</td></tr>
-<tr><td>Compteur de caractères, validation en direct</td><td>-</td><td>JavaScript nécessaire</td></tr>
+<tr><th scope="row">Accordéon, FAQ</th><td><code>&lt;details&gt;</code> et <code>&lt;summary&gt;</code></td><td>meilleur que la version scriptée</td></tr>
+<tr><th scope="row">En-tête qui reste visible</th><td><code>position: sticky</code></td><td>équivalent</td></tr>
+<tr><th scope="row">Menu déroulant au survol</th><td><code>:hover</code> et <code>:focus-within</code></td><td>correct sur ordinateur, à éviter sur mobile</td></tr>
+<tr><th scope="row">Galerie défilante</th><td><code>scroll-snap</code></td><td>bon, sans les flèches</td></tr>
+<tr><th scope="row">Retour en haut de page</th><td>un lien vers <code>#haut</code></td><td>équivalent</td></tr>
+<tr><th scope="row">Défilement fluide vers une ancre</th><td><code>scroll-behavior: smooth</code></td><td>équivalent</td></tr>
+<tr><th scope="row">Onglets</th><td><code>:target</code></td><td>possible, avec des réserves</td></tr>
+<tr><th scope="row">Compteur de caractères, validation en direct</th><td>-</td><td>JavaScript nécessaire</td></tr>
 </tbody>
 </table>
 </div>
@@ -2923,7 +2923,7 @@ body {
 <h3 id="610-bonnes-pratiques-structurer-son-code-css">6.10 Bonnes pratiques : structurer son code CSS</h3>
 <p>Écrire du CSS qui fonctionne est une chose. Écrire du CSS <strong>organisé, lisible et cohérent</strong> en est une autre. Cette section présente les pratiques qui rendent un code maintenable dans la durée - et qui facilitent la collaboration entre designers et développeurs.</p>
 <h4 id="la-convention-de-nommage-bem">La convention de nommage BEM</h4>
-<p><strong>BEM</strong> (Block - Element - Modifier) est la convention de nommage la plus répandue dans les équipes professionnelles. Elle résout un problème fondamental : en CSS, tous les noms de classes sont globaux - sans convention, le code devient vite ingérable.</p>
+<p><strong>BEM</strong> (<span lang="en">Block - Element - Modifier</span>) est la convention de nommage la plus répandue dans les équipes professionnelles. Elle résout un problème fondamental : en CSS, tous les noms de classes sont globaux - sans convention, le code devient vite ingérable.</p>
 <p>Pourquoi est-ce que ça vous concerne en tant que designer ? Parce que BEM crée un <strong>langage commun entre Figma et le code</strong>. Si votre composant Figma s'appelle <code>Card / Image</code>, <code>Card / Title</code>, <code>Card / Link</code>, le développeur créera naturellement <code>.card__image</code>, <code>.card__title</code>, <code>.card__link</code>. Nommer vos calques et composants Figma de façon structurée, c'est accélérer l'intégration - et réduire les allers-retours.</p>
 <p><strong>La logique BEM :</strong></p>
 <pre tabindex="0" role="group" aria-label="Extrait"><code>.block {}                /* Le composant autonome */
@@ -3145,27 +3145,27 @@ footer { /* ... */ }
 </thead>
 <tbody>
 <tr>
-<td><code>Mon Image.jpg</code></td>
+<th scope="row"><code>Mon Image.jpg</code></th>
 <td><code>mon-image.jpg</code></td>
 <td>Les espaces créent des problèmes dans les URLs</td>
 </tr>
 <tr>
-<td><code>IMG_4892.jpg</code></td>
+<th scope="row"><code>IMG_4892.jpg</code></th>
 <td><code>projet-covoit-hero.jpg</code></td>
 <td>Noms descriptifs = code lisible et SEO</td>
 </tr>
 <tr>
-<td><code>STYLE.CSS</code></td>
+<th scope="row"><code>STYLE.CSS</code></th>
 <td><code>style.css</code></td>
 <td>Majuscules = risques sur certains serveurs Linux</td>
 </tr>
 <tr>
-<td><code>pageAccueil.html</code></td>
+<th scope="row"><code>pageAccueil.html</code></th>
 <td><code>page-accueil.html</code></td>
 <td>kebab-case est le standard web</td>
 </tr>
 <tr>
-<td><code>style2.css</code>, <code>styleFinal.css</code></td>
+<th scope="row"><code>style2.css</code>, <code>styleFinal.css</code></th>
 <td>Un seul <code>style.css</code> organisé</td>
 <td>Prolifération de fichiers = complexité inutile</td>
 </tr>
@@ -3187,6 +3187,9 @@ footer { /* ... */ }
 &lt;/head&gt;
 &lt;body&gt;
 
+  &lt;!-- Lien d'évitement : premier élément atteint avec Tab, il saute l'en-tête --&gt;
+  &lt;a class=&quot;evitement&quot; href=&quot;#contenu&quot;&gt;Aller au contenu&lt;/a&gt;
+
   &lt;!-- HEADER : conteneur flex, logo d'un côté, navigation de l'autre --&gt;
   &lt;header class=&quot;header&quot;&gt;
     &lt;a class=&quot;header__logo&quot; href=&quot;#hero&quot;&gt;Billet Doux&lt;/a&gt;
@@ -3196,7 +3199,7 @@ footer { /* ... */ }
     &lt;/nav&gt;
   &lt;/header&gt;
 
-  &lt;main&gt;
+  &lt;main id=&quot;contenu&quot;&gt;
 
     &lt;!-- HERO : centrage parfait en flexbox, un seul h1 dans toute la page --&gt;
     &lt;section class=&quot;hero&quot; id=&quot;hero&quot;&gt;
@@ -3357,6 +3360,21 @@ img {
 :focus-visible {
   outline: 3px solid var(--couleur-primaire);
   outline-offset: 2px;
+}
+
+/* Lien d'évitement : hors de l'écran, il apparaît quand il reçoit le focus */
+.evitement {
+  position: absolute;
+  top: -100px;
+  left: var(--espace-m);
+  z-index: 200;                     /* au-dessus du header collant */
+  padding: var(--espace-s) var(--espace-m);
+  background-color: var(--couleur-primaire);
+  color: var(--couleur-fond);
+}
+
+.evitement:focus {
+  top: var(--espace-m);
 }
 
 /* ============================================================
@@ -3528,6 +3546,7 @@ img {
    plus rien ne dit que le bloc est dépliable */
 .faq__question::after {
   content: &quot;+&quot;;
+  content: &quot;+&quot; / &quot;&quot;; /* décoratif : le lecteur d'écran ne le lit pas */
   font-size: 1.5rem;
   color: var(--couleur-primaire);
   transition: transform 0.2s ease;
@@ -3586,19 +3605,19 @@ img {
 </tr>
 </thead>
 <tbody>
-<tr><td>HTML sémantique, un seul <code>h1</code></td><td>traité</td></tr>
-<tr><td>Mise en page en flexbox et grid, aucun float</td><td>traité</td></tr>
-<tr><td>Responsive mobile-first</td><td>traité, avec une seule media query</td></tr>
-<tr><td>Design tokens en variables CSS</td><td>traité</td></tr>
-<tr><td>Accordéon en <code>details</code> et <code>summary</code></td><td>traité</td></tr>
-<tr><td>Mode sombre avec <code>prefers-color-scheme</code></td><td>traité</td></tr>
-<tr><td>Focus visible, cibles tactiles de 44 px</td><td>traité</td></tr>
-<tr><td>Zéro JavaScript</td><td>traité</td></tr>
-<tr><td>Nommage BEM</td><td>traité</td></tr>
-<tr><td>Images en formats modernes, <code>loading="lazy"</code></td><td><strong>à faire</strong> : cet exemple n'a aucune image</td></tr>
-<tr><td>Section de preuve sociale</td><td><strong>à faire</strong></td></tr>
-<tr><td>Pied de page complet, avec liens</td><td><strong>à faire</strong></td></tr>
-<tr><td>Page styleguide avec les états des composants</td><td><strong>à faire</strong> : ici, seul l'état <code>:hover</code> du bouton est défini</td></tr>
+<tr><th scope="row">HTML sémantique, un seul <code>h1</code></th><td>traité</td></tr>
+<tr><th scope="row">Mise en page en flexbox et grid, aucun float</th><td>traité</td></tr>
+<tr><th scope="row">Responsive mobile-first</th><td>traité, avec une seule media query</td></tr>
+<tr><th scope="row">Design tokens en variables CSS</th><td>traité</td></tr>
+<tr><th scope="row">Accordéon en <code>details</code> et <code>summary</code></th><td>traité</td></tr>
+<tr><th scope="row">Mode sombre avec <code>prefers-color-scheme</code></th><td>traité</td></tr>
+<tr><th scope="row">Focus visible, cibles tactiles de 44 px</th><td>traité</td></tr>
+<tr><th scope="row">Zéro JavaScript</th><td>traité</td></tr>
+<tr><th scope="row">Nommage BEM</th><td>traité</td></tr>
+<tr><th scope="row">Images en formats modernes, <code>loading="lazy"</code></th><td><strong>à faire</strong> : cet exemple n'a aucune image</td></tr>
+<tr><th scope="row">Section de preuve sociale</th><td><strong>à faire</strong></td></tr>
+<tr><th scope="row">Pied de page complet, avec liens</th><td><strong>à faire</strong></td></tr>
+<tr><th scope="row">Page styleguide avec les états des composants</th><td><strong>à faire</strong> : ici, seul l'état <code>:hover</code> du bouton est défini</td></tr>
 </tbody>
 </table>
 </div>
@@ -3625,7 +3644,7 @@ img {
 <h3 id="ia-6" class="hors-sommaire">Le coup de pouce IA</h3>
 <div class="ia">
 <p>À copier dans l'assistant de votre choix :</p>
-<blockquote class="prompt"><p>Voici un bloc de HTML et son CSS : [collez les deux, trente lignes au plus]. Mon problème : [décrivez ce que vous voyez et ce que vous attendiez, par exemple "les liens des trois cartes ne sont pas alignés en bas"]. Fais-moi deviner la cause avec deux questions, puis explique la propriété concernée. Ne réécris pas mon fichier.</p></blockquote>
+<div class="prompt"><p>Voici un bloc de HTML et son CSS : [collez les deux, trente lignes au plus]. Mon problème : [décrivez ce que vous voyez et ce que vous attendiez, par exemple "les liens des trois cartes ne sont pas alignés en bas"]. Fais-moi deviner la cause avec deux questions, puis explique la propriété concernée. Ne réécris pas mon fichier.</p></div>
 <p><strong>Ce que vous vérifiez</strong> : testez la propriété proposée dans les DevTools avant de toucher à votre fichier. Si la solution contient <code>!important</code>, une position absolue ou un <code>float</code>, demandez pourquoi : la cause est sans doute ailleurs.</p>
 </div>
 
@@ -3644,27 +3663,27 @@ img {
 <caption class="invisible">De qui parle-t-on ?</caption>
 <thead><tr><th scope="col">Capacité</th><th scope="col">Durable</th><th scope="col">Temporaire</th><th scope="col">Sur le moment</th><th scope="col">Ce que vous décidez</th></tr></thead>
 <tbody>
-<tr><td>Voir</td><td>cécité, malvoyance, daltonisme</td><td>lendemain d'une opération des yeux</td><td>plein soleil, écran fissuré</td><td>contraste, alt, taille de texte</td></tr>
-<tr><td>Entendre</td><td>surdité</td><td>otite</td><td>métro, chambre partagée la nuit</td><td>sous-titres, texte à côté du son</td></tr>
-<tr><td>Bouger</td><td>tremblements, paralysie</td><td>bras cassé</td><td>un café dans une main</td><td>grandes cibles, clavier</td></tr>
-<tr><td>Se concentrer</td><td>dyslexie, trouble de l'attention</td><td>migraine, nuit blanche</td><td>notifications, bus bondé</td><td>phrases courtes, une action par écran</td></tr>
+<tr><th scope="row">Voir</th><td>cécité, malvoyance, daltonisme</td><td>lendemain d'une opération des yeux</td><td>plein soleil, écran fissuré</td><td>contraste, alt, taille de texte</td></tr>
+<tr><th scope="row">Entendre</th><td>surdité</td><td>otite</td><td>métro, chambre partagée la nuit</td><td>sous-titres, texte à côté du son</td></tr>
+<tr><th scope="row">Bouger</th><td>tremblements, paralysie</td><td>bras cassé</td><td>un café dans une main</td><td>grandes cibles, clavier</td></tr>
+<tr><th scope="row">Se concentrer</th><td>dyslexie, trouble de l'attention</td><td>migraine, nuit blanche</td><td>notifications, bus bondé</td><td>phrases courtes, une action par écran</td></tr>
 </tbody>
 </table>
 </div>
 <h4 id="ce-que-dit-la-loi">Ce que dit la loi</h4>
 <p>En France, le référentiel officiel s'appelle le <strong>RGAA</strong> (référentiel général d'amélioration de l'accessibilité). Il traduit en critères vérifiables les règles internationales <strong>WCAG</strong>.</p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Ce que dit la loi">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Les textes qui s'appliquent en France et en Europe">
 <table>
-<caption class="invisible">Ce que dit la loi</caption>
+<caption class="invisible">Les textes qui s'appliquent en France et en Europe</caption>
 <thead><tr><th scope="col">Texte</th><th scope="col">Qui est concerné</th><th scope="col">Ce qu'il change pour vous</th></tr></thead>
 <tbody>
-<tr><td>RGAA 4.1</td><td>services publics et grandes entreprises</td><td>le site doit être audité et afficher une déclaration d'accessibilité ; l'Arcom peut sanctionner</td></tr>
-<tr><td>Directive européenne sur l'accessibilité (EAA)</td><td>depuis le 28 juin 2025 : e-commerce, banque, transport, téléphonie, livres numériques. Les très petites entreprises de services en sont dispensées</td><td>une boutique en ligne privée est désormais concernée ; les services déjà en place ont jusqu'au 28 juin 2030</td></tr>
-<tr><td>RGAA 5</td><td>les mêmes que le RGAA 4</td><td>annoncé par l'État pour décembre 2026, avec les nouveautés de WCAG 2.2</td></tr>
+<tr><th scope="row">RGAA 4.1.2</th><td>services publics et grandes entreprises</td><td>le site doit être audité et afficher une déclaration d'accessibilité ; l'Arcom peut sanctionner</td></tr>
+<tr><th scope="row">Directive européenne sur l'accessibilité (EAA)</th><td>depuis le 28 juin 2025 : e-commerce, banque, transport, téléphonie, livres numériques. Les très petites entreprises de services en sont dispensées</td><td>une boutique en ligne privée est désormais concernée ; les services déjà en place ont jusqu'au 28 juin 2030</td></tr>
+<tr><th scope="row">RGAA 5</th><td>les mêmes, avec des critères en plus pour les applis mobiles et les logiciels bureautiques</td><td>publié en version bêta en décembre 2026, pas encore applicable ; 126 critères au lieu de 106, avec les nouveautés de WCAG 2.2</td></tr>
 </tbody>
 </table>
 </div>
-<p class="fraicheur">Vérifié en décembre 2026. La publication du RGAA 5 n'était pas confirmée à cette date : consultez <a href="https://accessibilite.numerique.gouv.fr/">le site officiel</a> avant de citer un numéro de critère.</p>
+<p class="fraicheur">Vérifié en décembre 2026 dans les textes officiels. La version en vigueur est le RGAA 4.1.2. Les numéros changent dans la version 5 : avant d'en citer un, regardez <a href="https://accessibilite.numerique.gouv.fr/">quelle version s'applique</a>.</p>
 <h4 id="les-sept-gestes">Les sept gestes qui évitent la plupart des problèmes</h4>
 <p>L'étude WebAIM Million 2026 a testé un million de pages d'accueil : 95,9 % contiennent au moins une erreur détectable par un robot, et on en compte 56 par page en moyenne. En tête, année après année : le contraste (83,9 % des pages), les images sans texte alternatif (53,1 %), les champs sans étiquette (51 %). Trois erreurs qui se corrigent dans la maquette.</p>
 <ol>
@@ -3678,7 +3697,7 @@ img {
 </ol>
 <h4 id="voir-la-difference">Voir la différence</h4>
 <div class="demos">
-<figure class="demo"><div class="d-contraste"><p class="d-faible" aria-hidden="true">Place réservée jusqu'à 18 h</p><p class="d-fort">Place réservée jusqu'à 18 h</p></div><figcaption>En haut, un gris élégant : 2,3 pour 1. En bas : plus de 7 pour 1. Baissez la luminosité de votre écran et relisez les deux. L'exemple du haut est volontairement fautif.</figcaption></figure>
+<figure class="demo"><div class="d-contraste"><p class="d-essai">Place réservée jusqu'à 18 h</p><p><label><input type="checkbox" id="demo-gris"> Afficher en gris élégant</label></p></div><figcaption>Cochez la case : le texte passe de plus de 7 pour 1 à 2,3 pour 1. Baissez la luminosité de votre écran et relisez. Décochez pour revenir à la version lisible.</figcaption></figure>
 <figure class="demo"><div class="d-form"><label for="demo-mail">Votre email étudiant</label><input id="demo-mail" type="email" autocomplete="email" aria-describedby="demo-aide"><p id="demo-aide">Exemple : naila@exemple.fr</p></div><figcaption>Étiquette au-dessus, exemple en dessous : la consigne reste là pendant qu'on tape. Ce champ n'envoie rien.</figcaption></figure>
 </div>
 <pre tabindex="0" role="group" aria-label="Code HTML"><code class="language-html">&lt;label for="mail"&gt;Votre email étudiant&lt;/label&gt;
@@ -3701,14 +3720,14 @@ img {
 <caption class="invisible">Huit décisions de designer</caption>
 <thead><tr><th scope="col">La question</th><th scope="col">Ce que vous décidez</th><th scope="col">Critère RGESN</th></tr></thead>
 <tbody>
-<tr><td>Cette vidéo doit-elle démarrer seule ?</td><td>Lecture au clic, avec une image et la durée</td><td>4.1</td></tr>
-<tr><td>Le fil doit-il être sans fin ?</td><td>Des pages, ou un bouton "voir plus" : on sait où l'on en est, et le footer redevient accessible</td><td>4.2</td></tr>
-<tr><td>Combien d'écrans pour réserver ?</td><td>Le parcours le plus court : c'est moins de pages chargées et moins d'abandons</td><td>4.3</td></tr>
-<tr><td>Un composant sur mesure ou celui du navigateur ?</td><td>Le natif d'abord (section 5.8)</td><td>4.5</td></tr>
-<tr><td>Faut-il une image ici ?</td><td>Si elle n'informe pas et ne crée rien d'utile, on l'enlève</td><td>4.7</td></tr>
-<tr><td>Quelles polices ?</td><td>Deux familles au plus, ou celles déjà présentes sur l'appareil</td><td>4.8</td></tr>
-<tr><td>La personne veut-elle cette notification ?</td><td>Désactivée par défaut, facile à régler</td><td>4.13</td></tr>
-<tr><td>Est-ce que j'aide ou est-ce que je piège ?</td><td>Pas de faux compte à rebours, pas de bouton "non" caché en gris pâle</td><td>4.14</td></tr>
+<tr><th scope="row">Cette vidéo doit-elle démarrer seule ?</th><td>Lecture au clic, avec une image et la durée</td><td>4.1</td></tr>
+<tr><th scope="row">Le fil doit-il être sans fin ?</th><td>Des pages, ou un bouton "voir plus" : on sait où l'on en est, et le footer redevient accessible</td><td>4.2</td></tr>
+<tr><th scope="row">Combien d'écrans pour réserver ?</th><td>Le parcours le plus court : c'est moins de pages chargées et moins d'abandons</td><td>4.3</td></tr>
+<tr><th scope="row">Un composant sur mesure ou celui du navigateur ?</th><td>Le natif d'abord (section 5.8)</td><td>4.5</td></tr>
+<tr><th scope="row">Faut-il une image ici ?</th><td>Si elle n'informe pas et ne crée rien d'utile, on l'enlève</td><td>4.7</td></tr>
+<tr><th scope="row">Quelles polices ?</th><td>Deux familles au plus, ou celles déjà présentes sur l'appareil</td><td>4.8</td></tr>
+<tr><th scope="row">La personne veut-elle cette notification ?</th><td>Désactivée par défaut, facile à régler</td><td>4.13</td></tr>
+<tr><th scope="row">Est-ce que j'aide ou est-ce que je piège ?</th><td>Pas de faux compte à rebours, pas de bouton "non" caché en gris pâle</td><td>4.14</td></tr>
 </tbody>
 </table>
 </div>
@@ -3743,10 +3762,10 @@ img {
 <caption class="invisible">Écrire un constat qui sert à quelque chose</caption>
 <thead><tr><td></td><th scope="col">Inutilisable</th><th scope="col">Utile</th></tr></thead>
 <tbody>
-<tr><td>Le constat</td><td>"L'accessibilité est à revoir"</td><td>"Le lien Réserver n'a aucun focus visible"</td></tr>
-<tr><td>La preuve</td><td>aucune</td><td>"<code>.btn { outline: none; }</code>, ligne 42 de styles.css"</td></tr>
-<tr><td>Qui est gêné</td><td>"les utilisateurs"</td><td>"Une personne qui navigue au clavier ne sait pas qu'elle est sur le bouton principal"</td></tr>
-<tr><td>La suite</td><td>"améliorer"</td><td>"Supprimer cette ligne, ajouter <code>:focus-visible</code> avec un contour de 3 px"</td></tr>
+<tr><th scope="row">Le constat</th><td>"L'accessibilité est à revoir"</td><td>"Le lien Réserver n'a aucun focus visible"</td></tr>
+<tr><th scope="row">La preuve</th><td>aucune</td><td>"<code>.btn { outline: none; }</code>, ligne 42 de styles.css"</td></tr>
+<tr><th scope="row">Qui est gêné</th><td>"les utilisateurs"</td><td>"Une personne qui navigue au clavier ne sait pas qu'elle est sur le bouton principal"</td></tr>
+<tr><th scope="row">La suite</th><td>"améliorer"</td><td>"Supprimer cette ligne, ajouter <code>:focus-visible</code> avec un contour de 3 px"</td></tr>
 </tbody>
 </table>
 </div>
@@ -3759,20 +3778,28 @@ img {
 
 <thead><tr><th scope="col">Mesure</th><th scope="col">Version 2025/2026</th><th scope="col">Version actuelle</th></tr></thead>
 <tbody>
-<tr><td>Fichiers demandés</td><td>une dizaine</td><td>3</td></tr>
-<tr><td>Services extérieurs appelés</td><td>4 (polices, coloration du code, logo)</td><td>aucun</td></tr>
-<tr><td>Images</td><td>3 PNG, 518 Ko</td><td>3 dessins SVG écrits dans la page</td></tr>
-<tr><td>Poids de la page et de ses fichiers</td><td>766 Ko, sans compter les services extérieurs</td><td>315 Ko (moins de 100 Ko une fois compressés par le serveur)</td></tr>
-<tr><td>PDF à télécharger</td><td>8,8 Mo</td><td>1,6 Mo</td></tr>
-<tr><td>Erreurs d'accessibilité vues par un robot (axe)</td><td>26 éléments en défaut, dont 22 de contraste</td><td>1 élément, l'exemple volontairement fautif de 7.1</td></tr>
+<tr><th scope="row">Fichiers demandés</th><td>une dizaine</td><td>3</td></tr>
+<tr><th scope="row">Services extérieurs appelés</th><td>4 (polices, coloration du code, logo)</td><td>aucun</td></tr>
+<tr><th scope="row">Images</th><td>3 PNG, 518 Ko</td><td>3 dessins SVG écrits dans la page</td></tr>
+<tr><th scope="row">Poids de la page et de ses fichiers</th><td>766 Ko, sans compter les services extérieurs</td><td>320 Ko (moins de 100 Ko une fois compressés par le serveur)</td></tr>
+<tr><th scope="row">PDF à télécharger</th><td>8,8 Mo</td><td>1,6 Mo</td></tr>
+<tr><th scope="row">Erreurs d'accessibilité vues par un robot (axe)</th><td>26 éléments en défaut, dont 22 de contraste</td><td>aucun</td></tr>
 </tbody>
 </table>
 </div>
-<p>Ces mesures disent ce qu'un outil automatique voit. Elles ne valent pas un audit RGAA complet, qui demande des tests humains sur tous les critères. Voici ce que nous savons imparfait :</p>
+<p>Zéro erreur pour le robot : on aurait pu s'arrêter là. On a continué à la main, avec le clavier, le zoom et un lecteur d'écran, sur les 106 critères du RGAA. Voici une partie de ce que le robot n'avait pas vu, corrigé depuis :</p>
+<ul>
+<li>Dans la page de départ de votre projet, en mode sombre, les liens du menu étaient bleu foncé sur noir.</li>
+<li>À 200 % de zoom, cette page glissait de 62 px sur le côté.</li>
+<li>Sur téléphone, le lien vers le PDF disparaissait.</li>
+<li>Dans l'exemple Billet Doux, le lecteur d'écran lisait "plus" après chaque question : le signe était décoratif.</li>
+<li>Dans 270 lignes de tableau, il annonçait une valeur sans dire de quoi elle parlait.</li>
+</ul>
+<p>Le détail, critère par critère, est public : <a href="https://github.com/TonyEight/efrei-m1-ux-devweb/blob/main/docs/conformite-2026-2027.md">le rapport de conformité du support</a>. Et voici ce que nous savons encore imparfait :</p>
 <ul>
 <li>La page est longue. Le sommaire, la recherche et les titres compensent, un découpage en plusieurs pages resterait plus léger à parcourir.</li>
-<li>Elle contient un exemple de contraste fautif, volontaire, en 7.1. Il est signalé, et le texte lisible est juste en dessous.</li>
-<li>Elle utilise un peu de JavaScript pour la recherche, le thème et la copie. Coupez-le : tout le contenu reste lisible.</li>
+<li>Nous l'avons évaluée nous-mêmes. Aucune personne qui utilise un lecteur d'écran au quotidien ne l'a encore relue.</li>
+<li>Les mesures ont été faites avec Chrome. Firefox et Safari restent à essayer.</li>
 </ul>
 <p>Vous trouvez autre chose ? Rédigez-le comme en 7.3 et envoyez-le : un défaut réel, bien décrit, dans le support de votre propre cours est un excellent entraînement.</p>
 <h3 id="a-vous-7" class="hors-sommaire">À vous de jouer : le contre-audit (20 min)</h3>
@@ -3793,7 +3820,7 @@ img {
 <h3 id="ia-7" class="hors-sommaire">Le coup de pouce IA</h3>
 <div class="ia">
 <p>À copier dans l'assistant de votre choix :</p>
-<blockquote class="prompt"><p>Voici trois constats d'audit que j'ai rédigés : [collez vos constats]. Joue le rôle du chef de projet pressé qui les reçoit. Pour chacun, dis-moi ce qui manque pour que tu puisses agir : l'endroit exact, la preuve, la personne gênée ou la correction. N'ajoute aucun constat de ton invention.</p></blockquote>
+<div class="prompt"><p>Voici trois constats d'audit que j'ai rédigés : [collez vos constats]. Joue le rôle du chef de projet pressé qui les reçoit. Pour chacun, dis-moi ce qui manque pour que tu puisses agir : l'endroit exact, la preuve, la personne gênée ou la correction. N'ajoute aucun constat de ton invention.</p></div>
 <p><strong>Ce que vous vérifiez</strong> : que l'IA critique votre rédaction et ne prétend pas avoir vu la page. Elle n'a ni souris, ni clavier, ni yeux sur votre écran : les preuves viennent de vous.</p>
 </div>
 
@@ -3806,22 +3833,22 @@ img {
 <p>Tout ce que vous apprenez dans ce cours sert à une seule chose : construire cette page. Le détail officiel (contraintes, barème, questions fréquentes) est dans <a href="https://github.com/TonyEight/efrei-m1-ux-devweb/blob/main/exercices/landing-page/README.md">l'énoncé du projet</a>. Ce chapitre vous donne la méthode.</p>
 <h3 id="81-le-brief">8.1 Le brief</h3>
 <p>Partez d'une galère, une vraie : qui vous est arrivée, ou à quelqu'un que vous connaissez. Transformez-la en promesse. La page d'accueil raconte ce passage.</p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Le brief">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Exemples de galères, de promesses et de points forts">
 <table>
-<caption class="invisible">Le brief</caption>
+<caption class="invisible">Exemples de galères, de promesses et de points forts</caption>
 <thead><tr><th scope="col">La galère</th><th scope="col">La promesse</th><th scope="col">Trois points forts possibles</th></tr></thead>
 <tbody>
-<tr><td>L'état des lieux où l'on perd sa caution</td><td>"Votre caution revient en entier."</td><td>photos datées, liste pièce par pièce, modèle de courrier</td></tr>
-<tr><td>Le coloc qui ne paie jamais sa part</td><td>"Les comptes sont faits, l'ambiance reste."</td><td>dépenses en photo, rappel automatique, bilan du mois</td></tr>
-<tr><td>Rentrer seul après une soirée</td><td>"Personne ne rentre seul."</td><td>trajets partagés, groupe vérifié, message d'arrivée</td></tr>
-<tr><td>Trouver une alternance en envoyant 200 mails</td><td>"Moins de candidatures, plus de réponses."</td><td>offres vérifiées, relances préparées, avis d'anciens</td></tr>
-<tr><td>Finir le mois avec des pâtes</td><td>"Un vrai repas, au prix d'un café."</td><td>invendus du quartier, recettes à 2 euros, courses groupées</td></tr>
-<tr><td>Se remettre au sport sans abonnement hors de prix</td><td>"Une séance ce soir, gratuite, à côté."</td><td>terrains libres, groupes par niveau, zéro engagement</td></tr>
+<tr><th scope="row">L'état des lieux où l'on perd sa caution</th><td>"Votre caution revient en entier."</td><td>photos datées, liste pièce par pièce, modèle de courrier</td></tr>
+<tr><th scope="row">Le coloc qui ne paie jamais sa part</th><td>"Les comptes sont faits, l'ambiance reste."</td><td>dépenses en photo, rappel automatique, bilan du mois</td></tr>
+<tr><th scope="row">Rentrer seul après une soirée</th><td>"Personne ne rentre seul."</td><td>trajets partagés, groupe vérifié, message d'arrivée</td></tr>
+<tr><th scope="row">Trouver une alternance en envoyant 200 mails</th><td>"Moins de candidatures, plus de réponses."</td><td>offres vérifiées, relances préparées, avis d'anciens</td></tr>
+<tr><th scope="row">Finir le mois avec des pâtes</th><td>"Un vrai repas, au prix d'un café."</td><td>invendus du quartier, recettes à 2 euros, courses groupées</td></tr>
+<tr><th scope="row">Se remettre au sport sans abonnement hors de prix</th><td>"Une séance ce soir, gratuite, à côté."</td><td>terrains libres, groupes par niveau, zéro engagement</td></tr>
 </tbody>
 </table>
 </div>
 <p>Ces pistes sont là pour vous lancer, les vôtres seront meilleures. Votre concept est mûr quand il tient dans cette phrase :</p>
-<blockquote class="prompt"><p>Pour [qui, précisément], qui en a marre de [la galère], [nom du service] permet de [la promesse], sans [ce que les autres imposent].</p></blockquote>
+<div class="prompt"><p>Pour [qui, précisément], qui en a marre de [la galère], [nom du service] permet de [la promesse], sans [ce que les autres imposent].</p></div>
 <p>Test rapide : dites cette phrase à quelqu'un de la promo. S'il répond "ah oui, moi une fois...", vous tenez votre sujet. S'il répond "intéressant", cherchez encore.</p>
 <h3 id="82-les-livrables">8.2 Les livrables</h3>
 <ol>
@@ -3832,20 +3859,20 @@ img {
 </ol>
 <h3 id="83-les-contraintes">8.3 Les contraintes</h3>
 <p>Le sujet est libre, la technique est imposée. Chaque contrainte est un cas que vous retrouverez en entreprise.</p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Les contraintes">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Les contraintes du projet et la section à relire">
 <table>
-<caption class="invisible">Les contraintes</caption>
+<caption class="invisible">Les contraintes du projet et la section à relire</caption>
 <thead><tr><th scope="col">Contrainte</th><th scope="col">Où l'apprendre</th></tr></thead>
 <tbody>
-<tr><td>HTML sémantique, un seul h1, titres dans l'ordre</td><td><a href="#52-la-semantique-html-pourquoi-les-balises-ont-un-sens">5.2</a></td></tr>
-<tr><td>Mise en page en flexbox et grid</td><td><a href="#63-flexbox-lauto-layout-du-web">6.3</a>, <a href="#64-grid-la-grille-native">6.4</a></td></tr>
-<tr><td>Impeccable à 375 px et à 1440 px</td><td><a href="#53-la-responsivite">5.3</a></td></tr>
-<tr><td>Design tokens dans <code>:root</code>, mode sombre</td><td><a href="#67-variables-css-et-design-tokens">6.7</a></td></tr>
-<tr><td>FAQ avec details et summary, aucun JavaScript</td><td><a href="#58-les-composants-que-html-vous-offre">5.8</a>, <a href="#69-de-linteractivite-sans-javascript">6.9</a></td></tr>
-<tr><td>Contrastes, focus, alt, cibles de 44 px</td><td><a href="#71-laccessibilite">7.1</a></td></tr>
-<tr><td>Moins de 1 Mo, images modernes</td><td><a href="#72-leco-conception">7.2</a></td></tr>
-<tr><td>Classes en BEM, fichiers en kebab-case</td><td><a href="#610-bonnes-pratiques-structurer-son-code-css">6.10</a></td></tr>
-<tr><td>Chaque passage produit par une IA est signalé et expliqué</td><td><a href="#93-la-boucle-des-six-gestes">9.3</a></td></tr>
+<tr><th scope="row">HTML sémantique, un seul h1, titres dans l'ordre</th><td><a href="#52-la-semantique-html-pourquoi-les-balises-ont-un-sens">Section 5.2</a></td></tr>
+<tr><th scope="row">Mise en page en flexbox et grid</th><td><a href="#63-flexbox-lauto-layout-du-web">Section 6.3</a>, <a href="#64-grid-la-grille-native">section 6.4</a></td></tr>
+<tr><th scope="row">Impeccable à 375 px et à 1440 px</th><td><a href="#53-la-responsivite">Section 5.3</a></td></tr>
+<tr><th scope="row">Design tokens dans <code>:root</code>, mode sombre</th><td><a href="#67-variables-css-et-design-tokens">Section 6.7</a></td></tr>
+<tr><th scope="row">FAQ avec details et summary, aucun JavaScript</th><td><a href="#58-les-composants-que-html-vous-offre">Section 5.8</a>, <a href="#69-de-linteractivite-sans-javascript">section 6.9</a></td></tr>
+<tr><th scope="row">Contrastes, focus, alt, cibles de 44 px</th><td><a href="#71-laccessibilite">Section 7.1</a></td></tr>
+<tr><th scope="row">Moins de 1 Mo, images modernes</th><td><a href="#72-leco-conception">Section 7.2</a></td></tr>
+<tr><th scope="row">Classes en BEM, fichiers en kebab-case</th><td><a href="#610-bonnes-pratiques-structurer-son-code-css">Section 6.10</a></td></tr>
+<tr><th scope="row">Chaque passage produit par une IA est signalé et expliqué</th><td><a href="#93-la-boucle-des-six-gestes">Section 9.3</a></td></tr>
 </tbody>
 </table>
 </div>
@@ -3886,17 +3913,17 @@ img {
 <li>Remise une semaine après le jour 2.</li>
 </ul>
 <h3 id="85-le-bareme">8.5 Le barème</h3>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Le barème">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Le barème du projet, critère par critère">
 <table>
-<caption class="invisible">Le barème</caption>
+<caption class="invisible">Le barème du projet, critère par critère</caption>
 <thead><tr><th scope="col">Critère</th><th scope="col">Points</th><th scope="col">La question que l'on se pose</th></tr></thead>
 <tbody>
-<tr><td>Sémantique HTML</td><td>20</td><td>La page se comprend-elle sans style ?</td></tr>
-<tr><td>Mise en page et responsive</td><td>25</td><td>Tient-elle sur un petit téléphone comme sur un grand écran ?</td></tr>
-<tr><td>Accessibilité</td><td>20</td><td>Peut-on tout faire au clavier, en y voyant mal, au zoom ?</td></tr>
-<tr><td>Éco-conception</td><td>15</td><td>Chaque octet sert-il à quelque chose ?</td></tr>
-<tr><td>Design tokens et styleguide</td><td>10</td><td>Peut-on changer d'ambiance en cinq minutes ?</td></tr>
-<tr><td>Soutenance</td><td>10</td><td>Savez-vous expliquer vos choix, et votre code ?</td></tr>
+<tr><th scope="row">Sémantique HTML</th><td>20</td><td>La page se comprend-elle sans style ?</td></tr>
+<tr><th scope="row">Mise en page et responsive</th><td>25</td><td>Tient-elle sur un petit téléphone comme sur un grand écran ?</td></tr>
+<tr><th scope="row">Accessibilité</th><td>20</td><td>Peut-on tout faire au clavier, en y voyant mal, au zoom ?</td></tr>
+<tr><th scope="row">Éco-conception</th><td>15</td><td>Chaque octet sert-il à quelque chose ?</td></tr>
+<tr><th scope="row">Design tokens et styleguide</th><td>10</td><td>Peut-on changer d'ambiance en cinq minutes ?</td></tr>
+<tr><th scope="row">Soutenance</th><td>10</td><td>Savez-vous expliquer vos choix, et votre code ?</td></tr>
 </tbody>
 </table>
 </div>
@@ -3921,15 +3948,15 @@ img {
 <blockquote lang="en"><p>There's a new kind of coding I call "vibe coding", where you fully give in to the vibes, embrace exponentials, and forget that the code even exists.</p></blockquote>
 <p>En français : se laisser porter, et oublier que le code existe. On décrit, on regarde, on redemande. Dans la suite de son message, il précise que c'est parfait pour des projets de week-end qu'on jettera ensuite. Cette moitié-là a moins circulé.</p>
 <p>Deux façons de travailler portent aujourd'hui le même nom :</p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : D&#x27;où vient le vibe coding">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Vibe coding et conception assistée, comparés">
 <table>
-<caption class="invisible">D'où vient le vibe coding</caption>
+<caption class="invisible">Vibe coding et conception assistée, comparés</caption>
 <thead><tr><td></td><th scope="col">Vibe coding, au sens d'origine</th><th scope="col">Conception assistée par IA</th></tr></thead>
 <tbody>
-<tr><td>Le code produit</td><td>on ne le lit pas</td><td>on le lit, on le teste, on le signe</td></tr>
-<tr><td>C'est parfait pour</td><td>une idée du samedi soir, un prototype à montrer demain</td><td>tout ce que de vraies personnes vont utiliser</td></tr>
-<tr><td>Quand ça casse</td><td>on redemande en croisant les doigts</td><td>on sait où regarder</td></tr>
-<tr><td>Ce qu'il faut savoir</td><td>décrire une envie</td><td>décrire, lire, vérifier, décider</td></tr>
+<tr><th scope="row">Le code produit</th><td>on ne le lit pas</td><td>on le lit, on le teste, on le signe</td></tr>
+<tr><th scope="row">C'est parfait pour</th><td>une idée du samedi soir, un prototype à montrer demain</td><td>tout ce que de vraies personnes vont utiliser</td></tr>
+<tr><th scope="row">Quand ça casse</th><td>on redemande en croisant les doigts</td><td>on sait où regarder</td></tr>
+<tr><th scope="row">Ce qu'il faut savoir</th><td>décrire une envie</td><td>décrire, lire, vérifier, décider</td></tr>
 </tbody>
 </table>
 </div>
@@ -3948,10 +3975,10 @@ img {
 <caption class="invisible">Le paysage, par usage</caption>
 <thead><tr><th scope="col">Vous voulez...</th><th scope="col">Famille</th><th scope="col">Exemples</th><th scope="col">Vous obtenez</th><th scope="col">À surveiller</th></tr></thead>
 <tbody>
-<tr><td>comprendre, faire relire</td><td>assistant de conversation</td><td>Claude, ChatGPT, Gemini, Le Chat</td><td>une explication, un extrait de code</td><td>l'assurance du ton quand la réponse est fausse</td></tr>
-<tr><td>explorer dix pistes d'écran</td><td>générateur d'interface</td><td>Google Stitch, Claude Design, Figma Make</td><td>des maquettes, parfois du HTML</td><td>l'air de famille avec tout le reste du web</td></tr>
-<tr><td>montrer un prototype qui marche</td><td>générateur d'application</td><td>Lovable, Bolt, v0</td><td>une appli en ligne en quelques minutes</td><td>données personnelles, sécurité, dépendance à la plateforme</td></tr>
-<tr><td>travailler dans un vrai projet</td><td>éditeur ou agent de code</td><td>Claude Code, Cursor, GitHub Copilot</td><td>des fichiers modifiés dans votre dossier</td><td>le nombre de lignes à relire</td></tr>
+<tr><th scope="row">comprendre, faire relire</th><td>assistant de conversation</td><td>Claude, ChatGPT, Gemini, Le Chat</td><td>une explication, un extrait de code</td><td>l'assurance du ton quand la réponse est fausse</td></tr>
+<tr><th scope="row">explorer dix pistes d'écran</th><td>générateur d'interface</td><td>Google Stitch, Claude Design, Figma Make</td><td>des maquettes, parfois du HTML</td><td>l'air de famille avec tout le reste du web</td></tr>
+<tr><th scope="row">montrer un prototype qui marche</th><td>générateur d'application</td><td>Lovable, Bolt, v0</td><td>une appli en ligne en quelques minutes</td><td>données personnelles, sécurité, dépendance à la plateforme</td></tr>
+<tr><th scope="row">travailler dans un vrai projet</th><td>éditeur ou agent de code</td><td>Claude Code, Cursor, GitHub Copilot</td><td>des fichiers modifiés dans votre dossier</td><td>le nombre de lignes à relire</td></tr>
 </tbody>
 </table>
 </div>
@@ -3969,12 +3996,12 @@ img {
 </ol>
 <p>Le deuxième geste est celui que tout le monde saute, et celui qui fait progresser. Sans prédiction, vous constatez que "ça a l'air bien". Avec, vous voyez l'écart entre ce que vous attendiez et ce qui arrive : c'est là qu'on apprend.</p>
 <h4 id="decrire-la-difference-entre-une-envie-et-une-specification">Décrire : d'une envie à une spécification</h4>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Décrire : d&#x27;une envie à une spécification">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : La même demande, en envie puis en spécification">
 <table>
-<caption class="invisible">Décrire : d'une envie à une spécification</caption>
+<caption class="invisible">La même demande, en envie puis en spécification</caption>
 <thead><tr><th scope="col">L'envie</th><th scope="col">La spécification</th></tr></thead>
 <tbody>
-<tr><td>"Fais-moi une belle carte de concert moderne."</td><td>"Écris une carte de concert en HTML et CSS, sans JavaScript ni framework.<br>Contenu : affiche, artiste, date, salle, prix, lien Réserver.<br>Contexte : liste de vingt concerts, consultée surtout sur téléphone.<br>Règles : utilise uniquement mes variables CSS (collées plus bas), titre en h3, classes BEM, focus visible, zone tactile de 44 px.<br>Cas limites : nom d'artiste de 60 caractères, concert complet, affiche absente.<br>Réponds avec le code, puis la liste de ce que tu as supposé."</td></tr>
+<tr><td>"Fais-moi une belle carte de concert moderne."</td><td><p>"Écris une carte de concert en HTML et CSS, sans JavaScript ni framework.</p><ul><li>Contenu : affiche, artiste, date, salle, prix, lien Réserver.</li><li>Contexte : liste de vingt concerts, consultée surtout sur téléphone.</li><li>Règles : utilise uniquement mes variables CSS (collées plus bas), titre en h3, classes BEM, focus visible, zone tactile de 44 px.</li><li>Cas limites : nom d'artiste de 60 caractères, concert complet, affiche absente.</li><li>Réponds avec le code, puis la liste de ce que tu as supposé.</li></ul></td></tr>
 </tbody>
 </table>
 </div>
@@ -4019,8 +4046,8 @@ img {
 
 <thead><tr><th scope="col">J'ai demandé</th><th scope="col">J'attendais</th><th scope="col">J'ai reçu</th><th scope="col">J'ai décidé</th></tr></thead>
 <tbody>
-<tr><td>Une relecture du HTML du hero</td><td>Un avis sur mes deux h1</td><td>Cinq remarques, dont "ajouter role=banner"</td><td>Un h1 supprimé. Le role refusé : <code>header</code> le dit déjà</td></tr>
-<tr><td>Une carte témoignage d'après ma spec</td><td>Une balise blockquote</td><td>Des div, mais une bonne grille</td><td>Grille gardée, balises refaites à la main</td></tr>
+<tr><th scope="row">Une relecture du HTML du hero</th><td>Un avis sur mes deux h1</td><td>Cinq remarques, dont "ajouter role=banner"</td><td>Un h1 supprimé. Le role refusé : <code>header</code> le dit déjà</td></tr>
+<tr><th scope="row">Une carte témoignage d'après ma spec</th><td>Une balise blockquote</td><td>Des div, mais une bonne grille</td><td>Grille gardée, balises refaites à la main</td></tr>
 </tbody>
 </table>
 </div>
@@ -4031,10 +4058,10 @@ img {
 <caption class="invisible">Quatre rôles pour une même machine</caption>
 <thead><tr><th scope="col">Rôle</th><th scope="col">Elle fait</th><th scope="col">Vous faites</th><th scope="col">Dans le projet</th></tr></thead>
 <tbody>
-<tr><td>1. Prof particulier</td><td>explique, interroge</td><td>reformulez avec vos mots</td><td>jour 1, matin</td></tr>
-<tr><td>2. Relectrice</td><td>critique ce que vous avez écrit</td><td>vérifiez et tranchez</td><td>jour 1 après-midi, jour 2 matin</td></tr>
-<tr><td>3. Stagiaire</td><td>produit un composant d'après votre spécification</td><td>relisez tout, corrigez, signez</td><td>jour 2, après-midi</td></tr>
-<tr><td>4. Prestataire sous contrat</td><td>produit une page entière d'après vos règles écrites</td><td>auditez avec la grille, acceptez ou refusez</td><td>pour aller plus loin</td></tr>
+<tr><th scope="row">1. Prof particulier</th><td>explique, interroge</td><td>reformulez avec vos mots</td><td>jour 1, matin</td></tr>
+<tr><th scope="row">2. Relectrice</th><td>critique ce que vous avez écrit</td><td>vérifiez et tranchez</td><td>jour 1 après-midi, jour 2 matin</td></tr>
+<tr><th scope="row">3. Stagiaire</th><td>produit un composant d'après votre spécification</td><td>relisez tout, corrigez, signez</td><td>jour 2, après-midi</td></tr>
+<tr><th scope="row">4. Prestataire sous contrat</th><td>produit une page entière d'après vos règles écrites</td><td>auditez avec la grille, acceptez ou refusez</td><td>pour aller plus loin</td></tr>
 </tbody>
 </table>
 </div>
@@ -4050,9 +4077,9 @@ img {
 </ul>
 <h3 id="95-se-preparer">9.5 Se préparer</h3>
 <p>Produire un écran correct ne coûte presque plus rien. La valeur se déplace vers ce qui reste difficile :</p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Se préparer">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Ce qui devient facile, ce qui fait la différence">
 <table>
-<caption class="invisible">Se préparer</caption>
+<caption class="invisible">Ce qui devient facile, ce qui fait la différence</caption>
 <thead><tr><th scope="col">Ce qui devient facile</th><th scope="col">Ce qui fait la différence</th></tr></thead>
 <tbody>
 <tr><td>sortir dix écrans</td><td>savoir lequel répond au problème, parce que vous avez rencontré les gens</td></tr>
@@ -4084,7 +4111,7 @@ img {
 <h3 id="ia-9" class="hors-sommaire">Le coup de pouce IA</h3>
 <div class="ia">
 <p>À copier dans l'assistant de votre choix, juste après avoir reçu du code :</p>
-<blockquote class="prompt"><p>Avant que j'utilise ce code, liste tout ce que tu as supposé sans que je l'aie demandé. Puis indique les trois endroits où tu es le moins sûr de toi, et pour chacun le test que je peux faire moi-même en moins d'une minute, sans outil payant.</p></blockquote>
+<div class="prompt"><p>Avant que j'utilise ce code, liste tout ce que tu as supposé sans que je l'aie demandé. Puis indique les trois endroits où tu es le moins sûr de toi, et pour chacun le test que je peux faire moi-même en moins d'une minute, sans outil payant.</p></div>
 <p><strong>Ce que vous vérifiez</strong> : faites les trois tests. Cette demande transforme une réponse à croire en une réponse à contrôler.</p>
 </div>
 
@@ -4106,9 +4133,9 @@ img {
 </ul>
 <h3 id="102-specifier-tous-les-etats-dun-composant">10.2 Spécifier tous les états d'un composant</h3>
 <p>Un bouton n'a pas qu'un seul état. Un développeur a besoin de connaître le comportement pour :</p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Spécifier tous les états d&#x27;un composant">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Les états d'un composant à spécifier">
 <table>
-<caption class="invisible">Spécifier tous les états d'un composant</caption>
+<caption class="invisible">Les états d'un composant à spécifier</caption>
 <thead>
 <tr>
 <th scope="col">État</th>
@@ -4117,31 +4144,31 @@ img {
 </thead>
 <tbody>
 <tr>
-<td><strong>Default</strong></td>
+<th scope="row"><strong>Default</strong></th>
 <td>Couleurs, taille, padding, border-radius</td>
 </tr>
 <tr>
-<td><strong>Hover</strong></td>
+<th scope="row"><strong>Hover</strong></th>
 <td>Ce qui change au survol (couleur, ombre, déplacement)</td>
 </tr>
 <tr>
-<td><strong>Active</strong></td>
+<th scope="row"><strong>Active</strong></th>
 <td>Feedback visuel au clic (scale, couleur plus foncée)</td>
 </tr>
 <tr>
-<td><strong>Focus</strong></td>
+<th scope="row"><strong>Focus</strong></th>
 <td>Outline visible pour la navigation clavier - ne jamais l'oublier</td>
 </tr>
 <tr>
-<td><strong>Disabled</strong></td>
+<th scope="row"><strong>Disabled</strong></th>
 <td>Apparence grisée, curseur <code>not-allowed</code></td>
 </tr>
 <tr>
-<td><strong>Loading</strong></td>
+<th scope="row"><strong>Loading</strong></th>
 <td>Spinner, texte qui change, état intermédiaire</td>
 </tr>
 <tr>
-<td><strong>Error</strong></td>
+<th scope="row"><strong>Error</strong></th>
 <td>Message d'erreur en toutes lettres et bordure rouge : la couleur seule ne suffit pas, une partie des gens ne la distingue pas</td>
 </tr>
 </tbody>
@@ -4158,9 +4185,9 @@ img {
 </ul>
 <p>Et documentez les règles de transition : "à partir de 768px, les cartes passent de 1 à 2 colonnes", "le menu se transforme en burger sous 768px", "le titre passe de 1.5rem à 2.5rem sur desktop".</p>
 <h3 id="104-exporter-proprement-les-assets">10.4 Exporter proprement les assets</h3>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Exporter proprement les assets">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Le bon format pour chaque asset">
 <table>
-<caption class="invisible">Exporter proprement les assets</caption>
+<caption class="invisible">Le bon format pour chaque asset</caption>
 <thead>
 <tr>
 <th scope="col">Type d'asset</th>
@@ -4170,22 +4197,22 @@ img {
 </thead>
 <tbody>
 <tr>
-<td>Icônes</td>
+<th scope="row">Icônes</th>
 <td>SVG</td>
 <td>Une seule version (vectoriel = scalable)</td>
 </tr>
 <tr>
-<td>Photos / illustrations</td>
+<th scope="row">Photos / illustrations</th>
 <td>WebP (ou JPEG en fallback)</td>
 <td>1x et 2x (Retina)</td>
 </tr>
 <tr>
-<td>Logos</td>
+<th scope="row">Logos</th>
 <td>SVG</td>
 <td>Une seule version</td>
 </tr>
 <tr>
-<td>Illustrations complexes</td>
+<th scope="row">Illustrations complexes</th>
 <td>PNG ou WebP avec transparence</td>
 <td>1x et 2x</td>
 </tr>
@@ -4202,9 +4229,9 @@ img {
 </ul>
 <h3 id="106-communiquer-en-utilisant-le-bon-vocabulaire">10.6 Communiquer en utilisant le bon vocabulaire</h3>
 <p>Quand vous échangez avec un développeur, utiliser les bons termes accélère tout :</p>
-<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Communiquer en utilisant le bon vocabulaire">
+<div class="tableau" role="group" tabindex="0" aria-label="Tableau défilant : Une remarque de design, dite avec le mot du développeur">
 <table>
-<caption class="invisible">Communiquer en utilisant le bon vocabulaire</caption>
+<caption class="invisible">Une remarque de design, dite avec le mot du développeur</caption>
 <thead>
 <tr>
 <th scope="col">Au lieu de dire...</th>
@@ -4213,23 +4240,23 @@ img {
 </thead>
 <tbody>
 <tr>
-<td>"L'espace autour du bouton"</td>
+<th scope="row">"L'espace autour du bouton"</th>
 <td>"Le padding du bouton" (intérieur) ou "la margin du bouton" (extérieur)</td>
 </tr>
 <tr>
-<td>"Le bouton doit devenir bleu foncé quand on passe dessus"</td>
+<th scope="row">"Le bouton doit devenir bleu foncé quand on passe dessus"</th>
 <td>"Le hover du bouton passe en <code>#0052A3</code>"</td>
 </tr>
 <tr>
-<td>"Le texte est trop gros sur mobile"</td>
+<th scope="row">"Le texte est trop gros sur mobile"</th>
 <td>"Le <code>font-size</code> du <code>h1</code> doit passer de <code>2.5rem</code> à <code>1.5rem</code> sous <code>768px</code>"</td>
 </tr>
 <tr>
-<td>"La barre du haut doit rester en place"</td>
+<th scope="row">"La barre du haut doit rester en place"</th>
 <td>"Le header doit être <code>position: sticky; top: 0</code>"</td>
 </tr>
 <tr>
-<td>"Le badge est dans le coin de la carte"</td>
+<th scope="row">"Le badge est dans le coin de la carte"</th>
 <td>"Le badge est en <code>position: absolute; top: 12px; right: 12px</code> dans la carte"</td>
 </tr>
 </tbody>
@@ -4264,7 +4291,7 @@ img {
 <h3 id="ia-10" class="hors-sommaire">Le coup de pouce IA</h3>
 <div class="ia">
 <p>À copier dans l'assistant de votre choix :</p>
-<blockquote class="prompt"><p>Voici la spécification d'un composant : [collez votre texte]. Tu es le développeur qui doit le construire demain, et je suis injoignable. Liste tout ce que tu serais obligé d'inventer. Classe tes questions : états manquants, tailles d'écran, contenus trop longs ou vides, clavier et lecteur d'écran.</p></blockquote>
+<div class="prompt"><p>Voici la spécification d'un composant : [collez votre texte]. Tu es le développeur qui doit le construire demain, et je suis injoignable. Liste tout ce que tu serais obligé d'inventer. Classe tes questions : états manquants, tailles d'écran, contenus trop longs ou vides, clavier et lecteur d'écran.</p></div>
 <p><strong>Ce que vous vérifiez</strong> : répondez à chaque question dans votre spécification, puis relancez. Quand il ne reste que des questions sans importance, votre document est prêt, pour un humain comme pour une IA.</p>
 </div>
 
@@ -4282,22 +4309,22 @@ img {
 </thead>
 <tbody>
 <tr>
-<td><strong>MDN Web Docs</strong></td>
+<th scope="row"><strong>MDN Web Docs</strong></th>
 <td>La référence absolue pour HTML, CSS et JavaScript. Maintenue par Mozilla, traduite en français.</td>
 <td><a href="https://developer.mozilla.org/fr/">developer.mozilla.org/fr</a></td>
 </tr>
 <tr>
-<td><strong>W3Schools</strong></td>
+<th scope="row"><strong>W3Schools</strong></th>
 <td>Tutoriels interactifs et référence rapide. Moins précis que MDN mais plus accessible pour débuter.</td>
 <td><a href="https://www.w3schools.com/">w3schools.com</a></td>
 </tr>
 <tr>
-<td><strong>Can I Use</strong></td>
+<th scope="row"><strong>Can I Use</strong></th>
 <td>Vérifier la compatibilité d'une propriété CSS ou d'une API JS dans chaque navigateur.</td>
 <td><a href="https://caniuse.com">caniuse.com</a></td>
 </tr>
 <tr>
-<td><strong>web.dev</strong></td>
+<th scope="row"><strong>web.dev</strong></th>
 <td>Guides de bonnes pratiques par Google : performance, accessibilité, SEO.</td>
 <td><a href="https://web.dev">web.dev</a></td>
 </tr>
@@ -4317,22 +4344,22 @@ img {
 </thead>
 <tbody>
 <tr>
-<td><a href="https://www.theodinproject.com/">The Odin Project</a></td>
+<th scope="row"><a href="https://www.theodinproject.com/">The Odin Project</a></th>
 <td>Parcours structuré et gratuit, projets pratiques</td>
 <td>Débutant à intermédiaire</td>
 </tr>
 <tr>
-<td><a href="https://www.freecodecamp.org/">freeCodeCamp</a></td>
+<th scope="row"><a href="https://www.freecodecamp.org/">freeCodeCamp</a></th>
 <td>Exercices interactifs, certifications gratuites</td>
 <td>Débutant</td>
 </tr>
 <tr>
-<td><a href="https://css-tricks.com/">CSS-Tricks</a></td>
+<th scope="row"><a href="https://css-tricks.com/">CSS-Tricks</a></th>
 <td>Articles pratiques et guides visuels</td>
 <td>Intermédiaire</td>
 </tr>
 <tr>
-<td><a href="https://flukeout.github.io/">CSS Diner</a></td>
+<th scope="row"><a href="https://flukeout.github.io/">CSS Diner</a></th>
 <td>Jeu interactif pour maîtriser les sélecteurs CSS</td>
 <td>Débutant</td>
 </tr>
@@ -4345,11 +4372,11 @@ img {
 <caption class="invisible">Accessibilité</caption>
 <thead><tr><th scope="col">Ressource</th><th scope="col">Pourquoi l'ouvrir</th></tr></thead>
 <tbody>
-<tr><td><a href="https://accessibilite.numerique.gouv.fr/">RGAA, le référentiel français</a></td><td>Les critères officiels et la façon de les tester, en français</td></tr>
-<tr><td><a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/fr">Introduction à l'accessibilité du W3C</a></td><td>L'essentiel par ceux qui écrivent les règles internationales (WCAG)</td></tr>
-<tr><td><a href="https://webaim.org/resources/contrastchecker/">Contrast Checker de WebAIM</a></td><td>Vérifier deux couleurs en dix secondes</td></tr>
-<tr><td><a href="https://webaim.org/projects/million/">The WebAIM Million</a></td><td>L'état réel d'un million de pages d'accueil, mis à jour chaque année</td></tr>
-<tr><td><a href="https://www.a11yproject.com/checklist/">A11y Project, la checklist</a></td><td>Une liste de contrôle claire, en anglais</td></tr>
+<tr><th scope="row"><a href="https://accessibilite.numerique.gouv.fr/">RGAA, le référentiel français</a></th><td>Les critères officiels et la façon de les tester, en français</td></tr>
+<tr><th scope="row"><a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/fr">Introduction à l'accessibilité du W3C</a></th><td>L'essentiel par ceux qui écrivent les règles internationales (WCAG)</td></tr>
+<tr><th scope="row"><a href="https://webaim.org/resources/contrastchecker/">Contrast Checker de WebAIM</a></th><td>Vérifier deux couleurs en dix secondes</td></tr>
+<tr><th scope="row"><a href="https://webaim.org/projects/million/">The WebAIM Million</a></th><td>L'état réel d'un million de pages d'accueil, mis à jour chaque année</td></tr>
+<tr><th scope="row"><a href="https://www.a11yproject.com/checklist/">A11y Project, la checklist</a></th><td>Une liste de contrôle claire, en anglais</td></tr>
 </tbody>
 </table>
 </div>
@@ -4359,10 +4386,10 @@ img {
 <caption class="invisible">Éco-conception</caption>
 <thead><tr><th scope="col">Ressource</th><th scope="col">Pourquoi l'ouvrir</th></tr></thead>
 <tbody>
-<tr><td><a href="https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/">RGESN, le référentiel français</a></td><td>78 critères officiels, dont une thématique entière pour l'UX et l'UI</td></tr>
-<tr><td><a href="https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique.html">Le dossier de l'Arcep</a></td><td>Les chiffres français sur l'empreinte du numérique, avec leurs sources</td></tr>
-<tr><td><a href="https://www.w3.org/TR/web-sustainability-guidelines/">Web Sustainability Guidelines</a></td><td>Le travail du W3C sur le même sujet, en anglais</td></tr>
-<tr><td><a href="https://squoosh.app">Squoosh</a></td><td>Convertir et alléger une image, avec l'avant et l'après sous les yeux</td></tr>
+<tr><th scope="row"><a href="https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/">RGESN, le référentiel français</a></th><td>78 critères officiels, dont une thématique entière pour l'UX et l'UI</td></tr>
+<tr><th scope="row"><a href="https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique.html">Le dossier de l'Arcep</a></th><td>Les chiffres français sur l'empreinte du numérique, avec leurs sources</td></tr>
+<tr><th scope="row"><a href="https://www.w3.org/TR/web-sustainability-guidelines/" lang="en">Web Sustainability Guidelines</a></th><td>Le travail du W3C sur le même sujet, en anglais</td></tr>
+<tr><th scope="row"><a href="https://squoosh.app">Squoosh</a></th><td>Convertir et alléger une image, avec l'avant et l'après sous les yeux</td></tr>
 </tbody>
 </table>
 </div>
@@ -4372,10 +4399,10 @@ img {
 <caption class="invisible">Assets et outils gratuits</caption>
 <thead><tr><th scope="col">Ressource</th><th scope="col">Usage</th></tr></thead>
 <tbody>
-<tr><td><a href="https://fonts.google.com">Google Fonts</a></td><td>Polices libres. Téléchargez-les et hébergez-les dans votre dossier plutôt que d'appeler les serveurs de Google</td></tr>
-<tr><td><a href="https://heroicons.com">Heroicons</a></td><td>Icônes SVG open source</td></tr>
-<tr><td><a href="https://undraw.co">unDraw</a></td><td>Illustrations SVG libres, à recolorer</td></tr>
-<tr><td><a href="https://unsplash.com/fr">Unsplash</a></td><td>Photos libres de droits, à redimensionner avant usage</td></tr>
+<tr><th scope="row"><a href="https://fonts.google.com">Google Fonts</a></th><td>Polices libres. Téléchargez-les et hébergez-les dans votre dossier plutôt que d'appeler les serveurs de Google</td></tr>
+<tr><th scope="row"><a href="https://heroicons.com">Heroicons</a></th><td>Icônes SVG open source</td></tr>
+<tr><th scope="row"><a href="https://undraw.co">unDraw</a></th><td>Illustrations SVG libres, à recolorer</td></tr>
+<tr><th scope="row"><a href="https://unsplash.com/fr">Unsplash</a></th><td>Photos libres de droits, à redimensionner avant usage</td></tr>
 </tbody>
 </table>
 </div>
@@ -4394,16 +4421,16 @@ img {
 <caption class="invisible">Ce que vous savez faire après ce cours</caption>
 <thead><tr><th scope="col">Je sais...</th><th scope="col">Sinon, je relis</th></tr></thead>
 <tbody>
-<tr><td>raconter ce qui se passe entre une adresse tapée et une page affichée</td><td><a href="#13-le-modele-client-serveur">1.3</a></td></tr>
-<tr><td>dire si une demande touche le front, le back ou l'infrastructure</td><td><a href="#21-vue-densemble">2.1</a></td></tr>
-<tr><td>reconnaître ce qui a vraiment besoin de JavaScript</td><td><a href="#34-javascript-linteractivite">3.4</a> et <a href="#69-de-linteractivite-sans-javascript">6.9</a></td></tr>
-<tr><td>inspecter et modifier une page dans les DevTools</td><td><a href="#42-tester-dans-les-navigateurs-chrome-safari-brave">4.2</a></td></tr>
-<tr><td>choisir la balise qui a du sens et écrire un bon texte alternatif</td><td><a href="#52-la-semantique-html-pourquoi-les-balises-ont-un-sens">5.2</a> et <a href="#57-les-images-en-htmlcss">5.7</a></td></tr>
-<tr><td>traduire un auto layout Figma en flexbox ou en grid</td><td><a href="#63-flexbox-lauto-layout-du-web">6.3</a> et <a href="#64-grid-la-grille-native">6.4</a></td></tr>
-<tr><td>poser des design tokens et un mode sombre</td><td><a href="#67-variables-css-et-design-tokens">6.7</a></td></tr>
-<tr><td>auditer une page en vingt minutes, preuves à l'appui</td><td><a href="#73-le-protocole-daudit">7.3</a></td></tr>
-<tr><td>confier un composant à une IA et juger ce qu'elle rend</td><td><a href="#93-la-boucle-des-six-gestes">9.3</a></td></tr>
-<tr><td>livrer une spécification qui ne laisse rien à deviner</td><td><a href="#102-specifier-tous-les-etats-dun-composant">10.2</a></td></tr>
+<tr><th scope="row">raconter ce qui se passe entre une adresse tapée et une page affichée</th><td><a href="#13-le-modele-client-serveur">Section 1.3</a></td></tr>
+<tr><th scope="row">dire si une demande touche le front, le back ou l'infrastructure</th><td><a href="#21-vue-densemble">Section 2.1</a></td></tr>
+<tr><th scope="row">reconnaître ce qui a vraiment besoin de JavaScript</th><td><a href="#34-javascript-linteractivite">Section 3.4</a> et <a href="#69-de-linteractivite-sans-javascript">section 6.9</a></td></tr>
+<tr><th scope="row">inspecter et modifier une page dans les DevTools</th><td><a href="#42-tester-dans-les-navigateurs-chrome-safari-brave">Section 4.2</a></td></tr>
+<tr><th scope="row">choisir la balise qui a du sens et écrire un bon texte alternatif</th><td><a href="#52-la-semantique-html-pourquoi-les-balises-ont-un-sens">Section 5.2</a> et <a href="#57-les-images-en-htmlcss">section 5.7</a></td></tr>
+<tr><th scope="row">traduire un auto layout Figma en flexbox ou en grid</th><td><a href="#63-flexbox-lauto-layout-du-web">Section 6.3</a> et <a href="#64-grid-la-grille-native">section 6.4</a></td></tr>
+<tr><th scope="row">poser des design tokens et un mode sombre</th><td><a href="#67-variables-css-et-design-tokens">Section 6.7</a></td></tr>
+<tr><th scope="row">auditer une page en vingt minutes, preuves à l'appui</th><td><a href="#73-le-protocole-daudit">Section 7.3</a></td></tr>
+<tr><th scope="row">confier un composant à une IA et juger ce qu'elle rend</th><td><a href="#93-la-boucle-des-six-gestes">Section 9.3</a></td></tr>
+<tr><th scope="row">livrer une spécification qui ne laisse rien à deviner</th><td><a href="#102-specifier-tous-les-etats-dun-composant">Section 10.2</a></td></tr>
 </tbody>
 </table>
 </div>
@@ -4418,7 +4445,7 @@ img {
 <p class="fin">Support de cours - EFREI, M1 UX Design, développement web, 2026/2027. État des textes de loi et des outils vérifié en décembre 2026.</p>
 </main>
 <footer class="pied">
-<p>EFREI, M1 UX Design, développement web, 2026/2027. Ludovic Legendart et Fabio Rocco. Le <a href="https://github.com/TonyEight/efrei-m1-ux-devweb">code de cette page</a> est ouvert, inspectez-le.</p>
+<p>EFREI, M1 UX Design, développement web, 2026/2027. Ludovic Legendart et Fabio Rocco. Le <a href="https://github.com/TonyEight/efrei-m1-ux-devweb">code de cette page</a> est ouvert, inspectez-le. Pour lire hors ligne ou imprimer : <a href="efrei-m1-ux-developpement-web-2026-2027.pdf">le support en PDF (1,6 Mo)</a>.</p>
 </footer>
 </body>
 </html>

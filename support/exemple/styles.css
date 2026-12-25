@@ -73,6 +73,21 @@ img {
   outline-offset: 2px;
 }
 
+/* Lien d'évitement : hors de l'écran, il apparaît quand il reçoit le focus */
+.evitement {
+  position: absolute;
+  top: -100px;
+  left: var(--espace-m);
+  z-index: 200;                     /* au-dessus du header collant */
+  padding: var(--espace-s) var(--espace-m);
+  background-color: var(--couleur-primaire);
+  color: var(--couleur-fond);
+}
+
+.evitement:focus {
+  top: var(--espace-m);
+}
+
 /* ============================================================
    3. HEADER  (section 6.3 : flexbox, et 6.5 : sticky)
    ============================================================ */
@@ -242,6 +257,7 @@ img {
    plus rien ne dit que le bloc est dépliable */
 .faq__question::after {
   content: "+";
+  content: "+" / ""; /* décoratif : le lecteur d'écran ne le lit pas */
   font-size: 1.5rem;
   color: var(--couleur-primaire);
   transition: transform 0.2s ease;
