@@ -5,9 +5,9 @@ Les éléments terminés sont retirés plutôt que barrés.
 ## À vérifier avant le jour 1
 
 - [ ] RGAA 5 : la version bêta est-elle devenue officielle ? Si oui, mettre à jour la section 7.1 du support, la grille d'audit et le rapport de conformité.
-- [ ] Choisir l'hébergement et compléter les points ouverts du RGESN dans `docs/conformite-2026-2027.md`.
+- [ ] Choisir l'hébergement et poser à l'hébergeur les questions de la partie 6 de `docs/conformite-2026-2027.md`.
 - [ ] Nommer la personne référente en écoconception (RGESN 1.3).
-- [ ] Essayer le support dans Firefox et Safari.
+- [ ] Essayer le support sur un vrai iPhone et un vrai Mac : seul le moteur de Safari a été testé, sous Linux.
 - [ ] RGESN : une nouvelle version est-elle parue ? Si oui, revoir les numéros de critères en 7.2 et dans la grille d'audit.
 - [ ] Outils d'IA : relire le tableau de la section 9.2 et sa date de vérification.
 - [ ] Dates des deux journées dans le plan de cours.

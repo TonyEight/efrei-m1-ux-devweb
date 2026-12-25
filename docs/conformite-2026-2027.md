@@ -35,6 +35,7 @@ Avant cet audit, le robot ne signalait qu'un défaut, volontaire. Le contrôle h
 | Menu mobile ouvert, le focus continuait derrière le panneau | une personne au clavier ou au lecteur d'écran | un parcours au clavier, menu ouvert |
 | 270 lignes de tableau n'avaient pas d'en-tête déclaré | une personne au lecteur d'écran, qui entend une valeur sans savoir de quoi on parle | la relecture du code |
 | Le "+" décoratif de la FAQ était lu à voix haute | une personne au lecteur d'écran | l'écoute avec Orca |
+| Avec le moteur de Safari, Échap ne fermait pas la recherche | une personne au clavier, sur Mac ou iPhone | le même parcours rejoué dans trois navigateurs |
 | Après "Copier", le bouton changeait sans prévenir | une personne au lecteur d'écran | la relecture du critère 7.5 |
 
 Trois de ces défauts étaient dans des fichiers que vous alliez copier. Un modèle imparfait se multiplie par le nombre de binômes.
@@ -50,13 +51,14 @@ Trois de ces défauts étaient dans des fichiers que vous alliez copier. Un mod�
 | Sans CSS, puis sans JavaScript | Chrome | aucun texte perdu |
 | Validité du code | validateur Nu du W3C | 0 erreur HTML |
 | Robot | axe, en clair et en sombre | 0 erreur |
+| Autres navigateurs | Firefox 153 et WebKit 2.52, le moteur de Safari | les 4 pages sans débordement ni erreur axe ; menu, recherche, thème, réponses et contraste à la demande fonctionnent |
 | Vieux téléphone | réseau à 400 kbit/s, processeur ralenti 6 fois | affichage en 1,6 s, page complète en moins de 3 s |
 
 ## 4. Ce que ce document ne prouve pas
 
 - C'est une auto-évaluation, menée avec l'aide d'une IA. Une déclaration de conformité officielle demande un audit signé par une personne qui en répond.
 - Le RGAA recommande de tester avec NVDA, JAWS ou VoiceOver. Orca donne une bonne idée du résultat, avec des différences possibles.
-- Les mesures ont été faites avec Chrome. Firefox et Safari restent à essayer.
+- Safari a été testé par son moteur, WebKit 2.52, sous Linux. Un essai sur un vrai Mac et un vrai iPhone reste à faire.
 - Aucune personne utilisant un lecteur d'écran au quotidien n'a encore relu le support. C'est la prochaine étape.
 - Le PDF est balisé et sa langue est déclarée. Il n'a pas été contrôlé avec l'outil PAC : la page HTML est la version accessible.
 
@@ -64,7 +66,29 @@ Trois de ces défauts étaient dans des fichiers que vous alliez copier. Un mod�
 
 Une version bêta a été publiée en décembre 2026. Elle n'est pas encore applicable et contient 126 critères pour le web. Deux nouveautés ont déjà été testées ici : l'élément qui reçoit le focus n'est jamais entièrement caché, et les cibles isolées font au moins 24 px de côté. Les numéros de critères changent : la grille d'audit devra être reprise quand la version 5 s'appliquera.
 
-## 6. RGAA 4.1.2, critère par critère
+## 6. Les 12 points ouverts du RGESN
+
+La page elle-même est prête : 3 fichiers, aucun service extérieur, lisible sans connexion une fois téléchargée. Les réponses qui manquent appartiennent à l'hébergeur et à l'équipe.
+
+| Critère | La question à poser à l'hébergeur | Une bonne réponse |
+|---|---|---|
+| 1.7 | Le site est-il servi en HTTPS, avec un certificat renouvelé automatiquement ? | oui, par défaut |
+| 3.3 | Proposez-vous HTTP/2 ou HTTP/3, et IPv6 ? | oui, sans réglage |
+| 6.2 | Quelle durée de cache pour les fichiers ? | quelques heures au moins, avec vérification de la version |
+| 6.3 | Les fichiers sont-ils compressés à l'envoi ? | gzip ou Brotli : la page passe alors de 320 à moins de 100 Ko |
+| 8.1 | Publiez-vous un bilan et des objectifs environnementaux chiffrés ? | un document daté et public |
+| 8.2 | Combien d'années gardez-vous vos serveurs, et que deviennent-ils ? | une durée et une filière de réemploi |
+| 8.3 | Quel est le PUE du centre qui hébergera le site ? | un chiffre annuel pour ce centre, le plus proche de 1 |
+| 8.4 | Quel est son WUE, donc sa consommation d'eau ? | un chiffre annuel pour ce centre, le plus proche de 0 |
+| 8.5 | D'où vient l'électricité, preuve à l'appui ? | une origine documentée, renouvelable en majorité |
+| 8.6 | Dans quel pays se trouvent les serveurs ? | en France ou à côté, là où sont les étudiants |
+| 8.7 | La chaleur des serveurs est-elle récupérée ? | oui, ou un refroidissement économe décrit |
+
+Le douzième point, le critère 1.3, attend un nom : celui de la personne qui veille au budget de poids et relance ce contrôle avant chaque session.
+
+**Et GitHub Pages ?** C'est la piste évoquée dans le dépôt. Sa documentation confirme le HTTPS. Nous n'avons pas trouvé de chiffres d'énergie ou d'eau propres à ce service : dans cet état, il ne permet pas de répondre aux critères 8.1 à 8.7.
+
+## 7. RGAA 4.1.2, critère par critère
 
 
 ### 1. Images
@@ -238,7 +262,7 @@ Une version bêta a été publiée en décembre 2026. Elle n'est pas encore appl
 | 13.11 | Dans chaque page web, les actions déclenchées au moyen d'un dispositif de pointage sur un point unique de l'écran peuvent-elles faire l'objet d'une annulation (hors cas particuliers) ? | Conforme | Les actions partent au relâchement du clic |
 | 13.12 | Dans chaque page web, les fonctionnalités qui impliquent un mouvement de l'appareil ou vers l'appareil peuvent-elles être satisfaites de manière alternative (hors cas particuliers) ? | Sans objet | Aucun capteur |
 
-## 7. RGESN 2024, critère par critère
+## 8. RGESN 2024, critère par critère
 
 ### 1. Stratégie
 
@@ -250,7 +274,7 @@ Une version bêta a été publiée en décembre 2026. Elle n'est pas encore appl
 | 1.4 | Le service numérique réalise-t-il régulièrement des revues pour s'assurer du respect de sa démarche d'écoconception ? | Conforme | Contrôle prévu avant chaque session |
 | 1.5 | Le service numérique s'est-il fixé des objectifs en matière de réduction ou de limitation de ses propres impacts environnementaux ? | Conforme | Budget : 350 Ko et 3 fichiers pour la page du cours |
 | 1.6 | Le service numérique collecte-t-il la donnée de façon responsable et raisonnée ? | Conforme | Aucune donnée collectée |
-| 1.7 | Le service numérique a-t-il recours à un niveau de chiffrement adapté à ses besoins ? | À vérifier | Certificat à la charge de l'hébergeur, à vérifier quand il sera choisi |
+| 1.7 | Le service numérique a-t-il recours à un niveau de chiffrement adapté à ses besoins ? | À vérifier | Certificat à la charge de l'hébergeur, voir la partie 6 |
 | 1.8 | Le service numérique a-t-il mis en place des efforts d'open source ? | Conforme | Code source public |
 | 1.9 | Le service numérique a-t-il été conçu avec des technologies standard interopérables plutôt que des technologies spécifiques et fermées ? | Conforme | HTML, CSS et un peu de JavaScript |
 | 1.10 | Le service numérique repose-t-il sur des API documentées et ouvertes pour interagir avec le matériel ? | Sans objet | Aucun accès au matériel |
@@ -276,7 +300,7 @@ Une version bêta a été publiée en décembre 2026. Elle n'est pas encore appl
 |---|---|---|---|
 | 3.1 | Le service numérique repose-t-il sur une architecture, des ressources ou des composants conçus pour réduire leurs propres impacts environnementaux ? | Conforme | Fichiers statiques, sans base de données |
 | 3.2 | Le service numérique fonctionne-t-il sur une architecture pouvant adapter la quantité de ressources utilisées à la consommation du service ? | Sans objet | Aucun serveur applicatif |
-| 3.3 | Le service numérique est-il en mesure de supporter l'évolution technique des protocoles ? | À vérifier | Protocoles à la charge de l'hébergeur, à vérifier quand il sera choisi |
+| 3.3 | Le service numérique est-il en mesure de supporter l'évolution technique des protocoles ? | À vérifier | Protocoles à la charge de l'hébergeur, voir la partie 6 |
 | 3.4 | Le service numérique garantit-il la mise à disposition de mises à jour correctives pendant toute la durée de vie prévue des équipements et des logiciels liés au service ? | Sans objet | Aucun logiciel installé |
 | 3.5 | Le service numérique propose-t-il d'installer des mises à jour correctives indépendamment des mises à jour évolutives de façon transparente ? | Sans objet | Aucun logiciel installé |
 | 3.6 | Le service numérique propose-t-il les mises à jour incrémentielles, afin de ne pas remplacer tout le code à chaque mise à jour ? | Sans objet | Aucun logiciel installé |
@@ -320,8 +344,8 @@ Une version bêta a été publiée en décembre 2026. Elle n'est pas encore appl
 | Critère | Question | État | Constat |
 |---|---|---|---|
 | 6.1 | Le service numérique s'astreint-il à un poids maximum et une limite de requête par écran ? | Conforme | 3 fichiers, 320 Ko, moins de 100 Ko une fois compressés |
-| 6.2 | Le service numérique utilise-t-il des mécanismes de mise en cache pour la totalité des contenus transférés dont il a le contrôle ? | À vérifier | Cache à la charge de l'hébergeur, à vérifier quand il sera choisi |
-| 6.3 | Le service numérique a-t-il mis en place des techniques de compression pour les ressources transférées dont il a le contrôle ? | À vérifier | Compression à la charge de l'hébergeur, à vérifier quand il sera choisi |
+| 6.2 | Le service numérique utilise-t-il des mécanismes de mise en cache pour la totalité des contenus transférés dont il a le contrôle ? | À vérifier | Cache à la charge de l'hébergeur, voir la partie 6 |
+| 6.3 | Le service numérique a-t-il mis en place des techniques de compression pour les ressources transférées dont il a le contrôle ? | À vérifier | Compression à la charge de l'hébergeur, voir la partie 6 |
 | 6.4 | Le service numérique affiche-t-il majoritairement des images dont les dimensions d'origine correspondent aux dimensions du contexte d'affichage ? | Sans objet | Aucune photo |
 | 6.5 | Le service numérique évite-t-il de déclencher le chargement de ressources et de contenus inutilisés pour chaque fonctionnalité ? | Conforme | Rien n'est chargé sans servir. Le PDF n'est téléchargé que sur demande |
 | 6.6 | Le service numérique restreint-il l'usage des capteurs des terminaux utilisateurs au besoin du service ? | Sans objet | Aucun capteur |
@@ -340,13 +364,13 @@ Une version bêta a été publiée en décembre 2026. Elle n'est pas encore appl
 
 | Critère | Question | État | Constat |
 |---|---|---|---|
-| 8.1 | Le service numérique utilise-t-il un hébergement ayant une démarche de réduction de son empreinte environnementale ? | À vérifier | À la charge de l'hébergeur, à vérifier quand il sera choisi |
-| 8.2 | Le service numérique utilise-t-il un hébergement qui fournit une politique de gestion durable des équipements ? | À vérifier | À la charge de l'hébergeur, à vérifier quand il sera choisi |
-| 8.3 | Le service numérique utilise-t-il un hébergement dont le PUE (Power Usage Effectiveness) est minimisé ? | À vérifier | À la charge de l'hébergeur, à vérifier quand il sera choisi |
-| 8.4 | Le service numérique utilise-t-il un hébergement dont son WUE (Water Usage Effectiveness) est minimisé ? | À vérifier | À la charge de l'hébergeur, à vérifier quand il sera choisi |
-| 8.5 | Le service numérique utilise-t-il un hébergement dont l'origine de consommation d'électricité est documentée et majoritairement d'origine renouvelable ? | À vérifier | À la charge de l'hébergeur, à vérifier quand il sera choisi |
-| 8.6 | Le service numérique utilise-t-il un hébergement dont la localisation géographique est cohérente avec ses activités et qui minimise son empreinte environnementale ? | À vérifier | À la charge de l'hébergeur, à vérifier quand il sera choisi |
-| 8.7 | Le service numérique utilise-t-il un hébergement qui traite efficacement la chaleur produite par les serveurs ? | À vérifier | À la charge de l'hébergeur, à vérifier quand il sera choisi |
+| 8.1 | Le service numérique utilise-t-il un hébergement ayant une démarche de réduction de son empreinte environnementale ? | À vérifier | À la charge de l'hébergeur, voir la partie 6 |
+| 8.2 | Le service numérique utilise-t-il un hébergement qui fournit une politique de gestion durable des équipements ? | À vérifier | À la charge de l'hébergeur, voir la partie 6 |
+| 8.3 | Le service numérique utilise-t-il un hébergement dont le PUE (Power Usage Effectiveness) est minimisé ? | À vérifier | À la charge de l'hébergeur, voir la partie 6 |
+| 8.4 | Le service numérique utilise-t-il un hébergement dont son WUE (Water Usage Effectiveness) est minimisé ? | À vérifier | À la charge de l'hébergeur, voir la partie 6 |
+| 8.5 | Le service numérique utilise-t-il un hébergement dont l'origine de consommation d'électricité est documentée et majoritairement d'origine renouvelable ? | À vérifier | À la charge de l'hébergeur, voir la partie 6 |
+| 8.6 | Le service numérique utilise-t-il un hébergement dont la localisation géographique est cohérente avec ses activités et qui minimise son empreinte environnementale ? | À vérifier | À la charge de l'hébergeur, voir la partie 6 |
+| 8.7 | Le service numérique utilise-t-il un hébergement qui traite efficacement la chaleur produite par les serveurs ? | À vérifier | À la charge de l'hébergeur, voir la partie 6 |
 | 8.8 | Le service numérique héberge-t-il de façon distincte les données "chaudes" et "froides" ? | Sans objet | Aucune base de données ni calcul différé |
 | 8.9 | Le service numérique duplique-t-il les données uniquement lorsque cela est nécessaire ? | Sans objet | Aucune base de données ni calcul différé |
 | 8.10 | Le service numérique tient-il compte des contraintes externes pour minimiser l'impact environnemental des calculs et transferts de données asynchrones ? | Sans objet | Aucune base de données ni calcul différé |
@@ -363,8 +387,9 @@ Une version bêta a été publiée en décembre 2026. Elle n'est pas encore appl
 | 9.6 | Le service numérique utilise-t-il des techniques de compression pour les modèles utilisés lors de la phase d'entraînement ? | Sans objet | Le support n'embarque aucun modèle d'IA |
 | 9.7 | Le service numérique utilise-t-il une stratégie d'inférence optimisée en termes de consommation de ressources et des cibles utilisatrices ? | Sans objet | Le support n'embarque aucun modèle d'IA |
 
-## 8. Sources
+## 9. Sources
 
 - [RGAA 4.1.2](https://accessibilite.numerique.gouv.fr/), la version en vigueur
 - [RGAA 5, version bêta](https://rgaa5.accessibilite.numerique.gouv.fr/)
 - [RGESN 2024](https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/)
+- [HTTPS sur GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https)

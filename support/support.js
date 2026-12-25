@@ -87,6 +87,8 @@
   chercher.addEventListener('click', () => { index ??= sections(); boite.showModal(); champ.select(); });
   fermer.addEventListener('click', () => boite.close());
   liste.addEventListener('click', e => { if (e.target.closest('a')) boite.close(); });
+  /* Safari garde Échap pour vider le champ : ici, un seul appui ferme la recherche partout */
+  champ.addEventListener('keydown', e => { if (e.key === 'Escape') { e.preventDefault(); boite.close(); } });
   champ.addEventListener('input', () => {
     const q = plat(champ.value.trim());
     liste.replaceChildren();
