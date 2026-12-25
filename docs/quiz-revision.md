@@ -1,8 +1,8 @@
 # Questions de révision
 
-La banque de questions des quiz du module, sans les réponses. Les quiz notés des séances 3 et 4 portent sur ce qui a été fait en séance ; ces questions vous disent à quoi ressemble ce qu'on vous demandera. Réviser, c'est relire le support et retrouver la réponse dans votre propre code.
+La banque de questions des quiz du module, sans les réponses. Les deux quiz notés ouvrent la matinée et l'après-midi du jour 2. Ils portent sur ce qui a été fait en cours. Leurs questions sont différentes de celles-ci, mais elles portent sur les mêmes notions. Réviser, c'est relire le support et retrouver la réponse dans votre propre code.
 
-## Séance 1 - quiz formatif (non noté)
+## Jour 1, matin - quiz formatif (non noté)
 
 1. Internet et le web, c'est la même chose ?
    a) Oui, ce sont deux noms pour la même chose
@@ -37,7 +37,7 @@ La banque de questions des quiz du module, sans les réponses. Les quiz notés d
    b) Largeur et hauteur seulement
    c) Police et couleur
 
-## Séances 1 et 2 - matière du quiz noté 1
+## Jour 1 - matière du quiz noté 1
 
 1. Dans HTTPS, que signifie le S ?
    a) Simple
@@ -80,7 +80,7 @@ La banque de questions des quiz du module, sans les réponses. Les quiz notés d
    b) Dans `:root`
    c) Dans le `<head>`
 
-## Séance 3 - matière du quiz noté 2
+## Jour 2, matin - matière du quiz noté 2
 
 1. Dans un header en flexbox, pour placer le logo à gauche et la navigation à droite :
    a) `justify-content: space-between`
@@ -110,10 +110,10 @@ La banque de questions des quiz du module, sans les réponses. Les quiz notés d
    a) Est une bonne pratique esthétique
    b) Supprime le focus visible et rend la navigation clavier impossible à suivre
    c) N'a aucun effet
-8. Quelle part du poids d'une page web représentent généralement les images ?
-   a) Environ 10 %
-   b) 60 à 70 %
-   c) Moins de 1 %
+8. Sur une page web typique, les images sont :
+   a) Un poids négligeable
+   b) Le premier poste de poids
+   c) Toujours plus légères que le texte
 9. `@media (prefers-color-scheme: dark)` :
    a) Force le mode sombre pour tous
    b) Applique des styles quand l'utilisateur a choisi le mode sombre dans son système
@@ -122,3 +122,14 @@ La banque de questions des quiz du module, sans les réponses. Les quiz notés d
    a) Un référentiel d'accessibilité
    b) Un référentiel d'éco-conception des services numériques
    c) Une norme HTML
+
+## Jour 2, après-midi - pour la soutenance et le rapport
+
+Ces questions sont ouvertes. Répondez-y à voix haute, à votre binôme, avec votre page sous les yeux.
+
+1. Montrez une ligne de votre CSS et dites ce qui se passe si on la supprime.
+2. Une IA vous rend une carte cliquable faite avec une `<div>`. Quels sont les deux gestes de test qui révèlent le problème ?
+3. Citez une remarque de l'IA que vous avez refusée. Pourquoi ?
+4. Quel est l'élément le plus lourd de votre page ? Pouvait-on s'en passer ?
+5. Une personne arrive sur votre page au clavier, puis avec un lecteur d'écran. Racontez ce qu'elle entend, dans l'ordre.
+6. Quelle information manquait dans votre première demande à l'IA ?

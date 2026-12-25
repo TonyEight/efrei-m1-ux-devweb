@@ -38,3 +38,28 @@ Les mots que vous entendrez pendant le module, avec l'équivalent Figma quand il
 | Kebab-case | `mon-fichier.html` : minuscules, tirets, sans espace ni accent | Le nommage des exports |
 | DevTools | Les outils de développement du navigateur : F12 | Le Dev Mode |
 | Live Server | L'extension VS Code qui affiche votre page et la recharge à chaque sauvegarde | La prévisualisation |
+
+## Les mots de l'accessibilité et de la sobriété
+
+| Mot | Ce que c'est |
+|---|---|
+| RGAA | Le référentiel français d'accessibilité : des critères précis et la façon de les tester |
+| WCAG | Les règles internationales d'accessibilité, dont le RGAA est tiré |
+| EAA | La directive européenne qui étend l'accessibilité à des services privés, dont le e-commerce, depuis juin 2025 |
+| RGESN | Le référentiel français d'éco-conception : 78 critères, dont une partie s'adresse aux designers |
+| ARIA | Des attributs qui renseignent les lecteurs d'écran, à utiliser quand aucune balise HTML ne convient |
+| Budget de page | Le poids et le nombre de fichiers à ne pas dépasser, fixés avant de commencer |
+| Dark pattern | Un procédé manipulatoire : bouton "non" caché, faux compte à rebours, abonnement impossible à arrêter |
+
+## Les mots de l'IA
+
+| Mot | Ce que c'est |
+|---|---|
+| Modèle de langage | Le moteur des assistants : il produit la suite la plus plausible d'un texte, code compris |
+| Prompt | La demande adressée à l'IA. Une bonne demande ressemble à une bonne spécification |
+| Contexte | Tout ce que l'IA a sous les yeux au moment de répondre. Ce qui n'y est pas, elle l'invente |
+| Hallucination | Une réponse fausse donnée avec assurance |
+| Vibe coding | Décrire ce que l'on veut et accepter le code sans le lire. Parfait pour un essai, risqué pour de vrais utilisateurs |
+| Agent | Une IA qui enchaîne plusieurs actions : lire des fichiers, en modifier, lancer un test |
+| Boucle des six gestes | La méthode du cours : décrire, prédire, générer, lire, casser, décider |
+| Journal IA | Le fichier où vous notez ce que vous avez demandé, attendu, reçu et décidé |

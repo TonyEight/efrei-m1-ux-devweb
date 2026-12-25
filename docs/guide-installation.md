@@ -1,12 +1,12 @@
-# Préparer son poste de travail avant la séance 1
+# Préparer son poste de travail avant le jour 1
 
-Ce guide s'adresse aux étudiants du M1 UX Design pour le cours de développement web. Il vous prend 20 à 30 minutes, à faire chez vous avant la première séance, avec une bonne connexion. Nous n'écrirons pas de code en séance 1, mais nous vérifierons ensemble que tout fonctionne : un poste prêt, c'est une séance 2 qui démarre sans perdre une minute.
+Ce guide s'adresse aux étudiants du M1 UX Design pour le cours de développement web. Il vous prend 20 à 30 minutes, à faire chez vous avant la première journée, avec une bonne connexion. Le matin se passe dans le navigateur et le code commence dès l'après-midi du même jour : un poste prêt, c'est une heure d'atelier gagnée.
 
-Si quelque chose bloque, ne passez pas des heures dessus : notez ce qui s'affiche à l'écran (une capture suffit) et nous réglerons ça ensemble en fin de séance 1. Le plan B tout en bas vous permet de suivre quoi qu'il arrive.
+Si quelque chose bloque, ne passez pas des heures dessus : notez ce qui s'affiche à l'écran (une capture suffit) et venez dix minutes plus tôt le jour 1, ou réglons ça ensemble en fin de matinée. Le plan B tout en bas vous permet de suivre quoi qu'il arrive.
 
 ## Ce qu'il vous faut
 
-- Un ordinateur portable sous macOS ou Windows 11, que vous apporterez à chaque séance. Sous Linux, l'installation est similaire, demandez-nous si besoin.
+- Un ordinateur portable sous macOS ou Windows 11, que vous apporterez les deux jours, avec son chargeur. Sous Linux, l'installation est similaire, demandez-nous si besoin.
 - Le mot de passe de votre session (macOS le demande pour autoriser une application, Windows peut le demander à l'installation).
 - Environ 500 Mo d'espace disque libre.
 
@@ -74,7 +74,7 @@ Si cette manipulation vous inquiète, sautez-la : nous la ferons ensemble en sé
 
 ## Étape 4 - Le test qui prouve que tout fonctionne
 
-C'est l'étape la plus importante. Elle reproduit exactement ce que vous ferez à chaque séance.
+C'est l'étape la plus importante. Elle reproduit exactement ce que vous ferez en atelier.
 
 1. Sur votre Bureau, créez un dossier nommé `test-devweb` (tout en minuscules, sans espace ni accent : c'est une habitude à prendre dès maintenant).
 2. Dans VS Code : menu **File > Open Folder** (Fichier > Ouvrir le dossier) et choisissez ce dossier. Ouvrez toujours un **dossier**, jamais un fichier isolé : Live Server en a besoin. Si VS Code demande si vous faites confiance aux auteurs du dossier, répondez oui, c'est le vôtre.
@@ -89,13 +89,25 @@ Si le point 8 fonctionne, tout est en place.
 
 ### Votre checklist
 
-Cochez mentalement, ou notez ce qui manque pour la séance 1 :
+Cochez mentalement, ou notez ce qui manque pour le jour 1 :
 
 - [ ] Chrome (ou Brave, Edge) ouvre les DevTools avec F12 ou Cmd + Option + I
 - [ ] VS Code se lance depuis Applications (Mac) ou depuis le menu Démarrer (Windows)
 - [ ] L'extension Live Server de Ritwick Dey est installée
 - [ ] `!` puis Tab génère un squelette HTML dans un fichier `.html`
 - [ ] Open with Live Server ouvre la page dans le navigateur, et la page se met à jour à la sauvegarde
+
+## Étape 5 - Un assistant IA (facultatif, 2 minutes)
+
+Nous utiliserons un assistant de conversation pour expliquer, relire, puis produire un petit composant. La version gratuite de n'importe lequel suffit : Claude, ChatGPT, Gemini, Le Chat. Aucun achat n'est demandé.
+
+- Si vous en utilisez déjà un, vérifiez simplement que vous arrivez à vous connecter depuis votre ordinateur.
+- Si vous préférez ne pas créer de compte, un seul par binôme suffit, et tous les ateliers peuvent se faire avec la réponse d'exemple fournie en cours.
+- Ne collez jamais de nom, d'adresse, de mot de passe ou de document confidentiel, d'alternance par exemple.
+
+## Et pendant la semaine : trois galères
+
+Le projet du cours part d'un problème vécu. Pendant une semaine, notez dans votre téléphone trois moments pénibles de votre quotidien : le train raté, les comptes de la coloc, le créneau de sport introuvable. Une ligne chacun, avec ce que vous avez ressenti. C'est la seule matière à apporter.
 
 ## Si ça coince
 
@@ -115,7 +127,7 @@ Cochez mentalement, ou notez ce qui manque pour la séance 1 :
 
 **Les accents s'affichent bizarrement dans le navigateur.** Vérifiez que la ligne `<meta charset="UTF-8">` est bien présente dans le `<head>`. Le squelette généré par `!` l'inclut.
 
-**Rien ne marche et je n'ai plus de temps.** Passez au plan B et venez en séance 1 avec votre ordinateur : nous réglerons le reste ensemble.
+**Rien ne marche et je n'ai plus de temps.** Passez au plan B et venez le jour 1 avec votre ordinateur : nous réglerons le reste ensemble.
 
 ## Les pièges qui font perdre dix minutes en séance
 
@@ -149,4 +161,4 @@ Ce plan B suffit pour l'ensemble du projet fil rouge, dont les fichiers sont tou
 
 ## Pour aller plus loin
 
-Le chapitre 4 du support de cours détaille la configuration de VS Code (raccourcis, autres extensions utiles) et l'usage des DevTools. Nous le parcourons en séance 1.
+Le chapitre 4 du support de cours détaille la configuration de VS Code (raccourcis, autres extensions utiles) et l'usage des DevTools. Lisez-le en 15 minutes avant le jour 1.

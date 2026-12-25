@@ -1,8 +1,10 @@
 # Exercices et ateliers
 
-Les énoncés et fichiers de travail du cours 2026-2027 :
+| Dossier | Contenu | Quand |
+|---|---|---|
+| `landing-page/README.md` | l'énoncé du projet fil rouge : contraintes, socle et paliers, barème | à lire avant le jour 1 |
+| `landing-page/depart/` | les fichiers de départ, à copier dans votre dossier de projet | jour 1, après-midi |
+| `landing-page/kit-patterns.md` | les recettes CSS à adapter | jour 1 après-midi et jour 2 |
+| `audit/grille-audit.md` | la grille d'audit, pour l'audit croisé et le rapport individuel | jour 2 |
 
-- `landing-page/` : le projet fil rouge "Landing page et mini design system" - énoncé complet (contraintes, socle et paliers, barème), fichiers de départ dans `landing-page/depart/` et kit de recettes CSS dans `landing-page/kit-patterns.md`
-- `audit/` : la grille d'audit accessibilité et éco-conception, utilisée en atelier (séance 3) et pour le rapport individuel
-
-Voir `docs/plan-de-cours-2026-2027.md` pour l'articulation avec les séances.
+Le déroulé complet est dans [le plan de cours](../docs/plan-de-cours-2026-2027.md).
