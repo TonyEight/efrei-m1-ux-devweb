@@ -56,6 +56,7 @@
   --retenir: #1b6b2a;
   --retenir-trait: #4caf50;
   --retenir-fond: #e8f5e9;
+  --serrure: 75019; /* ne sert à aucune règle. Cherchez. */
   /* Le code reste sur fond sombre dans les deux thèmes, comme dans VS Code */
   --code-fond: #1e1e2e;
   --code-texte: #e2e8f0;

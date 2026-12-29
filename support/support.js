@@ -102,6 +102,13 @@
     const q = plat(champ.value.trim());
     liste.replaceChildren();
     if (q.length < 2) { etat.textContent = 'Tapez au moins deux lettres.'; return; }
+    if (q.startsWith('serrure')) {
+      if (q.replace(/\D/g, '') !== getComputedStyle(doc).getPropertyValue('--serrure').trim()) { etat.textContent = 'Fermé. Il manque le bon numéro.'; return; }
+      const [nom, href] = atob('TGEgUnZmbGV1emV8aHR0cHM6Ly9vcGVuLnNwb3RpZnkuY29tL2FydGlzdC82azlGMG9heENYeGJkVEZEVGRaaWhO').split('|');
+      etat.textContent = 'Ouvert. Vous savez lire une feuille de style.';
+      liste.append(el('li', {}, el('a', { href, target: '_blank', rel: 'noreferrer', textContent: nom + ' (nouvel onglet)' })));
+      return;
+    }
     let mots = q.split(' ').filter(m => m.length > 1 && !['de', 'du', 'des', 'le', 'la', 'les', 'un', 'une', 'en', 'et'].includes(m));
     if (!mots.length) mots = [q];
     const dansLeTitre = s => mots.filter(m => s.cleTitre.includes(m)).length;
