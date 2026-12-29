@@ -1,8 +1,11 @@
 /* ============================================================
-   1. DESIGN TOKENS  (section 6.7)
-   Toutes les décisions de design vivent ici, et nulle part ailleurs.
+   1. VARIABLES, ou "design tokens"  (section 6.7)
+   Les couleurs, les polices, les tailles et les espacements sont ici.
+   Plus bas, on les appelle avec var(--...).
    ============================================================ */
 :root {
+  color-scheme: light dark;   /* la page existe en clair et en sombre */
+
   --couleur-fond:           #ffffff;
   --couleur-surface:        #f5f6f8;
   --couleur-texte:          #1a1d21;
@@ -14,6 +17,13 @@
   --police-titres: Georgia, serif;
   --police-texte:  system-ui, sans-serif;
 
+  --taille-petit:      0.9rem;
+  --taille-texte:      1rem;
+  --taille-moyen:      1.25rem;
+  --taille-grand:      1.5rem;
+  --taille-tres-grand: 2rem;
+  --taille-geant:      3rem;
+
   --espace-xs:  4px;
   --espace-s:   8px;
   --espace-m:  16px;
@@ -24,8 +34,8 @@
   --largeur-contenu: 1100px;
 }
 
-/* Mode sombre : on ne redéfinit QUE les couleurs (section 6.7).
-   Si la page casse ici, c'est qu'une couleur est écrite en dur plus bas. */
+/* Mode sombre : on change seulement les couleurs (section 6.7).
+   Si un bloc reste clair, sa couleur est écrite en dur plus bas. */
 @media (prefers-color-scheme: dark) {
   :root {
     --couleur-fond:           #101418;
@@ -51,6 +61,7 @@
 
 body {
   font-family: var(--police-texte);
+  font-size: var(--taille-texte);
   color: var(--couleur-texte);
   background-color: var(--couleur-fond);
   line-height: 1.6;
@@ -61,25 +72,29 @@ h1, h2, h3 {
   line-height: 1.2;
 }
 
+h1 { font-size: var(--taille-tres-grand); }
+h2 { font-size: var(--taille-grand); }
+h3 { font-size: var(--taille-moyen); }
+
 img {
-  max-width: 100%;   /* une image ne déborde jamais de son conteneur */
+  max-width: 100%;   /* une image ne dépasse pas de son parent */
   height: auto;
 }
 
-/* Focus visible : on ne le supprime jamais, on le personnalise.
-   C'est la seule chose qui guide la navigation au clavier. */
+/* Le contour qui montre où on est quand on navigue au clavier */
 :focus-visible {
   outline: 3px solid var(--couleur-primaire);
   outline-offset: 2px;
 }
 
-/* Lien d'évitement : hors de l'écran, il apparaît quand il reçoit le focus */
+/* Lien d'évitement : caché au-dessus de l'écran, il apparaît
+   au premier appui sur Tab et permet de sauter le menu */
 .evitement {
   position: absolute;
   top: -100px;
   left: var(--espace-m);
-  z-index: 200;                     /* au-dessus du header collant */
-  padding: var(--espace-s) var(--espace-m);
+  z-index: 200;      /* au-dessus du header collant */
+  padding: var(--espace-m);
   background-color: var(--couleur-primaire);
   color: var(--couleur-fond);
 }
@@ -89,39 +104,42 @@ img {
 }
 
 /* ============================================================
-   3. HEADER  (section 6.3 : flexbox, et 6.5 : sticky)
+   3. HEADER  (section 6.3 : flexbox)
+   Il devient collant sur grand écran, voir la partie 8.
    ============================================================ */
 .header {
   display: flex;
-  justify-content: space-between;  /* logo à gauche, nav à droite */
-  align-items: center;             /* alignés verticalement */
-  gap: var(--espace-m);
-  padding: var(--espace-m) var(--espace-l);
+  flex-wrap: wrap;                 /* le menu passe dessous s'il manque de place */
+  justify-content: space-between;  /* logo à gauche, menu à droite */
+  align-items: center;             /* centrés sur la hauteur */
+  column-gap: var(--espace-m);
+  padding: var(--espace-s) var(--espace-m);
   border-bottom: 1px solid var(--couleur-bordure);
-
-  position: sticky;                /* reste visible au défilement */
-  top: 0;
   background-color: var(--couleur-fond);
-  z-index: 100;
 }
 
 .header__logo {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   font-family: var(--police-titres);
-  font-size: 1.25rem;
+  font-size: var(--taille-moyen);
   font-weight: 700;
   color: var(--couleur-texte);
   text-decoration: none;
 }
 
 .header__nav {
-  display: flex;          /* la nav est elle-même un conteneur flex */
-  gap: var(--espace-l);
+  display: flex;          /* le menu est lui aussi une rangée flex */
+  gap: var(--espace-m);
 }
 
 .header__nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;       /* assez haut pour un doigt */
   color: var(--couleur-texte-doux);
   text-decoration: none;
-  padding: var(--espace-s) 0;   /* agrandit la zone cliquable */
 }
 
 .header__nav a:hover {
@@ -129,7 +147,7 @@ img {
 }
 
 /* ============================================================
-   4. HERO  (section 6.3 : le centrage parfait)
+   4. HERO  (section 6.3 : tout centrer avec flexbox)
    ============================================================ */
 .hero {
   display: flex;
@@ -145,29 +163,29 @@ img {
 }
 
 .hero__titre {
-  font-size: 2rem;
-  max-width: 20ch;   /* on limite en nombre de caractères : plus lisible */
+  max-width: 20ch;   /* environ 20 caractères par ligne */
 }
 
 .hero__soustitre {
   color: var(--couleur-texte-doux);
-  max-width: 55ch;   /* au-delà de 75 caractères, l'oeil perd la ligne */
+  max-width: 55ch;   /* une ligne trop longue se lit mal */
 }
 
 .btn {
-  display: inline-flex;     /* flex, mais dans le fil du texte */
+  display: inline-flex;
   align-items: center;      /* le texte reste centré dans les 44 px */
+  justify-content: center;
   padding: var(--espace-s) var(--espace-l);
   border-radius: var(--rayon);
   text-decoration: none;
   font-weight: 600;
-  min-height: 44px;     /* cible tactile : jamais moins de 44 px */
+  min-height: 44px;
   transition: background-color 0.2s ease;
 }
 
 .btn--primaire {
   background-color: var(--couleur-primaire);
-  color: var(--couleur-fond);   /* blanc en clair, presque noir en sombre : le contraste tient */
+  color: var(--couleur-fond);   /* blanc en clair, presque noir en sombre */
 }
 
 .btn--primaire:hover {
@@ -190,14 +208,13 @@ img {
 
 .services__grille {
   display: grid;
-  /* Une seule ligne, et le responsive est réglé :
-     autant de colonnes que la place le permet, jamais moins de 280px */
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  /* Autant de colonnes que la place le permet, d'au moins 250px chacune */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: var(--espace-l);
 }
 
-/* La carte est elle-même un conteneur flex en colonne, pour pouvoir
-   pousser son lien tout en bas quels que soient les textes (section 6.3) */
+/* La carte est elle aussi en flex, en colonne : on peut alors
+   pousser son lien tout en bas (section 6.3) */
 .carte {
   display: flex;
   flex-direction: column;
@@ -214,14 +231,16 @@ img {
 }
 
 .carte__lien {
-  margin-top: auto;   /* la marge automatique absorbe l'espace restant
-                         et colle le lien en bas de la carte */
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: auto;   /* prend la place restante : le lien descend en bas */
   color: var(--couleur-primaire);
   font-weight: 600;
 }
 
 /* ============================================================
-   6. FAQ  (section 6.9 : l'accordéon natif)
+   6. FAQ  (section 6.9 : details et summary)
    ============================================================ */
 .faq {
   max-width: 700px;
@@ -243,22 +262,22 @@ img {
   align-items: center;
   gap: var(--espace-m);
 
-  padding: var(--espace-m) 0;
+  min-height: 44px;
+  padding: var(--espace-s) 0;
   font-weight: 600;
   cursor: pointer;
-  list-style: none;   /* masque le triangle par défaut */
+  list-style: none;   /* enlève le triangle du navigateur */
 }
 
 .faq__question::-webkit-details-marker {
   display: none;      /* même chose pour Safari */
 }
 
-/* On remplace le triangle par un indicateur maison : sans lui,
-   plus rien ne dit que le bloc est dépliable */
+/* À la place du triangle, un "+" qui montre que la question s'ouvre */
 .faq__question::after {
   content: "+";
-  content: "+" / ""; /* décoratif : le lecteur d'écran ne le lit pas */
-  font-size: 1.5rem;
+  content: "+" / "";  /* le même, que le lecteur d'écran ne lit pas */
+  font-size: var(--taille-grand);
   color: var(--couleur-primaire);
   transition: transform 0.2s ease;
 }
@@ -280,26 +299,46 @@ img {
   border-top: 1px solid var(--couleur-bordure);
   text-align: center;
   color: var(--couleur-texte-doux);
-  font-size: 0.9rem;
+  font-size: var(--taille-petit);
 }
 
 /* ============================================================
-   8. ADAPTATIONS GRANDS ÉCRANS  (section 5.3)
-   Mobile-first : tout ce qui précède vaut pour 375 px.
-   On n'ajoute ici que ce qui change au-delà. Une seule media query
-   suffit, parce que la grille et les flex font déjà le travail.
+   8. GRANDS ÉCRANS  (sections 5.3 et 6.5)
+   Tout ce qui est plus haut vaut pour un téléphone.
+   Ici, on écrit seulement ce qui change à partir de 768 px.
    ============================================================ */
 @media (min-width: 768px) {
+  /* Un clic dans le menu s'arrête 5.5rem plus haut :
+     le titre de la section ne passe pas sous le header */
+  html {
+    scroll-padding-top: 5.5rem;
+  }
+
+  .header {
+    position: sticky;     /* reste en haut quand on fait défiler */
+    top: 0;
+    z-index: 100;
+    padding: var(--espace-m) var(--espace-l);
+  }
+
+  .header__nav {
+    gap: var(--espace-l);
+  }
+
   .hero__titre {
-    font-size: 3rem;
+    font-size: var(--taille-geant);
   }
 }
 
-/* Mouvement réduit : on coupe les déplacements, on garde les couleurs
-   (section 6.8) */
+/* Mouvement réduit (section 6.8) : pour les personnes qui ont demandé moins
+   d'animations. Les changements restent, sans bouger. ::before et ::after
+   sont dans la liste à cause du "+" de la FAQ, qui tourne. */
 @media (prefers-reduced-motion: reduce) {
-  * {
+  *,
+  *::before,
+  *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
   }
 }

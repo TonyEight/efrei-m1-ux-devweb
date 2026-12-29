@@ -1,24 +1,33 @@
 /* ============================================================
-   DESIGN TOKENS
-   Toutes vos décisions de design vivent ici, et nulle part ailleurs.
-   Règle d'or : aucune couleur, taille ou espacement "en dur" plus bas
-   dans le fichier - uniquement des var(--...).
+   VARIABLES (on dit aussi "design tokens")
+   Vos couleurs, vos polices, vos tailles et vos espacements sont ici.
+   Plus bas dans le fichier, on les appelle avec var(--...).
    ============================================================ */
 :root {
-  /* Couleurs - TODO : remplacez par votre palette */
+  color-scheme: light dark;   /* la page existe en clair et en sombre */
+
+  /* Couleurs - TODO : remplacez-les par les vôtres */
   --couleur-fond:        #ffffff;
   --couleur-surface:     #f5f6f8;   /* fond des cartes */
   --couleur-texte:       #1a1d21;
   --couleur-texte-doux:  #5c6470;
-  --couleur-primaire:    #0055cc;   /* boutons, liens, accents */
+  --couleur-primaire:    #0055cc;   /* boutons et liens */
   --couleur-primaire-hover: #0044a3;
   --couleur-bordure:     #e2e6ea;
 
-  /* Typographie - TODO : 2 familles Google Fonts maximum */
+  /* Polices - TODO : deux au plus, voir la recette 11 du kit */
   --police-titres: Georgia, serif;
   --police-texte:  system-ui, sans-serif;
 
-  /* Échelle d'espacement - gardez-la, elle suffit à 95 % des cas */
+  /* Tailles de texte : 1rem vaut 16 px si la personne n'a rien réglé */
+  --taille-petit:      0.9rem;
+  --taille-texte:      1rem;
+  --taille-moyen:      1.25rem;
+  --taille-grand:      1.5rem;
+  --taille-tres-grand: 2rem;
+  --taille-geant:      3rem;
+
+  /* Espacements : ces cinq valeurs suffisent pour toute la page */
   --espace-xs: 4px;
   --espace-s:  8px;
   --espace-m:  16px;
@@ -30,8 +39,8 @@
   --largeur-contenu: 1100px;
 }
 
-/* Mode sombre : on ne redéfinit QUE les tokens de couleur.
-   Si votre page casse ici, c'est qu'une couleur est en dur quelque part. */
+/* Mode sombre : on change seulement les couleurs.
+   Si un bloc reste clair, sa couleur est écrite en dur plus bas. */
 @media (prefers-color-scheme: dark) {
   :root {
     --couleur-fond:        #101418;
@@ -57,6 +66,7 @@
 
 body {
   font-family: var(--police-texte);
+  font-size: var(--taille-texte);
   color: var(--couleur-texte);
   background-color: var(--couleur-fond);
   line-height: 1.6;
@@ -67,7 +77,11 @@ h1, h2, h3 {
   line-height: 1.2;
 }
 
-/* Sans cette ligne, les liens restent bleu foncé sur fond noir en mode sombre */
+h1 { font-size: var(--taille-tres-grand); }
+h2 { font-size: var(--taille-grand); }
+h3 { font-size: var(--taille-moyen); }
+
+/* Sans cette règle, les liens prennent le bleu du navigateur */
 a {
   color: var(--couleur-primaire);
 }
@@ -77,19 +91,21 @@ img {
   height: auto;
 }
 
-/* Focus visible : ne le supprimez JAMAIS, personnalisez-le */
+/* Le contour qui montre où on est quand on navigue au clavier.
+   Changez sa couleur si vous voulez, mais gardez-le visible. */
 :focus-visible {
   outline: 3px solid var(--couleur-primaire);
   outline-offset: 2px;
 }
 
-/* Lien d'évitement : hors de l'écran, il apparaît quand il reçoit le focus */
+/* Lien d'évitement : caché au-dessus de l'écran, il apparaît
+   au premier appui sur Tab et permet de sauter le menu */
 .evitement {
   position: absolute;
   top: -100px;
   left: var(--espace-m);
-  z-index: 200;                     /* au-dessus du header collant */
-  padding: var(--espace-s) var(--espace-m);
+  z-index: 200;
+  padding: var(--espace-m);
   background-color: var(--couleur-primaire);
   color: var(--couleur-fond);
 }
@@ -100,16 +116,16 @@ img {
 
 /* ============================================================
    COMPOSANTS
-   TODO : à vous de jouer. Rappels :
-   - mobile-first : les styles de base sont pour 375 px,
-     les media queries (min-width) adaptent pour les grands écrans
-   - layout : flexbox pour les rangées (header...),
-     grid pour les grilles de cartes
-   - chaque composant documenté dans styleguide.html
+   Ce que vous écrivez ici vaut d'abord pour un téléphone de 375 px.
+   Les changements pour grand écran vont en bas du fichier.
+   Chaque TODO a sa recette dans le kit.
    ============================================================ */
 
 .btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;   /* assez haut pour un doigt */
   padding: var(--espace-s) var(--espace-l);
   border-radius: var(--rayon);
   text-decoration: none;
@@ -125,25 +141,37 @@ img {
   background-color: var(--couleur-primaire-hover);
 }
 
-/* TODO : état disabled du bouton (pour le styleguide) */
+/* TODO : .header en flexbox, logo à gauche et menu à droite (recette 1) */
 
-/* TODO : .header en flexbox (logo à gauche, nav à droite) */
+/* TODO : .hero (recette 2) */
 
-/* TODO : .hero */
+/* TODO : .features__grille en grid (recette 3) */
 
-/* TODO : .features__grille en grid
-   Astuce : grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-   donne une grille responsive sans aucune media query */
+/* TODO : .carte (recette 4) */
 
-/* TODO : .carte */
+/* TODO : .preuve, vos témoignages ou vos chiffres (recette 5) */
 
-/* TODO : .faq__item avec details/summary */
+/* TODO : .faq__item et .faq__question (recette 6) */
 
-/* TODO : .footer */
+/* TODO : .footer (recette 8) */
 
 /* ============================================================
-   MEDIA QUERIES - adaptations pour tablette et desktop
+   GRANDS ÉCRANS : ce qui change à partir de 768 px de large
    ============================================================ */
 @media (min-width: 768px) {
-  /* TODO */
+  /* TODO : recette 10 */
+}
+
+/* ============================================================
+   MOUVEMENT RÉDUIT : pour les personnes qui ont demandé moins
+   d'animations dans les réglages de leur appareil
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
 }

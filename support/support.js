@@ -1,4 +1,4 @@
-/* Le confort de lecture : menu, thème, recherche, copie, couleurs du code.
+/* Le confort de lecture : menu, thème, recherche, reprise de lecture, copie, couleurs du code.
    Sans ce fichier, tout le contenu reste lisible. */
 (() => {
   const doc = document.documentElement;
@@ -29,14 +29,24 @@
     if (e.key === 'Escape' && nav.classList.contains('est-ouvert')) { basculer(false); menu.focus(); }
   });
 
-  const liens = new Map($$('a', nav).map(a => [decodeURIComponent(a.hash.slice(1)), a]));
+  const liens = new Map($$('a[href^="#"]', nav).map(a => [decodeURIComponent(a.hash.slice(1)), a]));
   const titres = $$('main > h2, main > h3').filter(t => liens.has(t.id));
+  const memoire = { lire(c) { try { return localStorage.getItem(c); } catch { return null; } },
+                    ecrire(c, v) { try { localStorage.setItem(c, v); } catch { /* navigation privée */ } } };
+
+  /* Reprendre là où on s'était arrêté : l'endroit reste dans ce navigateur, rien n'est envoyé */
+  const repris = titres.find(t => t.id === memoire.lire('lecture'));
+  if (repris && !location.hash && titres.indexOf(repris) > 1) {
+    $('.ouverture').after(el('p', { className: 'reprendre' }, el('a', { href: '#' + repris.id, textContent: 'Reprendre à "' + repris.textContent.trim() + '"' })));
+  }
+
   let actif;
   const situer = () => {
     let t = titres[0];
     for (const x of titres) { if (x.getBoundingClientRect().top > 140) break; t = x; }
     if (t === actif) return;
     actif = t;
+    if (scrollY > 400) memoire.ecrire('lecture', t.id);
     $$('[aria-current]', nav).forEach(a => a.removeAttribute('aria-current'));
     $$('.est-actif', nav).forEach(l => l.classList.remove('est-actif'));
     const a = liens.get(t.id);
@@ -56,21 +66,20 @@
   situer();
 
   /* Thème : suit le système, sauf choix explicite */
-  const memoire = { lire() { try { return localStorage.theme; } catch { return null; } },
-                    ecrire(v) { try { localStorage.theme = v; } catch { /* navigation privée */ } } };
   const sombre = () => doc.dataset.theme ? doc.dataset.theme === 'sombre' : matchMedia('(prefers-color-scheme: dark)').matches;
-  if (memoire.lire()) doc.dataset.theme = memoire.lire();
+  if (memoire.lire('theme')) doc.dataset.theme = memoire.lire('theme');
   const theme = el('button', { type: 'button', className: 'bouton' });
   const nommer = () => { theme.textContent = sombre() ? 'Thème clair' : 'Thème sombre'; };
-  theme.addEventListener('click', () => { doc.dataset.theme = sombre() ? 'clair' : 'sombre'; memoire.ecrire(doc.dataset.theme); nommer(); });
+  theme.addEventListener('click', () => { doc.dataset.theme = sombre() ? 'clair' : 'sombre'; memoire.ecrire('theme', doc.dataset.theme); nommer(); });
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', nommer);
   nommer();
 
-  /* Recherche : dans les titres, puis dans le texte des sections */
+  /* Recherche mot par mot : d'abord dans les titres, sous-titres compris, puis dans le texte */
   const plat = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  const sections = () => titres.map(t => {
+  const reperes = $$('main > h2[id], main > h3[id], main h4[id]');
+  const sections = () => reperes.map(t => {
     let texte = '';
-    for (let n = t.nextElementSibling; n && !titres.includes(n); n = n.nextElementSibling) if (!n.matches('.dessin')) texte += ' ' + n.textContent;
+    for (let n = t.nextElementSibling; n && !reperes.includes(n); n = n.nextElementSibling) if (!n.matches('.dessin, .capture')) texte += ' ' + n.textContent;
     texte = texte.replace(/\s+/g, ' ');
     return { id: t.id, titre: t.textContent, texte, cle: plat(texte), cleTitre: plat(t.textContent) };
   });
@@ -93,11 +102,14 @@
     const q = plat(champ.value.trim());
     liste.replaceChildren();
     if (q.length < 2) { etat.textContent = 'Tapez au moins deux lettres.'; return; }
-    const r = index.filter(s => s.cleTitre.includes(q) || s.cle.includes(q))
-      .sort((a, b) => b.cleTitre.includes(q) - a.cleTitre.includes(q));
+    let mots = q.split(' ').filter(m => m.length > 1 && !['de', 'du', 'des', 'le', 'la', 'les', 'un', 'une', 'en', 'et'].includes(m));
+    if (!mots.length) mots = [q];
+    const dansLeTitre = s => mots.filter(m => s.cleTitre.includes(m)).length;
+    const r = index.filter(s => mots.every(m => s.cleTitre.includes(m) || s.cle.includes(m)))
+      .sort((a, b) => dansLeTitre(b) - dansLeTitre(a));
     etat.textContent = r.length ? `${r.length} section${r.length > 1 ? 's' : ''} trouvée${r.length > 1 ? 's' : ''}` : 'Aucune section trouvée. Essayez un mot plus court.';
     for (const s of r.slice(0, 15)) {
-      const p = Math.max(0, s.cle.indexOf(q));
+      const p = Math.max(0, s.cle.indexOf(s.cle.includes(q) ? q : mots.find(m => s.cle.includes(m)) || q));
       liste.append(el('li', {}, el('a', { href: '#' + s.id }, s.titre + ' : ', el('span', { textContent: '...' + s.texte.slice(Math.max(0, p - 40), p + 80) + '...' }))));
     }
   });
@@ -138,8 +150,15 @@
     });
   }
 
+  /* Les captures animées : rien n'est téléchargé avant qu'on ouvre le bloc */
+  $$('.capture').forEach(d => d.addEventListener('toggle', () => {
+    const film = $('video', d);
+    if (!d.open) film.pause();
+    else if (!matchMedia('(prefers-reduced-motion: reduce)').matches) film.play().catch(() => { /* le bouton lecture reste là */ });
+  }));
+
   /* À l'impression, toutes les réponses s'ouvrent */
   let fermes = [];
-  addEventListener('beforeprint', () => { fermes = $$('main details:not([open])'); fermes.forEach(d => { d.open = true; }); });
+  addEventListener('beforeprint', () => { fermes = $$('main details:not([open], .capture)'); fermes.forEach(d => { d.open = true; }); });
   addEventListener('afterprint', () => fermes.forEach(d => { d.open = false; }));
 })();

@@ -3,21 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Styleguide - TODO : nom de votre produit</title>
+  <title>Styleguide - TODO : nom de votre service</title>
   <link rel="stylesheet" href="styles.css">
   <style>
-    /* Styles propres au styleguide (pas à copier dans la landing) */
-    .sg-section { padding: 32px; border-bottom: 1px solid var(--couleur-bordure); }
-    .sg-rangee { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+    /* Ces règles servent seulement à cette page, ne les copiez pas dans styles.css */
+    .sg-section { padding: var(--espace-l) var(--espace-m); border-bottom: 1px solid var(--couleur-bordure); }
+    .sg-section h2 { margin-bottom: var(--espace-m); }
+    .sg-rangee { display: flex; flex-wrap: wrap; gap: var(--espace-m); align-items: center; }
     .sg-pastille { width: 80px; height: 80px; border-radius: var(--rayon); border: 1px solid var(--couleur-bordure); }
-    .sg-etiquette { font-size: 0.8rem; color: var(--couleur-texte-doux); }
+    .sg-etiquette { font-size: var(--taille-petit); color: var(--couleur-texte-doux); }
+
+    /* Le bouton tel qu'il est au survol, visible sans passer la souris dessus */
+    .sg-survol { background-color: var(--couleur-primaire-hover); }
   </style>
 </head>
 <body>
 
   <header class="sg-section">
-    <h1>Design system - TODO : nom du produit</h1>
-    <p>Les tokens et composants de notre landing page. Binôme : TODO prénoms.</p>
+    <h1>Styleguide - TODO : nom du service</h1>
+    <p>Les couleurs, les polices et les composants de notre page. Binôme : TODO prénoms.</p>
   </header>
 
   <main>
@@ -29,28 +33,26 @@
           <div class="sg-pastille" style="background-color: var(--couleur-primaire)"></div>
           <figcaption class="sg-etiquette">--couleur-primaire</figcaption>
         </figure>
-        <!-- TODO : une pastille par token de couleur -->
+        <!-- TODO : une pastille par variable de couleur -->
       </div>
     </section>
 
     <section class="sg-section">
-      <h2>Typographies</h2>
-      <!-- TODO : montrez vos deux familles, les niveaux de titres, le texte courant -->
+      <h2>Polices</h2>
+      <!-- TODO : un exemple de chaque police, de chaque niveau de titre et du texte courant -->
     </section>
 
     <section class="sg-section">
-      <h2>Boutons</h2>
+      <h2>Bouton</h2>
       <div class="sg-rangee">
-        <a class="btn btn--primaire" href="#">Default</a>
-        <!-- TODO : montrez aussi les états hover (capture ou pseudo-classe forcée
-             dans les DevTools), focus (Tab), et disabled -->
+        <a class="btn btn--primaire" href="#">Au repos</a>
+        <a class="btn btn--primaire sg-survol" href="#">Au survol</a>
+        <!-- Pour aller plus loin : les états focus et désactivé (recette 7 du kit) -->
       </div>
     </section>
 
-    <section class="sg-section">
-      <h2>Cartes</h2>
-      <!-- TODO : votre composant carte, seul, hors contexte -->
-    </section>
+    <!-- Pour aller plus loin : une section "Carte" avec votre carte seule,
+         et une section "Espacements" -->
 
   </main>
 

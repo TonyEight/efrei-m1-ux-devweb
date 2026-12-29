@@ -9,10 +9,10 @@
 </head>
 <body>
 
-  <!-- Lien d'évitement : premier élément atteint avec Tab, il saute l'en-tête -->
+  <!-- Lien d'évitement : au premier appui sur Tab, il permet de sauter le menu -->
   <a class="evitement" href="#contenu">Aller au contenu</a>
 
-  <!-- HEADER : conteneur flex, logo d'un côté, navigation de l'autre -->
+  <!-- HEADER : une rangée flex, le logo d'un côté et le menu de l'autre -->
   <header class="header">
     <a class="header__logo" href="#hero">Billet Doux</a>
     <nav class="header__nav" aria-label="Navigation principale">
@@ -23,7 +23,7 @@
 
   <main id="contenu">
 
-    <!-- HERO : centrage parfait en flexbox, un seul h1 dans toute la page -->
+    <!-- HERO : tout est centré avec flexbox. C'est le seul h1 de la page -->
     <section class="hero" id="hero">
       <h1 class="hero__titre">Le concert est complet. Pas pour vous.</h1>
       <p class="hero__soustitre">
@@ -33,7 +33,7 @@
       <a class="btn btn--primaire" href="#services">Voir comment ça marche</a>
     </section>
 
-    <!-- SERVICES : grille de cartes, responsive sans media query -->
+    <!-- SERVICES : une grille de cartes qui s'adapte à la largeur -->
     <section class="services" id="services">
       <h2>Trois façons d'en profiter</h2>
       <div class="services__grille">
@@ -68,7 +68,7 @@
       </div>
     </section>
 
-    <!-- FAQ : accordéon natif, zéro JavaScript -->
+    <!-- FAQ : details et summary, sans JavaScript -->
     <section class="faq" id="faq">
       <h2>Questions fréquentes</h2>
 

@@ -1,15 +1,15 @@
 # Conformité du support - 2026-2027
 
-Une page qui enseigne l'accessibilité et l'écoconception doit montrer ses preuves. Ce document passe les supports du cours au crible des deux référentiels français, critère par critère, le 25 décembre 2026.
+Le cours apprend à faire des pages accessibles et légères. Nous avons donc vérifié les siennes avec les deux référentiels français, critère par critère, le 25 décembre 2026. Les points touchés par la révision du 29 décembre 2026 ont été revérifiés ce jour-là.
 
-Vous êtes étudiant ? Lisez surtout la partie 2 : ce sont de vrais défauts, trouvés dans votre propre support, et la plupart étaient invisibles pour un robot.
+Vous êtes étudiant ? Lisez surtout la partie 2. Elle liste les défauts trouvés dans ce support, et les outils automatiques en avaient manqué la plupart.
 
 ## 1. Le résultat
 
 | Référentiel | Conforme | Sans objet | Non validé |
 |---|---|---|---|
-| RGAA 4.1.2, 106 critères | 59 | 47 | 0 |
-| RGESN 2024, 78 critères | 36 | 35 | 7 |
+| RGAA 4.1.2, 106 critères | 65 | 41 | 0 |
+| RGESN 2024, 78 critères | 39 | 32 | 7 |
 
 Pour le RGAA, tous les critères applicables sont respectés dans cette auto-évaluation. Pour le RGESN, tout ce qui dépend de la page est validé. Les sept critères non validés concernent les centres de données de l'hébergeur, GitHub Pages, qui ne publie pas les preuves demandées.
 
@@ -24,7 +24,7 @@ Pour le RGAA, tous les critères applicables sont respectés dans cette auto-év
 
 ## 2. Ce que l'audit a trouvé, et corrigé
 
-Avant cet audit, le robot ne signalait qu'un défaut, volontaire. Le contrôle humain et le lecteur d'écran en ont trouvé beaucoup d'autres.
+Avant cet audit, l'outil automatique ne signalait qu'un défaut, laissé exprès pour un exercice. Les essais au clavier, au zoom et au lecteur d'écran ont trouvé les autres.
 
 | Le défaut | La personne gênée | Ce qui l'a révélé |
 |---|---|---|
@@ -38,7 +38,16 @@ Avant cet audit, le robot ne signalait qu'un défaut, volontaire. Le contrôle h
 | Avec le moteur de Safari, Échap ne fermait pas la recherche | une personne au clavier, sur Mac ou iPhone | le même parcours rejoué dans trois navigateurs |
 | Après "Copier", le bouton changeait sans prévenir | une personne au lecteur d'écran | la relecture du critère 7.5 |
 
-Trois de ces défauts étaient dans des fichiers que vous alliez copier. Un modèle imparfait se multiplie par le nombre de binômes.
+Trois de ces défauts étaient dans des fichiers que vous alliez copier : chaque binôme les aurait repris dans sa page.
+
+La relecture du 29 décembre 2026 en a trouvé quatre de plus :
+
+| Le défaut | La personne gênée | Ce qui l'a montré |
+|---|---|---|
+| Dans la page d'exemple et les fichiers de départ, le menu collant cachait le titre après un clic dans le menu | toute personne qui clique dans le menu | un clic sur chaque lien, titre mesuré |
+| Des liens de menu et de carte faisaient moins de 44 px de haut | une personne qui touche l'écran avec le pouce, ou qui tremble | la mesure de chaque lien |
+| Avec l'option "moins de mouvement", le "+" de la FAQ tournait encore | une personne que les animations rendent malade | la lecture du CSS : la règle oubliait `::before` et `::after` |
+| Sur téléphone, 74 extraits de code sur 80 étaient coupés sur le côté | toute personne qui relit le cours sur son téléphone | un affichage à 390 px |
 
 ## 3. Comment on a testé
 
@@ -50,7 +59,7 @@ Trois de ces défauts étaient dans des fichiers que vous alliez copier. Un mod�
 | Petit écran, zoom, espacement du texte | Chrome | aucun débordement, aucun texte coupé |
 | Sans CSS, puis sans JavaScript | Chrome | aucun texte perdu |
 | Validité du code | validateur Nu du W3C | 0 erreur HTML |
-| Robot | axe, en clair et en sombre | 0 erreur |
+| Outil automatique | axe, en clair et en sombre | 0 erreur |
 | Autres navigateurs | Firefox 153 et WebKit 2.52, le moteur de Safari | les 4 pages sans débordement ni erreur axe ; menu, recherche, thème, réponses et contraste à la demande fonctionnent |
 | Vieux téléphone | réseau à 400 kbit/s, processeur ralenti 6 fois | affichage en 1,6 s, page complète en moins de 3 s |
 
@@ -91,7 +100,7 @@ Le support est publié avec GitHub Pages, à l'adresse https://tonyeight.github.
 | 8.6 Lieu des serveurs | réseau mondial, sans pays garanti | un pays où l'électricité émet moins de 100 g de CO2 par kWh |
 | 8.7 Chaleur des serveurs | rien de trouvé | une récupération de chaleur, ou un PUE inférieur à 1,3 |
 
-**Pourquoi garder GitHub Pages malgré tout ?** C'est gratuit, le code y est déjà, et chaque binôme peut y publier sa page. Le poids du support est d'environ 160 Ko compressés à la première visite. Un hébergeur qui publie ces sept réponses serait un meilleur choix écologique : c'est un compromis, et on l'assume par écrit.
+**Pourquoi garder GitHub Pages malgré tout ?** C'est gratuit, le code y est déjà, et chaque binôme peut y publier sa page. Le poids du support est d'environ 150 Ko compressés à la première visite. Un hébergeur qui publie ces sept réponses serait un meilleur choix écologique : c'est un compromis, et on l'assume par écrit.
 
 **Et vos données ?** Le support ne collecte rien et ne dépose aucun traceur. GitHub enregistre l'adresse IP des visiteurs pour sa sécurité. Pour l'éviter, téléchargez le dépôt et lisez le support sans connexion.
 
@@ -131,19 +140,19 @@ Le support est publié avec GitHub Pages, à l'adresse https://tonyeight.github.
 
 | Critère | Question | État | Constat |
 |---|---|---|---|
-| 4.1 | Chaque média temporel pré-enregistré a-t-il, si nécessaire, une transcription textuelle ou une audiodescription (hors cas particuliers) ? | Sans objet | Ni son, ni vidéo |
-| 4.2 | Pour chaque média temporel pré-enregistré ayant une transcription textuelle ou une audiodescription synchronisée, celles-ci sont-elles pertinentes (hors cas particuliers) ? | Sans objet | Ni son, ni vidéo |
-| 4.3 | Chaque média temporel synchronisé pré-enregistré a-t-il, si nécessaire, des sous-titres synchronisés (hors cas particuliers) ? | Sans objet | Ni son, ni vidéo |
-| 4.4 | Pour chaque média temporel synchronisé pré-enregistré ayant des sous-titres synchronisés, ces sous-titres sont-ils pertinents ? | Sans objet | Ni son, ni vidéo |
-| 4.5 | Chaque média temporel pré-enregistré a-t-il, si nécessaire, une audiodescription synchronisée (hors cas particuliers) ? | Sans objet | Ni son, ni vidéo |
-| 4.6 | Pour chaque média temporel pré-enregistré ayant une audiodescription synchronisée, celle-ci est-elle pertinente ? | Sans objet | Ni son, ni vidéo |
-| 4.7 | Chaque média temporel est-il clairement identifiable (hors cas particuliers) ? | Sans objet | Ni son, ni vidéo |
-| 4.8 | Chaque média non temporel a-t-il, si nécessaire, une alternative (hors cas particuliers) ? | Sans objet | Ni son, ni vidéo |
-| 4.9 | Pour chaque média non temporel ayant une alternative, cette alternative est-elle pertinente ? | Sans objet | Ni son, ni vidéo |
-| 4.10 | Chaque son déclenché automatiquement est-il contrôlable par l'utilisateur ? | Sans objet | Ni son, ni vidéo |
-| 4.11 | La consultation de chaque média temporel est-elle, si nécessaire, contrôlable par le clavier et tout dispositif de pointage ? | Sans objet | Ni son, ni vidéo |
-| 4.12 | La consultation de chaque média non temporel est-elle contrôlable par le clavier et tout dispositif de pointage ? | Sans objet | Ni son, ni vidéo |
-| 4.13 | Chaque média temporel et non temporel est-il compatible avec les technologies d'assistance (hors cas particuliers) ? | Sans objet | Ni son, ni vidéo |
+| 4.1 | Chaque média temporel pré-enregistré a-t-il, si nécessaire, une transcription textuelle ou une audiodescription (hors cas particuliers) ? | Conforme | Trois captures animées sans son. Le texte affiché sous chacune raconte tout ce qu'on y voit |
+| 4.2 | Pour chaque média temporel pré-enregistré ayant une transcription textuelle ou une audiodescription synchronisée, celles-ci sont-elles pertinentes (hors cas particuliers) ? | Conforme | Le texte suit la capture étape par étape |
+| 4.3 | Chaque média temporel synchronisé pré-enregistré a-t-il, si nécessaire, des sous-titres synchronisés (hors cas particuliers) ? | Sans objet | Captures sans son |
+| 4.4 | Pour chaque média temporel synchronisé pré-enregistré ayant des sous-titres synchronisés, ces sous-titres sont-ils pertinents ? | Sans objet | Captures sans son |
+| 4.5 | Chaque média temporel pré-enregistré a-t-il, si nécessaire, une audiodescription synchronisée (hors cas particuliers) ? | Sans objet | Le texte affiché suffit |
+| 4.6 | Pour chaque média temporel pré-enregistré ayant une audiodescription synchronisée, celle-ci est-elle pertinente ? | Sans objet | Le texte affiché suffit |
+| 4.7 | Chaque média temporel est-il clairement identifiable (hors cas particuliers) ? | Conforme | Le titre du bloc commence par "Voir l'animation" et dit de quoi elle parle |
+| 4.8 | Chaque média non temporel a-t-il, si nécessaire, une alternative (hors cas particuliers) ? | Sans objet | Aucun média de ce type |
+| 4.9 | Pour chaque média non temporel ayant une alternative, cette alternative est-elle pertinente ? | Sans objet | Aucun média de ce type |
+| 4.10 | Chaque son déclenché automatiquement est-il contrôlable par l'utilisateur ? | Sans objet | Captures sans son |
+| 4.11 | La consultation de chaque média temporel est-elle, si nécessaire, contrôlable par le clavier et tout dispositif de pointage ? | Conforme | Commandes de lecture du navigateur, accessibles au clavier |
+| 4.12 | La consultation de chaque média non temporel est-elle contrôlable par le clavier et tout dispositif de pointage ? | Sans objet | Aucun média de ce type |
+| 4.13 | Chaque média temporel et non temporel est-il compatible avec les technologies d'assistance (hors cas particuliers) ? | Conforme | Balise `video` avec un nom, et le texte juste dessous |
 
 ### 5. Tableaux
 
@@ -263,7 +272,7 @@ Le support est publié avec GitHub Pages, à l'adresse https://tonyeight.github.
 | 13.5 | Dans chaque page web, chaque contenu cryptique (art ASCII, émoticône, syntaxe cryptique) a-t-il une alternative ? | Sans objet | Aucun dessin en caractères ni émoticône |
 | 13.6 | Dans chaque page web, pour chaque contenu cryptique (art ASCII, émoticône, syntaxe cryptique) ayant une alternative, cette alternative est-elle pertinente ? | Sans objet | Même raison |
 | 13.7 | Dans chaque page web, les changements brusques de luminosité ou les effets de flash sont-ils correctement utilisés ? | Sans objet | Aucun flash |
-| 13.8 | Dans chaque page web, chaque contenu en mouvement ou clignotant est-il contrôlable par l'utilisateur ? | Sans objet | La seule animation suit le défilement |
+| 13.8 | Dans chaque page web, chaque contenu en mouvement ou clignotant est-il contrôlable par l'utilisateur ? | Conforme | Les captures animées se lancent quand on ouvre leur bloc, et s'arrêtent avec le bouton pause ou en refermant le bloc |
 | 13.9 | Dans chaque page web, le contenu proposé est-il consultable quelle que soit l'orientation de l'écran (portrait ou paysage) (hors cas particuliers) ? | Conforme | Portrait et paysage testés |
 | 13.10 | Dans chaque page web, les fonctionnalités utilisables ou disponibles au moyen d'un geste complexe peuvent-elles être également disponibles au moyen d'un geste simple (hors cas particuliers) ? | Sans objet | Aucun geste complexe |
 | 13.11 | Dans chaque page web, les actions déclenchées au moyen d'un dispositif de pointage sur un point unique de l'écran peuvent-elles faire l'objet d'une annulation (hors cas particuliers) ? | Conforme | Les actions partent au relâchement du clic |
@@ -317,13 +326,13 @@ Le support est publié avec GitHub Pages, à l'adresse https://tonyeight.github.
 
 | Critère | Question | État | Constat |
 |---|---|---|---|
-| 4.1 | Le service numérique comporte-t-il uniquement des animations, vidéos et sons dont la lecture automatique est désactivée ? | Conforme | Aucun son, aucune vidéo, aucune animation automatique |
+| 4.1 | Le service numérique comporte-t-il uniquement des animations, vidéos et sons dont la lecture automatique est désactivée ? | Conforme | Rien ne se lance à l'ouverture de la page. Une capture démarre quand la personne ouvre son bloc, sauf si elle a demandé moins de mouvement |
 | 4.2 | Le service numérique affiche-t-il uniquement des contenus sans défilement infini ? | Conforme | Sommaire et fin de page |
 | 4.3 | Le service numérique optimise-t-il le parcours de navigation pour chaque fonctionnalité principale ? | Conforme | Sommaire, recherche et parcours par situation en tête de page |
 | 4.4 | Le service numérique permet-il à l'utilisateur de décider de l'activation d'un service tiers ? | Sans objet | Aucun service tiers |
 | 4.5 | Le service numérique utilise-t-il majoritairement des composants fonctionnels natifs du système d'exploitation, du navigateur ou du langage utilisé ? | Conforme | details, dialog, input : composants du navigateur |
-| 4.6 | Le service numérique utilise-t-il uniquement du contenu vidéo, audio et animé porteur d'informations ? | Sans objet | Ni vidéo, ni audio |
-| 4.7 | Le service numérique opte-t-il pour les choix les plus sobres entre le texte, l'image, l'audio ou la vidéo, selon les besoins utilisateurs ? | Conforme | Du texte, trois schémas |
+| 4.6 | Le service numérique utilise-t-il uniquement du contenu vidéo, audio et animé porteur d'informations ? | Conforme | Trois captures, une par geste difficile à décrire : inspecter, tester en petit écran, enregistrer et voir le résultat |
+| 4.7 | Le service numérique opte-t-il pour les choix les plus sobres entre le texte, l'image, l'audio ou la vidéo, selon les besoins utilisateurs ? | Conforme | Du texte d'abord, trois schémas, et trois courtes captures facultatives |
 | 4.8 | Le service numérique limite-t-il le nombre des polices de caractères téléchargées ? | Conforme | Deux polices, 44 Ko en tout, réduites aux caractères du français et hébergées avec la page |
 | 4.9 | Le service numérique limite-t-il les requêtes serveur lors de la saisie utilisateur ? | Conforme | La recherche se fait dans la page, sans requête |
 | 4.10 | Le service numérique informe-t-il l'utilisateur du format de saisie attendu, en évitant les requêtes serveur inutiles pour la soumission d'un formulaire ? | Sans objet | Aucun formulaire envoyé |
@@ -339,9 +348,9 @@ Le support est publié avec GitHub Pages, à l'adresse https://tonyeight.github.
 |---|---|---|---|
 | 5.1 | Le service numérique utilise-t-il un format de fichier adapté au contenu et au contexte de visualisation de chaque image ? | Conforme | SVG uniquement : le logo, 11 dessins et 3 schémas |
 | 5.2 | Le service numérique propose-t-il des images dont le niveau de compression est adapté au contenu et au contexte de visualisation ? | Sans objet | Aucune photo |
-| 5.3 | Le service numérique utilise-t-il, pour chaque vidéo, une définition adaptée au contenu et au contexte de visualisation ? | Sans objet | Ni vidéo, ni audio |
-| 5.4 | Le service numérique propose-t-il des vidéos dont le mode de compression est efficace et adapté au contenu et au contexte de visualisation ? | Sans objet | Ni vidéo, ni audio |
-| 5.5 | Le service numérique propose-t-il un mode "écoute seule" pour ses vidéos ? | Sans objet | Ni vidéo, ni audio |
+| 5.3 | Le service numérique utilise-t-il, pour chaque vidéo, une définition adaptée au contenu et au contexte de visualisation ? | Conforme | 1024 px de large, pour une colonne de 704 px : le code reste lisible |
+| 5.4 | Le service numérique propose-t-il des vidéos dont le mode de compression est efficace et adapté au contenu et au contexte de visualisation ? | Conforme | H.264 à 12 images par seconde, de 33 à 145 Ko par capture |
+| 5.5 | Le service numérique propose-t-il un mode "écoute seule" pour ses vidéos ? | Sans objet | Captures sans son |
 | 5.6 | Le service numérique propose-t-il des contenus audios dont le mode de compression est adapté au contenu et au contexte d'écoute ? | Sans objet | Ni vidéo, ni audio |
 | 5.7 | Le service numérique utilise-t-il un format de fichier adapté au contenu et au contexte d'utilisation pour chaque document ? | Conforme | HTML pour lire, PDF pour imprimer |
 | 5.8 | Le service numérique a-t-il une stratégie d'archivage et de suppression, automatique ou manuelle, des contenus obsolètes ou périmés ? | Conforme | Les anciens fichiers sont dans l'archive |
@@ -350,7 +359,7 @@ Le support est publié avec GitHub Pages, à l'adresse https://tonyeight.github.
 
 | Critère | Question | État | Constat |
 |---|---|---|---|
-| 6.1 | Le service numérique s'astreint-il à un poids maximum et une limite de requête par écran ? | Conforme | 6 fichiers, 420 Ko, environ 160 Ko une fois compressés |
+| 6.1 | Le service numérique s'astreint-il à un poids maximum et une limite de requête par écran ? | Conforme | 6 fichiers, 415 Ko, environ 150 Ko une fois compressés |
 | 6.2 | Le service numérique utilise-t-il des mécanismes de mise en cache pour la totalité des contenus transférés dont il a le contrôle ? | Conforme | Dix minutes de cache, puis vérification : 0 octet si rien n'a changé |
 | 6.3 | Le service numérique a-t-il mis en place des techniques de compression pour les ressources transférées dont il a le contrôle ? | Conforme | gzip mesuré sur le site en ligne |
 | 6.4 | Le service numérique affiche-t-il majoritairement des images dont les dimensions d'origine correspondent aux dimensions du contexte d'affichage ? | Sans objet | Aucune photo |

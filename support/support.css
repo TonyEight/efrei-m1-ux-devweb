@@ -214,6 +214,9 @@ code { font-variant-ligatures: none; }
 .sommaire a { display: block; padding: 7px var(--e3) 7px 21px; border-left: 3px solid transparent; color: var(--texte); text-decoration: none; }
 .sommaire > ul > li > a { font-weight: 600; }
 .sommaire ul ul a { padding-left: 37px; color: var(--texte-doux); }
+.sommaire .mes-documents { margin-bottom: var(--e3); padding-bottom: var(--e2); border-bottom: 1px solid var(--trait); }
+.sommaire .mes-documents ul { margin: 0; }
+.sommaire .mes-documents .sommaire__titre { color: var(--titre); }
 .sommaire a:hover { color: var(--titre); background: var(--accent-fond); text-decoration: underline; }
 .sommaire a:focus-visible { outline-offset: -3px; }
 .sommaire ul a[aria-current] { color: var(--titre); background: var(--accent-fond); border-left-color: var(--titre); font-weight: 700; }
@@ -227,7 +230,7 @@ code { font-variant-ligatures: none; }
   overflow-y: auto;
 }
 .js .sommaire ul ul { display: none; }
-.js .sommaire .est-actif > ul { display: block; }
+.js .sommaire :is(.est-actif, .mes-documents) > ul { display: block; }
 
 main { --marge: var(--e3); padding: 0 var(--marge) var(--e6); container-type: inline-size; }
 main > * { max-width: var(--mesure); margin-inline: auto; }
@@ -273,6 +276,8 @@ main > .dessin { display: block; width: calc(100% + 2 * var(--marge)); max-width
   .dessin--accueil { width: 560px; height: 560px; }
   .ouverture h1 { font-size: 6.5rem; }
 }
+.reprendre { margin-bottom: var(--e4); }
+.reprendre a { display: inline-flex; align-items: center; min-height: 44px; padding: var(--e2) var(--e3); font-weight: 600; background: var(--accent-fond); border-left: 4px solid var(--titre); }
 .pied { padding: var(--e4) var(--e3); font-size: 0.9375rem; color: var(--sur-marine); background: var(--marine); border-top: 3px solid var(--or); }
 .pied a { color: inherit; }
 .pied :focus-visible { outline-color: var(--or); }
@@ -370,8 +375,10 @@ pre code { font-size: 1em; }
 .c-valeur { color: var(--code-valeur); }
 .c-commentaire { color: var(--code-commentaire); font-style: italic; }
 .copier { display: block; margin: calc(-1 * var(--e2)) auto var(--e3); max-width: var(--mesure); }
-.copier .bouton, .ia .bouton { min-height: 36px; font-weight: 500; }
+.copier .bouton, .ia .bouton { font-weight: 500; }
 .ia .copier { margin-top: 0; }
+
+.capture video { display: block; width: calc(100% - 2 * var(--e3)); height: auto; border: 1px solid var(--trait); border-radius: var(--rayon); }
 
 .dialogue li { margin-bottom: var(--e2); }
 .dialogue span { color: var(--texte-doux); }
@@ -439,6 +446,8 @@ figcaption { font-size: 0.9375rem; color: var(--texte-doux); margin-top: var(--e
 /* 8. GRANDS ÉCRANS ------------------------------------------ */
 @media (max-width: 639px) {
   .barre .bouton { padding: 0 10px; font-size: 0.875rem; }
+  /* Sur téléphone, le code passe à la ligne : on le lit sans faire glisser chaque bloc */
+  pre { padding: 12px; font-size: 0.875rem; white-space: pre-wrap; overflow-wrap: anywhere; }
 }
 @media (min-width: 640px) {
   .repere { grid-template-columns: 2fr 1fr 1fr; }
@@ -490,7 +499,7 @@ figcaption { font-size: 0.9375rem; color: var(--texte-doux); margin-top: var(--e
   .ouverture__logo { display: block; }
   @page { size: A4; margin: 18mm 16mm; }
   body { display: block; font-size: 10.5pt; }
-  .barre, .sommaire, .copier, .evitement, .recherche { display: none !important; }
+  .barre, .sommaire, .copier, .evitement, .recherche, .capture, .reprendre { display: none !important; }
   main { padding: 0; }
   main > * { max-width: none; }
   h2 { break-before: page; margin-top: 0; }

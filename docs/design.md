@@ -1,6 +1,6 @@
 # Identité et design
 
-Le cours s'appelle "Clic droit". C'est le geste qui ouvre l'envers d'une page web, et le premier que l'on y apprend.
+Le cours s'appelle "Clic droit", parce qu'un clic droit suivi de "Inspecter" montre comment une page web est faite. C'est le premier geste qu'on y apprend.
 
 - [L'idée](#lidée)
 - [Les dessins](#les-dessins)
@@ -13,10 +13,10 @@ Le cours s'appelle "Clic droit". C'est le geste qui ouvre l'envers d'une page we
 
 ## L'idée
 
-1. **L'endroit et l'envers.** Chaque ouverture montre un objet coupé en deux : à gauche ce que la personne voit, à droite ce que montre l'inspecteur.
-2. **Le bleu marine de l'EFREI est l'envers.** L'or de l'école est le trait de coupe. La charte de l'école porte donc du sens.
+1. **L'endroit et l'envers.** Chaque chapitre s'ouvre sur un objet coupé en deux : à gauche ce que la personne voit, à droite ce que montrent les DevTools.
+2. **Le bleu marine de l'EFREI est l'envers.** L'or de l'école est le trait de coupe.
 3. **Des scènes vraies.** Un frigo de coloc, un jean à vendre, un dernier bus : le quotidien des étudiants, sans mascotte ni cliché de codeur.
-4. **Le cours d'abord.** Le spectacle s'arrête à l'ouverture. Dans le texte, la page redevient calme et se lit.
+4. **Le cours d'abord.** Les dessins et les couleurs vives restent en ouverture de chapitre. Le texte est sobre, pour se lire facilement.
 
 ## Les dessins
 
@@ -30,13 +30,13 @@ Le cours s'appelle "Clic droit". C'est le geste qui ouvre l'envers d'une page we
 | 5. HTML | le menu d'un restaurant | titre, liste, bouton |
 | 6. CSS | une affiche de concert en fanzine | variables, grille, espacements |
 | 7. Un web pour tout le monde | plein soleil et 8 % de batterie | contraste, poids, focus visible |
-| 8. Le projet fil rouge | un mot énervé collé dans la cuisine | la page qui règle le problème |
+| 8. Le projet | un mot énervé collé dans la cuisine | la page qui règle le problème |
 | 9. L'IA | une réponse "parfaite" | ce qui passe la vérification, et ce qui échoue |
 | 10. Vos développeurs | des messages de groupe trop vagues | lieu, heure, plan de secours |
 
-Un dessin montre la scène racontée au début de son chapitre. Il évite l'analogie : si l'exemple du texte suffit, on le dessine tel quel.
+Un dessin montre la scène racontée au début de son chapitre. On dessine l'exemple du texte tel quel, sans chercher une image de plus.
 
-Le vocabulaire est court : aplats de couleur, contour sombre épais, pointillés et étiquette pour un élément inspecté, un curseur sur chaque dessin. Tout est en SVG, dans la page. Les dessins sont décoratifs : les lecteurs d'écran les ignorent, et le texte du chapitre dit la même chose.
+Tous les dessins se ressemblent : aplats de couleur, contour sombre épais, pointillés et étiquette pour un élément inspecté, un curseur. Tout est en SVG, dans la page. Les dessins sont décoratifs : les lecteurs d'écran les ignorent, et le texte du chapitre dit la même chose.
 
 ## Les couleurs
 
@@ -70,25 +70,27 @@ Les deux premières sont hébergées avec le cours, sous [licence OFL](../suppor
 |---|---|---|
 | À vous de jouer | étiquette marine, contour en pointillés, fond jaune pâle | une manipulation à faire seul |
 | Le coup de pouce IA | étiquette bleue, contour en pointillés, fond bleu pâle | une demande à copier, et ce qu'il faut vérifier |
+| Capture animée | un bloc à déplier, à côté du texte qui dit la même chose | un geste à voir une fois : inspecter, Live Server, mode téléphone. Trois au plus, sans son |
 | Encadré | trait à gauche : marine, ambre ou vert | une analogie, une alerte, un point à retenir |
 | Code | fond sombre dans les deux thèmes, sans ligature | tout extrait à lire ou à copier |
 
-L'étiquette et les pointillés reprennent l'élément inspecté des dessins : quand vous les voyez, c'est à vous d'agir.
+L'étiquette et les pointillés rappellent l'élément inspecté des dessins. Quand vous les voyez, il y a quelque chose à faire.
 
 ## La voix
 
-- **Vouvoyer**, avec des phrases courtes.
-- **Un exemple avant chaque règle**, pris dans une situation vécue.
-- **Expliquer un mot anglais** la première fois qu'il apparaît.
-- **Dire ce qui rate**, y compris dans ce support : ses propres défauts sont racontés en 7.4.
+- **Écrire comme on parle.** Avant de garder une phrase, demandez-vous si vous la diriez à voix haute à un étudiant.
+- **Vouvoyer**, avec des phrases simples, une idée par phrase.
+- **Commencer par une situation**, montrer ce qu'on voit à l'écran, puis donner le mot technique et l'expliquer.
+- **Garder les vrais mots du métier** (balise, padding, focus) et n'employer qu'un seul nom par chose.
+- **Dire ce qui ne va pas**, y compris dans ce support : ses défauts sont en 7.4.
 
 ## Lisibilité et poids
 
 - Contraste d'au moins 4,5 pour 1 sur tous les textes, dans les deux thèmes.
 - Une couleur est toujours accompagnée d'un texte ou d'une forme.
 - Page lisible à 320 px de large, au clavier, sans JavaScript et sans police chargée.
-- Aucune animation décorative.
-- Budget : 450 Ko et 6 fichiers pour la page, sans aucun service extérieur. Les mesures sont dans le [rapport de conformité](conformite-2026-2027.md).
+- Aucune animation décorative. Les captures animées se chargent seulement quand on les ouvre.
+- Budget : 450 Ko et 6 fichiers à l'ouverture de la page, sans aucun service extérieur. Les mesures sont dans le [rapport de conformité](conformite-2026-2027.md).
 
 ## Avant d'ajouter quelque chose
 
@@ -97,4 +99,4 @@ L'étiquette et les pointillés reprennent l'élément inspecté des dessins : q
 3. Un dessin en SVG suffit-il, à la place d'une photo ?
 4. Le budget tient-il toujours ?
 
-Dans leur projet, les étudiants peuvent suivre ce plan : une idée, des couleurs avec un rôle, deux polices, des blocs, une voix.
+Les étudiants peuvent suivre le même plan pour leur projet : une idée, des couleurs qui ont chacune un rôle, deux polices, quelques blocs et une façon d'écrire.
