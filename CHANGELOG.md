@@ -5,7 +5,9 @@ Les changements visibles, du plus récent au plus ancien.
 ## 2026-12-29
 
 - **Le passage à la table remplace la soutenance** : en séance 4, l'intervenant passe 5 minutes à chaque table et chacun présente un élément de sa page. Tout est écrit dans [la fiche du passage](exercices/landing-page/fiche-passage.md).
-- **Des règles écrites** : absence, retard, rattrapage, désaccord sur une note, dans [le plan de cours](docs/plan-de-cours-2026-2027.md#règles-du-jeu). Ce qui dépend de l'école est signalé.
+- **Des règles écrites** : absence, retard, rattrapage, désaccord sur une note, dans [le plan de cours](docs/plan-de-cours-2026-2027.md#règles-du-jeu).
+- **Tout passe par Moodle** : le cours, les quiz, les rendus et les notes. Le projet se dépose une fois pour les deux, le rapport chacun le sien.
+- **La date du jour 1 change** : elle sera donnée sur Moodle. Le jour 2 et le rendu ne bougent pas.
 - **L'énoncé** commence par ce qu'il faut rendre. La grille a trois valeurs par critère, et le barème du rapport d'audit est publié.
 - **Deux feuilles à rendre** en fin d'atelier, pour la participation.
 - **Le dossier de départ** se télécharge en un fichier, `depart.zip`.

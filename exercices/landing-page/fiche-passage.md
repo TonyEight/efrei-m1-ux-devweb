@@ -46,7 +46,7 @@ Je ne note pas l'aisance à l'oral. Vous pouvez hésiter et chercher : si vous f
 ## Si l'un de vous est absent
 
 - **Un seul présent** : vous passez seul, sur votre élément, avec la même grille. Votre note ne dépend pas de l'absent.
-- **L'absent** passe en visio avant la date du rendu, avec le même temps et la même grille (à confirmer avec l'école).
+- **L'absent** passe en visio avant la date du rendu, avec le même temps et la même grille.
 - **Les deux absents** : même règle, en visio.
 
 Si vous avez un aménagement d'examen, il s'applique aussi ici. C'est l'école qui me le transmet.

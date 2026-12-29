@@ -4,10 +4,10 @@
 
 | Quand | Matin, 9h10 - 12h40 | Après-midi, 13h40 - 17h10 |
 |---|---|---|
-| **Jour 1** - lundi 10 mai 2027 | Séance 1 - Lire une page web | Séance 2 - Écrire sa page en HTML |
+| **Jour 1** - date donnée sur Moodle, avant le jour 2 | Séance 1 - Lire une page web | Séance 2 - Écrire sa page en HTML |
 | **Jour 2** - vendredi 14 mai 2027 | Séance 3 - Mettre en page pour tout le monde | Séance 4 - Travailler avec l'IA et finir sa page |
 
-**Rendu du projet et du rapport : vendredi 21 mai 2027.** L'heure et l'adresse où envoyer vos fichiers sont à confirmer avec l'école.
+**Rendu du projet et du rapport : vendredi 21 mai 2027 à 23 h 59, sur Moodle.** Le cours, les quiz, les rendus et les notes passent par l'espace Moodle du module.
 
 ## Ce que vous saurez faire à la fin
 
@@ -180,23 +180,24 @@ Si vous réussissez le minimum partout, vous avez 60 sur 100. C'est garanti, et 
 
 ## Règles du jeu
 
-Le règlement de l'école passe avant ce document. Les lignes marquées "à confirmer avec l'école" attendent sa réponse : je vous la donne au plus tard le matin du jour 1. En attendant, vous pouvez commencer le projet sans risque.
+Le règlement de l'école passe avant ce document. Pour tout le reste, c'est à moi qu'il faut écrire.
 
 | Situation | Ce qui se passe |
 |---|---|
-| Vous êtes en retard ou absent à une séance | Prévenez l'école et votre binôme. Votre binôme avance avec sa copie du dossier et vous envoie ce qu'il a fait. |
+| Vous êtes en retard ou absent à une séance | Prévenez-moi et prévenez votre binôme. Votre binôme avance avec sa copie du dossier et vous envoie ce qu'il a fait. |
 | Nous sommes un nombre impair, ou vous vous retrouvez sans binôme | Vous faites la page seul, sans la partie témoignages. En atelier, vous travaillez à côté d'un autre binôme. |
-| Vous manquez un quiz noté | Si l'absence est justifiée, vous passez un quiz de remplacement. À confirmer avec l'école. |
-| Vous manquez le passage à la table | Votre binôme passe seul et sa note ne dépend pas de vous. Vous passez en visio avant la date du rendu, avec le même temps et la même grille. À confirmer avec l'école. |
-| Les deux sont absents au passage | Même règle, en visio. À confirmer avec l'école. |
+| Vous manquez un quiz noté | Si votre absence est excusée, vous passez un quiz de remplacement avec moi, en visio, avant la date du rendu. Sinon, le quiz compte 0. |
+| Vous manquez le passage à la table | Votre binôme passe seul et sa note ne dépend pas de vous. Vous passez en visio avant la date du rendu, avec le même temps et la même grille. |
+| Les deux sont absents au passage | Même règle, en visio. |
 | Votre binôme abandonne ou est absent longtemps | Vous rendez seul une page sans la partie témoignages : cinq parties au lieu de six. Le reste de la grille ne change pas. Écrivez dans le journal ce qui a changé. |
-| Vous rendez en retard | La règle de l'école s'applique. À confirmer avec l'école. |
-| Vous n'êtes pas d'accord avec une note | Écrivez-moi : je vous montre la grille remplie et la preuve notée pour chaque point. Le délai et la suite sont à confirmer avec l'école. |
+| Vous rendez en retard | Prévenez-moi avant la date et on cherche une solution. Sans accord de ma part, j'enlève 5 points sur 100 par jour commencé. Moodle ferme le dépôt trois jours après la date. |
+| Vous devez passer le rattrapage | Vous avez un sujet à faire seul, avec sa grille. Je vous l'envoie avec la date. |
+| Vous n'êtes pas d'accord avec une note | Écrivez-moi dans les sept jours qui suivent la note. Je vous montre la grille remplie et ce que j'ai noté pour chaque point, et je vous réponds sous sept jours. |
 | Vous n'êtes pas d'accord entre vous | Dites-le tôt. Le fichier `qui-a-fait-quoi.md`, rendu avec le projet, sert aussi à ça. |
 
 **Me contacter en privé** : par l'adresse donnée dans le mail d'accueil et au tableau le jour 1. Une question personnelle n'a pas sa place dans l'onglet "Issues" de GitHub, qui est public.
 
-**Vos données** : les dossiers rendus, les notes et les feuilles servent seulement à vous évaluer. Ils sont supprimés une fois passé le délai de contestation, à confirmer avec l'école. L'outil des quiz est celui de l'école, à confirmer avec elle, ou une feuille de papier.
+**Vos données** : les dossiers rendus, les notes et les feuilles servent seulement à vous évaluer. Je les remets à l'école, qui doit les garder, et je supprime mes copies un mois après l'envoi des notes. Les quiz se font sur Moodle, ou sur papier si le réseau tombe.
 
 ## Répartition du temps
 

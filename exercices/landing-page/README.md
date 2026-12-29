@@ -9,9 +9,9 @@ Vous construisez à deux la page d'accueil d'un service que vous inventez, penda
 | **Le projet** | à deux | un dossier compressé, `nom1-nom2-nomduservice.zip` |
 | **Le rapport d'audit** | chacun le sien | un PDF de 1 à 2 pages, `nom-rapport.pdf` |
 
-Une seule personne envoie le dossier du projet pour les deux. Chacun envoie son rapport à part. Pour compresser : clic droit sur le dossier, puis "Compresser" (Mac) ou "Compresser vers", "Fichier ZIP" (Windows). Ouvrez le fichier obtenu sur l'autre ordinateur avant de l'envoyer.
+Tout se dépose sur Moodle, dans deux devoirs séparés. Pour le projet, une seule personne dépose le dossier et il compte pour les deux : l'autre ouvre Moodle et vérifie qu'il le voit. Pour le rapport, chacun dépose le sien. Pour compresser : clic droit sur le dossier, puis "Compresser" (Mac) ou "Compresser vers", "Fichier ZIP" (Windows). Ouvrez le fichier obtenu sur l'autre ordinateur avant de l'envoyer.
 
-**Date : vendredi 21 mai 2027**, une semaine après le jour 2. L'heure et l'adresse où envoyer vos fichiers sont à confirmer avec l'école : vous les aurez au plus tard le jour 2, et par mail.
+**Date : vendredi 21 mai 2027 à 23 h 59**, une semaine après le jour 2, dans l'espace Moodle du module. Un fichier envoyé par mail ou sur Discord n'est pas un rendu.
 
 **La note finale** : projet 50 %, rapport 30 %, deux quiz 15 %, participation 5 %. Le projet est noté sur 100 : 85 points pour la page rendue, communs aux deux, et 15 points pour [votre passage à la table](fiche-passage.md), chacun le sien.
 
@@ -132,14 +132,14 @@ Chaque idée compte dans un critère de la grille, au niveau "très bien". Prene
 
 **La semaine suivante.** Vous finissez le projet à deux (environ 2 h 30) et vous écrivez chacun votre rapport (environ 2 h).
 
-**À la fin de chaque séance, copiez le dossier sur les deux ordinateurs**, avec une clé USB ou un dossier partagé en ligne. Ajoutez la date au nom de la copie : `mon-projet-10-mai`. La plus récente est la bonne. Si l'un de vous est absent la fois d'après, l'autre peut continuer.
+**À la fin de chaque séance, copiez le dossier sur les deux ordinateurs**, avec une clé USB ou un dossier partagé en ligne. Ajoutez la date au nom de la copie : `mon-projet-14-mai`. La plus récente est la bonne. Si l'un de vous est absent la fois d'après, l'autre peut continuer.
 
 ## Si l'un de vous est absent
 
 | Situation | Ce qui se passe |
 |---|---|
 | Absent pendant un atelier | La personne présente avance sur le minimum à réussir, seule ou à côté d'un autre binôme. Chacun garde son projet. |
-| Absent le jour du passage | La personne présente passe seule et sa note ne dépend pas de l'autre. L'absent passe en visio avant le 21 mai, avec le même temps et la même grille (à confirmer avec l'école). |
+| Absent le jour du passage | La personne présente passe seule et sa note ne dépend pas de l'autre. L'absent passe en visio avant le 21 mai, avec le même temps et la même grille. |
 | Absent longtemps, ou abandon | La personne qui reste rend seule une page sans la partie témoignages : cinq parties au lieu de six. Le reste de la grille ne change pas, et on peut toujours atteindre "très bien" partout. Le journal explique ce qui a changé. |
 
 Les autres cas (retard, quiz manqué, désaccord sur une note) sont dans les [règles du jeu](../../docs/plan-de-cours-2026-2027.md#règles-du-jeu).

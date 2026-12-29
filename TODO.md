@@ -2,18 +2,9 @@
 
 Ce qui est terminé est retiré de la liste.
 
-## À confirmer avec l'école
+## Quand la date du jour 1 est fixée
 
-Chaque réponse est à reporter dans [le plan de cours](docs/plan-de-cours-2026-2027.md), [l'énoncé](exercices/landing-page/README.md) et [la fiche du passage](exercices/landing-page/fiche-passage.md), là où il est écrit "à confirmer avec l'école".
-
-- [ ] La date du jour 1, prévu le lundi 10 mai 2027 (le jour 2 et la date du rendu en dépendent).
-- [ ] L'heure et le lieu de dépôt du projet et du rapport.
-- [ ] La règle en cas d'absence, pour un quiz et pour le passage à la table (visio avant la date du rendu).
-- [ ] La règle en cas de retard dans le rendu.
-- [ ] Le rattrapage, et la contestation d'une note : délai, personne à contacter.
-- [ ] Le contact handicap, et les aménagements à prévoir.
-- [ ] L'outil des quiz, ou le papier.
-- [ ] La durée de conservation des dossiers rendus, des notes et des feuilles.
+- [ ] L'écrire dans [le plan de cours](docs/plan-de-cours-2026-2027.md), là où il est écrit "date donnée sur Moodle".
 
 ## À vérifier avant le jour 1
 
